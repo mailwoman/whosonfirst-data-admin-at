@@ -9,7 +9,20 @@
     "geom:bbox":"15.89004,47.38075,15.89004,47.38075",
     "geom:latitude":47.38075,
     "geom:longitude":15.89004,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"622",
+    "gn:asciiname":"Puchegg",
+    "gn:country_code":"AT",
+    "gn:dem":828,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11903707,
+    "gn:latitude":47.38075,
+    "gn:longitude":15.89004,
+    "gn:modification_date":"2018-07-31",
+    "gn:name":"Puchegg",
     "gn:population":546,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108839085 (Vorau), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11903707: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11903707"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010881,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Puchegg",
     "wof:parent_id":1108839085,
     "wof:placetype":"locality",

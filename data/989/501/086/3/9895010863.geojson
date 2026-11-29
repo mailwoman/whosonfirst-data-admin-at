@@ -9,7 +9,20 @@
     "geom:bbox":"13.4277,47.52164,13.4277,47.52164",
     "geom:latitude":47.52164,
     "geom:longitude":13.4277,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"502",
+    "gn:asciiname":"Hefenscher",
+    "gn:country_code":"AT",
+    "gn:dem":798,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11903648,
+    "gn:latitude":47.52164,
+    "gn:longitude":13.4277,
+    "gn:modification_date":"2018-07-29",
+    "gn:name":"Hefenscher",
     "gn:population":313,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837085 (Annaberg-Lung\u00f6tz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11903648: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11903648"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010863,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Hefenscher",
     "wof:parent_id":1108837085,
     "wof:placetype":"locality",

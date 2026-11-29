@@ -9,6 +9,19 @@
     "geom:bbox":"15.42234,48.58368,15.42234,48.58368",
     "geom:latitude":48.58368,
     "geom:longitude":15.42234,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"313",
+    "gn:asciiname":"Unterdobrawaldhuetten",
+    "gn:country_code":"AT",
+    "gn:dem":567,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704034,
+    "gn:latitude":48.58368,
+    "gn:longitude":15.42234,
+    "gn:modification_date":"2017-10-02",
+    "gn:name":"Unterdobrawaldh\u00fctten",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835849 (Krumau am Kamp), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704034: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704034"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895010360,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Unterdobrawaldh\u00fctten",
     "wof:parent_id":1108835849,
     "wof:placetype":"locality",

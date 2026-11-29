@@ -9,6 +9,19 @@
     "geom:bbox":"15.85258,48.01594,15.85258,48.01594",
     "geom:latitude":48.01594,
     "geom:longitude":15.85258,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"314",
+    "gn:asciiname":"Kollmannhof",
+    "gn:country_code":"AT",
+    "gn:dem":677,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669276,
+    "gn:latitude":48.01594,
+    "gn:longitude":15.85258,
+    "gn:modification_date":"2017-08-11",
+    "gn:name":"Kollmannhof",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836745 (Hainfeld), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669276: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669276"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895009318,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Kollmannhof",
     "wof:parent_id":1108836745,
     "wof:placetype":"locality",

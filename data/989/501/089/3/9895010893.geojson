@@ -9,7 +9,20 @@
     "geom:bbox":"13.79821,48.0207,13.79821,48.0207",
     "geom:latitude":48.0207,
     "geom:longitude":13.79821,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"417",
+    "gn:asciiname":"Fallholz",
+    "gn:country_code":"AT",
+    "gn:dem":415,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11903738,
+    "gn:latitude":48.0207,
+    "gn:longitude":13.79821,
+    "gn:modification_date":"2018-08-01",
+    "gn:name":"Fallholz",
     "gn:population":227,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836433 (Desselbrunn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11903738: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11903738"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010893,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Fallholz",
     "wof:parent_id":1108836433,
     "wof:placetype":"locality",

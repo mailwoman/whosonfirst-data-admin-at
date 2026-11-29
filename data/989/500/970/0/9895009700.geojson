@@ -9,7 +9,20 @@
     "geom:bbox":"13.94015,48.30672,13.94015,48.30672",
     "geom:latitude":48.30672,
     "geom:longitude":13.94015,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"405",
+    "gn:asciiname":"Grueben",
+    "gn:country_code":"AT",
+    "gn:dem":331,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694130,
+    "gn:latitude":48.30672,
+    "gn:longitude":13.94015,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Gr\u00fcben",
     "gn:population":21,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835049 (Prambachkirchen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694130: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694130"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009700,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Gr\u00fcben",
     "wof:parent_id":1108835049,
     "wof:placetype":"locality",

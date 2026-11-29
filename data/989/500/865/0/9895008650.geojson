@@ -9,7 +9,20 @@
     "geom:bbox":"14.8,47.7,14.8,47.7",
     "geom:latitude":47.7,
     "geom:longitude":14.8,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"612",
+    "gn:asciiname":"Palfau",
+    "gn:country_code":"AT",
+    "gn:dem":586,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":2769283,
+    "gn:latitude":47.7,
+    "gn:longitude":14.8,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Palfau",
     "gn:population":369,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838945 (Landl), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2769283: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2769283"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008650,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Palfau",
     "wof:parent_id":1108838945,
     "wof:placetype":"locality",

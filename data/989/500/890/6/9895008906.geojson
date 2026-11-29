@@ -9,7 +9,20 @@
     "geom:bbox":"13.82853,48.01241,13.82853,48.01241",
     "geom:latitude":48.01241,
     "geom:longitude":13.82853,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"407",
+    "gn:asciiname":"Mitterbuch",
+    "gn:country_code":"AT",
+    "gn:dem":441,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668738,
+    "gn:latitude":48.01241,
+    "gn:longitude":13.82853,
+    "gn:modification_date":"2017-08-08",
+    "gn:name":"Mitterbuch",
     "gn:population":34,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835153 (Roitham), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668738: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668738"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008906,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Mitterbuch",
     "wof:parent_id":1108835153,
     "wof:placetype":"locality",

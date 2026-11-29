@@ -9,7 +9,20 @@
     "geom:bbox":"14.01825,48.09981,14.01825,48.09981",
     "geom:latitude":48.09981,
     "geom:longitude":14.01825,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"418",
+    "gn:asciiname":"Taxlberg",
+    "gn:country_code":"AT",
+    "gn:dem":362,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11746184,
+    "gn:latitude":48.09981,
+    "gn:longitude":14.01825,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Taxlberg",
     "gn:population":176,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836583 (Steinhaus), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746184: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746184"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010485,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Taxlberg",
     "wof:parent_id":1108836583,
     "wof:placetype":"locality",

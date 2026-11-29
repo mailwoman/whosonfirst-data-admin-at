@@ -9,7 +9,20 @@
     "geom:bbox":"13.13364,48.08757,13.13364,48.08757",
     "geom:latitude":48.08757,
     "geom:longitude":13.13364,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"404",
+    "gn:asciiname":"Sollern",
+    "gn:country_code":"AT",
+    "gn:dem":458,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11747524,
+    "gn:latitude":48.08757,
+    "gn:longitude":13.13364,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Sollern",
     "gn:population":132,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108834775 (Pfaffst\u00e4tt), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11747524: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11747524"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010577,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Sollern",
     "wof:parent_id":1108834775,
     "wof:placetype":"locality",

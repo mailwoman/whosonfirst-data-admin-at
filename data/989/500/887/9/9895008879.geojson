@@ -9,6 +9,19 @@
     "geom:bbox":"15.31619,48.08628,15.31619,48.08628",
     "geom:latitude":48.08628,
     "geom:longitude":15.31619,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"315",
+    "gn:asciiname":"Gries",
+    "gn:country_code":"AT",
+    "gn:dem":311,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668680,
+    "gn:latitude":48.08628,
+    "gn:longitude":15.31619,
+    "gn:modification_date":"2017-08-08",
+    "gn:name":"Gries",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835425 (Kirnberg an der Mank), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668680: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668680"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895008879,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Gries",
     "wof:parent_id":1108835425,
     "wof:placetype":"locality",

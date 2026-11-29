@@ -9,6 +9,19 @@
     "geom:bbox":"13.05056,47.79621,13.05056,47.79621",
     "geom:latitude":47.79621,
     "geom:longitude":13.05056,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"501",
+    "gn:asciiname":"Nonnberg-Salzburg",
+    "gn:country_code":"AT",
+    "gn:dem":420,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13527251,
+    "gn:latitude":47.79621,
+    "gn:longitude":13.05056,
+    "gn:modification_date":"2025-10-08",
+    "gn:name":"Nonnberg-Salzburg",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837079 (Salzburg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13527251: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13527251"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895011059,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Nonnberg-Salzburg",
     "wof:parent_id":1108837079,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"9.66379,47.35502,9.66379,47.35502",
     "geom:latitude":47.35502,
     "geom:longitude":9.66379,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"803",
+    "gn:asciiname":"Hohenems Altacher Weg",
+    "gn:country_code":"AT",
+    "gn:dem":412,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12253559,
+    "gn:latitude":47.35502,
+    "gn:longitude":9.66379,
+    "gn:modification_date":"2021-07-05",
+    "gn:name":"Hohenems Altacher Weg",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837963 (Hohenems), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12253559: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12253559"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895011021,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Hohenems Altacher Weg",
     "wof:parent_id":1108837963,
     "wof:placetype":"locality",

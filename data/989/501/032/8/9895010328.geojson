@@ -9,7 +9,20 @@
     "geom:bbox":"15.82117,48.03367,15.82117,48.03367",
     "geom:latitude":48.03367,
     "geom:longitude":15.82117,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"314",
+    "gn:asciiname":"Gerstbach",
+    "gn:country_code":"AT",
+    "gn:dem":503,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696303,
+    "gn:latitude":48.03367,
+    "gn:longitude":15.82117,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Gerstbach",
     "gn:population":54,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836745 (Hainfeld), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696303: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696303"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010328,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Gerstbach",
     "wof:parent_id":1108836745,
     "wof:placetype":"locality",

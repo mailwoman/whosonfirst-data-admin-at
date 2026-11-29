@@ -9,6 +9,19 @@
     "geom:bbox":"13.66176,48.40174,13.66176,48.40174",
     "geom:latitude":48.40174,
     "geom:longitude":13.66176,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"414",
+    "gn:asciiname":"Goetting",
+    "gn:country_code":"AT",
+    "gn:dem":532,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668624,
+    "gn:latitude":48.40174,
+    "gn:longitude":13.66176,
+    "gn:modification_date":"2017-08-08",
+    "gn:name":"G\u00f6tting",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836039 (Enzenkirchen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668624: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668624"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895008825,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"G\u00f6tting",
     "wof:parent_id":1108836039,
     "wof:placetype":"locality",

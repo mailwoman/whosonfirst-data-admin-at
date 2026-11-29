@@ -9,6 +9,19 @@
     "geom:bbox":"12.46961,46.73234,12.46961,46.73234",
     "geom:latitude":46.73234,
     "geom:longitude":12.46961,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"707",
+    "gn:asciiname":"Faschinghoefe",
+    "gn:country_code":"AT",
+    "gn:dem":1367,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12750463,
+    "gn:latitude":46.73234,
+    "gn:longitude":12.46961,
+    "gn:modification_date":"2024-04-16",
+    "gn:name":"Faschingh\u00f6fe",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837673 (Kartitsch), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12750463: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12750463"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895011034,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Faschingh\u00f6fe",
     "wof:parent_id":1108837673,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"14.5483,46.55476,14.5483,46.55476",
     "geom:latitude":46.55476,
     "geom:longitude":14.5483,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"208",
+    "gn:asciiname":"Dolintschach",
+    "gn:country_code":"AT",
+    "gn:dem":440,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696271,
+    "gn:latitude":46.55476,
+    "gn:longitude":14.5483,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Dolintschach",
     "gn:population":21,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838377 (Gallizien), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696271: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696271"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010301,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Dolintschach",
     "wof:parent_id":1108838377,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"13.31011,47.94268,13.31011,47.94268",
     "geom:latitude":47.94268,
     "geom:longitude":13.31011,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"417",
+    "gn:asciiname":"Wegdorf",
+    "gn:country_code":"AT",
+    "gn:dem":587,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669085,
+    "gn:latitude":47.94268,
+    "gn:longitude":13.31011,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Wegdorf",
     "gn:population":193,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836461 (Oberhofen am Irrsee), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669085: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669085"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009172,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Wegdorf",
     "wof:parent_id":1108836461,
     "wof:placetype":"locality",

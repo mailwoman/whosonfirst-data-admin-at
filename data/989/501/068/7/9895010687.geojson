@@ -9,7 +9,20 @@
     "geom:bbox":"13.87947,48.34784,13.87947,48.34784",
     "geom:latitude":48.34784,
     "geom:longitude":13.87947,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"408",
+    "gn:asciiname":"Purgstall",
+    "gn:country_code":"AT",
+    "gn:dem":374,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11748026,
+    "gn:latitude":48.34784,
+    "gn:longitude":13.87947,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Purgstall",
     "gn:population":48,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835233 (Waizenkirchen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11748026: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11748026"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010687,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Purgstall",
     "wof:parent_id":1108835233,
     "wof:placetype":"locality",

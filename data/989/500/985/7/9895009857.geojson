@@ -9,6 +9,19 @@
     "geom:bbox":"13.1069,48.25603,13.1069,48.25603",
     "geom:latitude":48.25603,
     "geom:longitude":13.1069,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"404",
+    "gn:asciiname":"Peterfeld",
+    "gn:country_code":"AT",
+    "gn:dem":366,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694634,
+    "gn:latitude":48.25603,
+    "gn:longitude":13.1069,
+    "gn:modification_date":"2017-09-12",
+    "gn:name":"Peterfeld",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108834791 (St. Peter am Hart), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694634: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694634"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895009857,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Peterfeld",
     "wof:parent_id":1108834791,
     "wof:placetype":"locality",

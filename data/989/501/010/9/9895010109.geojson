@@ -9,7 +9,20 @@
     "geom:bbox":"13.80466,47.95326,13.80466,47.95326",
     "geom:latitude":47.95326,
     "geom:longitude":13.80466,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"407",
+    "gn:asciiname":"Unterthalham",
+    "gn:country_code":"AT",
+    "gn:dem":450,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695269,
+    "gn:latitude":47.95326,
+    "gn:longitude":13.80466,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Unterthalham",
     "gn:population":273,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835149 (Ohlsdorf), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695269: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695269"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010109,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Unterthalham",
     "wof:parent_id":1108835149,
     "wof:placetype":"locality",

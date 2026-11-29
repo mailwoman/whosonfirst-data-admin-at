@@ -9,7 +9,20 @@
     "geom:bbox":"15.96455,47.28686,15.96455,47.28686",
     "geom:latitude":47.28686,
     "geom:longitude":15.96455,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"622",
+    "gn:asciiname":"Ring",
+    "gn:country_code":"AT",
+    "gn:dem":519,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11746504,
+    "gn:latitude":47.28686,
+    "gn:longitude":15.96455,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Ring",
     "gn:population":914,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108839121 (Hartberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746504: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746504"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010504,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Ring",
     "wof:parent_id":1108839121,
     "wof:placetype":"locality",

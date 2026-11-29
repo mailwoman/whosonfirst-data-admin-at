@@ -9,7 +9,20 @@
     "geom:bbox":"14.26667,47.48333,14.26667,47.48333",
     "geom:latitude":47.48333,
     "geom:longitude":14.26667,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"612",
+    "gn:asciiname":"Oppenberg",
+    "gn:country_code":"AT",
+    "gn:dem":1042,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":2769424,
+    "gn:latitude":47.48333,
+    "gn:longitude":14.26667,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Oppenberg",
     "gn:population":232,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838903 (Rottenmann), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2769424: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2769424"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008652,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Oppenberg",
     "wof:parent_id":1108838903,
     "wof:placetype":"locality",

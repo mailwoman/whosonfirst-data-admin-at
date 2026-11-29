@@ -9,7 +9,20 @@
     "geom:bbox":"14.06707,48.40093,14.06707,48.40093",
     "geom:latitude":48.40093,
     "geom:longitude":14.06707,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"413",
+    "gn:asciiname":"Anzing",
+    "gn:country_code":"AT",
+    "gn:dem":499,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919671,
+    "gn:latitude":48.40093,
+    "gn:longitude":14.06707,
+    "gn:modification_date":"2018-08-18",
+    "gn:name":"Anzing",
     "gn:population":328,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835999 (St. Martin im M\u00fchlkreis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919671: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919671"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010947,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Anzing",
     "wof:parent_id":1108835999,
     "wof:placetype":"locality",

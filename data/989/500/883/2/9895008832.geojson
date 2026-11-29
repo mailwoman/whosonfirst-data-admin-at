@@ -9,6 +9,19 @@
     "geom:bbox":"13.66472,48.36751,13.66472,48.36751",
     "geom:latitude":48.36751,
     "geom:longitude":13.66472,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"414",
+    "gn:asciiname":"Rotes Kreuz",
+    "gn:country_code":"AT",
+    "gn:dem":420,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668631,
+    "gn:latitude":48.36751,
+    "gn:longitude":13.66472,
+    "gn:modification_date":"2017-08-08",
+    "gn:name":"Rotes Kreuz",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836053 (Raab), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668631: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668631"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895008832,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Rotes Kreuz",
     "wof:parent_id":1108836053,
     "wof:placetype":"locality",

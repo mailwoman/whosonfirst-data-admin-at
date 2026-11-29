@@ -9,6 +9,19 @@
     "geom:bbox":"15.63333,47.05,15.63333,47.05",
     "geom:latitude":47.05,
     "geom:longitude":15.63333,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"606",
+    "gn:asciiname":"Langegg bei Graz",
+    "gn:country_code":"AT",
+    "gn:dem":489,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":2773020,
+    "gn:latitude":47.05,
+    "gn:longitude":15.63333,
+    "gn:modification_date":"2017-06-17",
+    "gn:name":"Langegg bei Graz",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108839173 (Nestelbach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2773020: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2773020"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895008670,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Langegg bei Graz",
     "wof:parent_id":1108839173,
     "wof:placetype":"locality",

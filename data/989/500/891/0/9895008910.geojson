@@ -9,7 +9,20 @@
     "geom:bbox":"13.87114,48.00985,13.87114,48.00985",
     "geom:latitude":48.00985,
     "geom:longitude":13.87114,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"407",
+    "gn:asciiname":"Kirnbach",
+    "gn:country_code":"AT",
+    "gn:dem":438,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668743,
+    "gn:latitude":48.00985,
+    "gn:longitude":13.87114,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Kirnbach",
     "gn:population":35,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835153 (Roitham), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668743: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668743"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008910,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Kirnbach",
     "wof:parent_id":1108835153,
     "wof:placetype":"locality",

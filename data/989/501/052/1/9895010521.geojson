@@ -9,7 +9,20 @@
     "geom:bbox":"13.94289,48.63909,13.94289,48.63909",
     "geom:latitude":48.63909,
     "geom:longitude":13.94289,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"413",
+    "gn:asciiname":"Breitenstein",
+    "gn:country_code":"AT",
+    "gn:dem":692,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11747265,
+    "gn:latitude":48.63909,
+    "gn:longitude":13.94289,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Breitenstein",
     "gn:population":74,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836015 (Schl\u00e4gl), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11747265: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11747265"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010521,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Breitenstein",
     "wof:parent_id":1108836015,
     "wof:placetype":"locality",

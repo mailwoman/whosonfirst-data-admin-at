@@ -9,7 +9,20 @@
     "geom:bbox":"13.44246,48.13198,13.44246,48.13198",
     "geom:latitude":48.13198,
     "geom:longitude":13.44246,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"412",
+    "gn:asciiname":"Brast",
+    "gn:country_code":"AT",
+    "gn:dem":540,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668957,
+    "gn:latitude":48.13198,
+    "gn:longitude":13.44246,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Brast",
     "gn:population":17,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835699 (Waldzell), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668957: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668957"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009052,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Brast",
     "wof:parent_id":1108835699,
     "wof:placetype":"locality",

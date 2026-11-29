@@ -9,7 +9,20 @@
     "geom:bbox":"14.94441,47.98475,14.94441,47.98475",
     "geom:latitude":47.98475,
     "geom:longitude":14.94441,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"320",
+    "gn:asciiname":"Franzenreith",
+    "gn:country_code":"AT",
+    "gn:dem":733,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11746102,
+    "gn:latitude":47.98475,
+    "gn:longitude":14.94441,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Franzenreith",
     "gn:population":111,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836205 (Randegg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746102: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746102"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010452,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Franzenreith",
     "wof:parent_id":1108836205,
     "wof:placetype":"locality",

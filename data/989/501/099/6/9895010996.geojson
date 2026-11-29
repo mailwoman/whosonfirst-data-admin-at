@@ -9,7 +9,20 @@
     "geom:bbox":"13.43708,48.41951,13.43708,48.41951",
     "geom:latitude":48.41951,
     "geom:longitude":13.43708,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"414",
+    "gn:asciiname":"Schnelldorf",
+    "gn:country_code":"AT",
+    "gn:dem":330,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919921,
+    "gn:latitude":48.41951,
+    "gn:longitude":13.43708,
+    "gn:modification_date":"2018-08-25",
+    "gn:name":"Schnelldorf",
     "gn:population":161,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836077 (Suben), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919921: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919921"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010996,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Schnelldorf",
     "wof:parent_id":1108836077,
     "wof:placetype":"locality",

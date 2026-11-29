@@ -9,7 +9,20 @@
     "geom:bbox":"14.92707,48.26283,14.92707,48.26283",
     "geom:latitude":48.26283,
     "geom:longitude":14.92707,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"411",
+    "gn:asciiname":"Sattlgai",
+    "gn:country_code":"AT",
+    "gn:dem":554,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669112,
+    "gn:latitude":48.26283,
+    "gn:longitude":14.92707,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Sattlgai",
     "gn:population":356,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835621 (Waldhausen im Strudengau), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669112: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669112"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009187,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Sattlgai",
     "wof:parent_id":1108835621,
     "wof:placetype":"locality",

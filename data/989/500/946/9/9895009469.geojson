@@ -9,7 +9,20 @@
     "geom:bbox":"13.7548,48.11763,13.7548,48.11763",
     "geom:latitude":48.11763,
     "geom:longitude":13.7548,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"417",
+    "gn:asciiname":"Obersteindlberg",
+    "gn:country_code":"AT",
+    "gn:dem":502,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669958,
+    "gn:latitude":48.11763,
+    "gn:longitude":13.7548,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Obersteindlberg",
     "gn:population":15,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836455 (Niederthalheim), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669958: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669958"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009469,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Obersteindlberg",
     "wof:parent_id":1108836455,
     "wof:placetype":"locality",

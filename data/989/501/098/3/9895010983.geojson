@@ -9,6 +9,19 @@
     "geom:bbox":"14.01843,48.3789,14.01843,48.3789",
     "geom:latitude":48.3789,
     "geom:longitude":14.01843,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"405",
+    "gn:asciiname":"Sommerberg",
+    "gn:country_code":"AT",
+    "gn:dem":361,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919872,
+    "gn:latitude":48.3789,
+    "gn:longitude":14.01843,
+    "gn:modification_date":"2018-08-24",
+    "gn:name":"Sommerberg",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835045 (Hartkirchen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919872: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919872"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895010983,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Sommerberg",
     "wof:parent_id":1108835045,
     "wof:placetype":"locality",

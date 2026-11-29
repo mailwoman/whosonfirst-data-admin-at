@@ -9,7 +9,20 @@
     "geom:bbox":"13.17888,46.99364,13.17888,46.99364",
     "geom:latitude":46.99364,
     "geom:longitude":13.17888,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"206",
+    "gn:asciiname":"Stappitz",
+    "gn:country_code":"AT",
+    "gn:dem":1506,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919565,
+    "gn:latitude":46.99364,
+    "gn:longitude":13.17888,
+    "gn:modification_date":"2018-08-16",
+    "gn:name":"Stappitz",
     "gn:population":291,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838351 (Mallnitz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919565: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919565"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010919,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Stappitz",
     "wof:parent_id":1108838351,
     "wof:placetype":"locality",

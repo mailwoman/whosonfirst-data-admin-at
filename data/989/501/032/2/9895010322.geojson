@@ -9,7 +9,20 @@
     "geom:bbox":"14.3805,48.43011,14.3805,48.43011",
     "geom:latitude":48.43011,
     "geom:longitude":14.3805,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"416",
+    "gn:asciiname":"Gusental",
+    "gn:country_code":"AT",
+    "gn:dem":556,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696295,
+    "gn:latitude":48.43011,
+    "gn:longitude":14.3805,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Gusental",
     "gn:population":45,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836157 (Haibach im M\u00fchlkreis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696295: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696295"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010322,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Gusental",
     "wof:parent_id":1108836157,
     "wof:placetype":"locality",

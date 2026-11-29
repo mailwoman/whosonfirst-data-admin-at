@@ -9,7 +9,20 @@
     "geom:bbox":"13.88376,48.08427,13.88376,48.08427",
     "geom:latitude":48.08427,
     "geom:longitude":13.88376,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"418",
+    "gn:asciiname":"Stadl-Ufer",
+    "gn:country_code":"AT",
+    "gn:dem":364,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669374,
+    "gn:latitude":48.08427,
+    "gn:longitude":13.88376,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Stadl-Ufer",
     "gn:population":126,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836579 (Stadl-Paura), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669374: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669374"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009413,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Stadl-Ufer",
     "wof:parent_id":1108836579,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"13.74544,48.43453,13.74544,48.43453",
     "geom:latitude":48.43453,
     "geom:longitude":13.74544,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"408",
+    "gn:asciiname":"Unterhoerzing",
+    "gn:country_code":"AT",
+    "gn:dem":525,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704073,
+    "gn:latitude":48.43453,
+    "gn:longitude":13.74544,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Unterh\u00f6rzing",
     "gn:population":24,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835201 (Natternbach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704073: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704073"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010381,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Unterh\u00f6rzing",
     "wof:parent_id":1108835201,
     "wof:placetype":"locality",

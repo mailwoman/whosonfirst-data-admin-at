@@ -9,7 +9,20 @@
     "geom:bbox":"13.08618,48.01576,13.08618,48.01576",
     "geom:latitude":48.01576,
     "geom:longitude":13.08618,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"404",
+    "gn:asciiname":"Unterroed",
+    "gn:country_code":"AT",
+    "gn:dem":533,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694116,
+    "gn:latitude":48.01576,
+    "gn:longitude":13.08618,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Unterr\u00f6d",
     "gn:population":17,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108834773 (Perwang am Grabensee), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694116: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694116"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009696,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Unterr\u00f6d",
     "wof:parent_id":1108834773,
     "wof:placetype":"locality",

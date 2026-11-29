@@ -9,6 +9,19 @@
     "geom:bbox":"15.48333,47.21667,15.48333,47.21667",
     "geom:latitude":47.21667,
     "geom:longitude":15.48333,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"617",
+    "gn:asciiname":"Breitenau",
+    "gn:country_code":"AT",
+    "gn:dem":892,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2781489,
+    "gn:latitude":47.21667,
+    "gn:longitude":15.48333,
+    "gn:modification_date":"2017-06-17",
+    "gn:name":"Breitenau",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838869 (Gutenberg-Stenzengreith), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2781489: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2781489"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895008724,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Breitenau",
     "wof:parent_id":1108838869,
     "wof:placetype":"locality",

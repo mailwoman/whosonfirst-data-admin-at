@@ -9,7 +9,20 @@
     "geom:bbox":"14.39368,48.33118,14.39368,48.33118",
     "geom:latitude":48.33118,
     "geom:longitude":14.39368,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"416",
+    "gn:asciiname":"Oberreichenbach",
+    "gn:country_code":"AT",
+    "gn:dem":365,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668770,
+    "gn:latitude":48.33118,
+    "gn:longitude":14.39368,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Oberreichenbach",
     "gn:population":145,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836145 (Engerwitzdorf), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668770: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668770"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008935,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Oberreichenbach",
     "wof:parent_id":1108836145,
     "wof:placetype":"locality",

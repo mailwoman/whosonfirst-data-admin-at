@@ -9,7 +9,20 @@
     "geom:bbox":"12.88786,47.97263,12.88786,47.97263",
     "geom:latitude":47.97263,
     "geom:longitude":12.88786,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"503",
+    "gn:asciiname":"Eching",
+    "gn:country_code":"AT",
+    "gn:dem":400,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11746700,
+    "gn:latitude":47.97263,
+    "gn:longitude":12.88786,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Eching",
     "gn:population":1300,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837173 (Sankt Georgen bei Salzburg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746700: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746700"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010513,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Eching",
     "wof:parent_id":1108837173,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"13.99731,48.37857,13.99731,48.37857",
     "geom:latitude":48.37857,
     "geom:longitude":13.99731,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"405",
+    "gn:asciiname":"Hart ob Haizing",
+    "gn:country_code":"AT",
+    "gn:dem":300,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669177,
+    "gn:latitude":48.37857,
+    "gn:longitude":13.99731,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Hart ob Haizing",
     "gn:population":29,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835045 (Hartkirchen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669177: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669177"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009246,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Hart ob Haizing",
     "wof:parent_id":1108835045,
     "wof:placetype":"locality",

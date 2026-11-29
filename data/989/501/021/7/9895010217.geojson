@@ -9,7 +9,20 @@
     "geom:bbox":"14.19082,48.20846,14.19082,48.20846",
     "geom:latitude":48.20846,
     "geom:longitude":14.19082,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"410",
+    "gn:asciiname":"OEhndorf",
+    "gn:country_code":"AT",
+    "gn:dem":281,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695769,
+    "gn:latitude":48.20846,
+    "gn:longitude":14.19082,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"\u00d6hndorf",
     "gn:population":674,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835531 (H\u00f6rsching), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695769: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695769"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010217,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"\u00d6hndorf",
     "wof:parent_id":1108835531,
     "wof:placetype":"locality",

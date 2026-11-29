@@ -9,7 +9,20 @@
     "geom:bbox":"13.89856,47.95938,13.89856,47.95938",
     "geom:latitude":47.95938,
     "geom:longitude":13.89856,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"407",
+    "gn:asciiname":"Windberg",
+    "gn:country_code":"AT",
+    "gn:dem":495,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669292,
+    "gn:latitude":47.95938,
+    "gn:longitude":13.89856,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Windberg",
     "gn:population":30,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835141 (Kirchham), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669292: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669292"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009332,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Windberg",
     "wof:parent_id":1108835141,
     "wof:placetype":"locality",

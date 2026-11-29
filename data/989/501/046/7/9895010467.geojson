@@ -9,7 +9,20 @@
     "geom:bbox":"13.86942,48.22512,13.86942,48.22512",
     "geom:latitude":48.22512,
     "geom:longitude":13.86942,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"408",
+    "gn:asciiname":"Strassfeld",
+    "gn:country_code":"AT",
+    "gn:dem":327,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11746120,
+    "gn:latitude":48.22512,
+    "gn:longitude":13.86942,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Stra\u00dffeld",
     "gn:population":247,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835225 (Schl\u00fc\u00dflberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746120: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746120"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010467,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Stra\u00dffeld",
     "wof:parent_id":1108835225,
     "wof:placetype":"locality",

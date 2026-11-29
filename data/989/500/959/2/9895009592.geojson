@@ -9,6 +9,19 @@
     "geom:bbox":"13.87702,47.99271,13.87702,47.99271",
     "geom:latitude":47.99271,
     "geom:longitude":13.87702,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"407",
+    "gn:asciiname":"Berg",
+    "gn:country_code":"AT",
+    "gn:dem":489,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11670135,
+    "gn:latitude":47.99271,
+    "gn:longitude":13.87702,
+    "gn:modification_date":"2017-08-31",
+    "gn:name":"Berg",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835165 (Vorchdorf), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11670135: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11670135"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895009592,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Berg",
     "wof:parent_id":1108835165,
     "wof:placetype":"locality",

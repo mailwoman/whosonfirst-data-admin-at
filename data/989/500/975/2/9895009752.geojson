@@ -9,7 +9,20 @@
     "geom:bbox":"13.7808,48.45579,13.7808,48.45579",
     "geom:latitude":48.45579,
     "geom:longitude":13.7808,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"414",
+    "gn:asciiname":"Hundorf",
+    "gn:country_code":"AT",
+    "gn:dem":557,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694191,
+    "gn:latitude":48.45579,
+    "gn:longitude":13.7808,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Hundorf",
     "gn:population":31,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836085 (Waldkirchen am Wesen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694191: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694191"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009752,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Hundorf",
     "wof:parent_id":1108836085,
     "wof:placetype":"locality",

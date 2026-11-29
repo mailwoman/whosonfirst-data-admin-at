@@ -9,6 +9,19 @@
     "geom:bbox":"9.67064,47.36268,9.67064,47.36268",
     "geom:latitude":47.36268,
     "geom:longitude":9.67064,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"803",
+    "gn:asciiname":"Kirchholz",
+    "gn:country_code":"AT",
+    "gn:dem":410,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12253422,
+    "gn:latitude":47.36268,
+    "gn:longitude":9.67064,
+    "gn:modification_date":"2021-06-22",
+    "gn:name":"Kirchholz",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837963 (Hohenems), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12253422: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12253422"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895011012,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Kirchholz",
     "wof:parent_id":1108837963,
     "wof:placetype":"locality",

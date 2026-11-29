@@ -9,7 +9,20 @@
     "geom:bbox":"13.74746,48.28916,13.74746,48.28916",
     "geom:latitude":48.28916,
     "geom:longitude":13.74746,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"408",
+    "gn:asciiname":"Obereibach",
+    "gn:country_code":"AT",
+    "gn:dem":400,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668796,
+    "gn:latitude":48.28916,
+    "gn:longitude":13.74746,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Obereibach",
     "gn:population":19,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835191 (Kallham), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668796: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668796"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008960,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Obereibach",
     "wof:parent_id":1108835191,
     "wof:placetype":"locality",

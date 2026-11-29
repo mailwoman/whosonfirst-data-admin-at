@@ -9,7 +9,20 @@
     "geom:bbox":"13.88148,48.56728,13.88148,48.56728",
     "geom:latitude":48.56728,
     "geom:longitude":13.88148,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"413",
+    "gn:asciiname":"Weissgraben",
+    "gn:country_code":"AT",
+    "gn:dem":601,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11670079,
+    "gn:latitude":48.56728,
+    "gn:longitude":13.88148,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Wei\u00dfgraben",
     "gn:population":38,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836013 (Sarleinsbach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11670079: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11670079"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009571,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Wei\u00dfgraben",
     "wof:parent_id":1108836013,
     "wof:placetype":"locality",

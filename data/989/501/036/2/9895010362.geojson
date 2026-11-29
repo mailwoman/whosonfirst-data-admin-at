@@ -9,7 +9,20 @@
     "geom:bbox":"14.90965,46.66867,14.90965,46.66867",
     "geom:latitude":46.66867,
     "geom:longitude":14.90965,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"209",
+    "gn:asciiname":"Witternig",
+    "gn:country_code":"AT",
+    "gn:dem":480,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704036,
+    "gn:latitude":46.66867,
+    "gn:longitude":14.90965,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Witternig",
     "gn:population":25,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838397 (Lavam\u00fcnd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704036: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704036"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010362,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Witternig",
     "wof:parent_id":1108838397,
     "wof:placetype":"locality",

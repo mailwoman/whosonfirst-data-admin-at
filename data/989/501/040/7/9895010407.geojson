@@ -9,7 +9,20 @@
     "geom:bbox":"14.37145,46.86993,14.37145,46.86993",
     "geom:latitude":46.86993,
     "geom:longitude":14.37145,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"205",
+    "gn:asciiname":"Gratschitz",
+    "gn:country_code":"AT",
+    "gn:dem":886,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704101,
+    "gn:latitude":46.86993,
+    "gn:longitude":14.37145,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Gratschitz",
     "gn:population":13,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838235 (M\u00f6lbling), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704101: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704101"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010407,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Gratschitz",
     "wof:parent_id":1108838235,
     "wof:placetype":"locality",

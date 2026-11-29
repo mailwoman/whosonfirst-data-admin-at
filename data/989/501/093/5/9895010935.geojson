@@ -9,7 +9,20 @@
     "geom:bbox":"14.63134,48.12311,14.63134,48.12311",
     "geom:latitude":48.12311,
     "geom:longitude":14.63134,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"305",
+    "gn:asciiname":"Ramsau",
+    "gn:country_code":"AT",
+    "gn:dem":336,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919616,
+    "gn:latitude":48.12311,
+    "gn:longitude":14.63134,
+    "gn:modification_date":"2018-08-18",
+    "gn:name":"Ramsau",
     "gn:population":436,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836251 (Strengberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919616: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919616"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010935,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Ramsau",
     "wof:parent_id":1108836251,
     "wof:placetype":"locality",

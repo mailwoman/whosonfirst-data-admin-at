@@ -9,7 +9,20 @@
     "geom:bbox":"15.45328,46.69246,15.45328,46.69246",
     "geom:latitude":46.69246,
     "geom:longitude":15.45328,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"610",
+    "gn:asciiname":"Eichberg-Trautenburg",
+    "gn:country_code":"AT",
+    "gn:dem":538,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11903706,
+    "gn:latitude":46.69246,
+    "gn:longitude":15.45328,
+    "gn:modification_date":"2018-07-31",
+    "gn:name":"Eichberg-Trautenburg",
     "gn:population":558,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108839043 (Leutschach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11903706: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11903706"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010880,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Eichberg-Trautenburg",
     "wof:parent_id":1108839043,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"13.95474,48.02369,13.95474,48.02369",
     "geom:latitude":48.02369,
     "geom:longitude":13.95474,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"407",
+    "gn:asciiname":"Schart",
+    "gn:country_code":"AT",
+    "gn:dem":432,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11670185,
+    "gn:latitude":48.02369,
+    "gn:longitude":13.95474,
+    "gn:modification_date":"2017-08-31",
+    "gn:name":"Schart",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835165 (Vorchdorf), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11670185: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11670185"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895009601,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Schart",
     "wof:parent_id":1108835165,
     "wof:placetype":"locality",

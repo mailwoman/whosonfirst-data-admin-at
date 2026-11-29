@@ -9,6 +9,19 @@
     "geom:bbox":"13.09339,48.25823,13.09339,48.25823",
     "geom:latitude":48.25823,
     "geom:longitude":13.09339,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"404",
+    "gn:asciiname":"Mooswiesen",
+    "gn:country_code":"AT",
+    "gn:dem":352,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694635,
+    "gn:latitude":48.25823,
+    "gn:longitude":13.09339,
+    "gn:modification_date":"2017-09-12",
+    "gn:name":"Mooswiesen",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108834791 (St. Peter am Hart), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694635: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694635"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895009858,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Mooswiesen",
     "wof:parent_id":1108834791,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"15.69578,47.80241,15.69578,47.80241",
     "geom:latitude":47.80241,
     "geom:longitude":15.69578,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"318",
+    "gn:asciiname":"Preintal",
+    "gn:country_code":"AT",
+    "gn:dem":636,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11903669,
+    "gn:latitude":47.80241,
+    "gn:longitude":15.69578,
+    "gn:modification_date":"2018-07-30",
+    "gn:name":"Preintal",
     "gn:population":143,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835873 (Schwarzau im Gebirge), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11903669: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11903669"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010873,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Preintal",
     "wof:parent_id":1108835873,
     "wof:placetype":"locality",

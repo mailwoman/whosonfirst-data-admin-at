@@ -9,7 +9,20 @@
     "geom:bbox":"13.76068,48.24768,13.76068,48.24768",
     "geom:latitude":48.24768,
     "geom:longitude":13.76068,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"408",
+    "gn:asciiname":"Erb",
+    "gn:country_code":"AT",
+    "gn:dem":355,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11670110,
+    "gn:latitude":48.24768,
+    "gn:longitude":13.76068,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Erb",
     "gn:population":5,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835229 (Taufkirchen an der Trattnach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11670110: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11670110"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009588,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Erb",
     "wof:parent_id":1108835229,
     "wof:placetype":"locality",

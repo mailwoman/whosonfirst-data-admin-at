@@ -9,7 +9,20 @@
     "geom:bbox":"13.96691,46.60683,13.96691,46.60683",
     "geom:latitude":46.60683,
     "geom:longitude":13.96691,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"207",
+    "gn:asciiname":"Kletschach",
+    "gn:country_code":"AT",
+    "gn:dem":533,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11862774,
+    "gn:latitude":46.60683,
+    "gn:longitude":13.96691,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Kletschach",
     "gn:population":40,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838363 (Wernberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11862774: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11862774"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010822,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Kletschach",
     "wof:parent_id":1108838363,
     "wof:placetype":"locality",

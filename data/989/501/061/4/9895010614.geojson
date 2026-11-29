@@ -9,7 +9,20 @@
     "geom:bbox":"14.72473,48.34045,14.72473,48.34045",
     "geom:latitude":48.34045,
     "geom:longitude":14.72473,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"406",
+    "gn:asciiname":"Kleinhoefnerberg",
+    "gn:country_code":"AT",
+    "gn:dem":512,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11747565,
+    "gn:latitude":48.34045,
+    "gn:longitude":14.72473,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Kleinh\u00f6fnerberg",
     "gn:population":33,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835087 (Pierbach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11747565: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11747565"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010614,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Kleinh\u00f6fnerberg",
     "wof:parent_id":1108835087,
     "wof:placetype":"locality",

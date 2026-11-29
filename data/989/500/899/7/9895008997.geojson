@@ -9,7 +9,20 @@
     "geom:bbox":"13.53185,48.39277,13.53185,48.39277",
     "geom:latitude":48.39277,
     "geom:longitude":13.53185,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"414",
+    "gn:asciiname":"Pfaffingdorf",
+    "gn:country_code":"AT",
+    "gn:dem":360,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668902,
+    "gn:latitude":48.39277,
+    "gn:longitude":13.53185,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Pfaffingdorf",
     "gn:population":10,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836079 (Taufkirchen an der Pram), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668902: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668902"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008997,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Pfaffingdorf",
     "wof:parent_id":1108836079,
     "wof:placetype":"locality",

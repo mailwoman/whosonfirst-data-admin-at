@@ -9,7 +9,20 @@
     "geom:bbox":"13.83955,46.56085,13.83955,46.56085",
     "geom:latitude":46.56085,
     "geom:longitude":13.83955,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"207",
+    "gn:asciiname":"Stobitzen",
+    "gn:country_code":"AT",
+    "gn:dem":522,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919709,
+    "gn:latitude":46.56085,
+    "gn:longitude":13.83955,
+    "gn:modification_date":"2018-08-20",
+    "gn:name":"Stobitzen",
     "gn:population":215,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838339 (Finkenstein), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919709: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919709"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010966,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Stobitzen",
     "wof:parent_id":1108838339,
     "wof:placetype":"locality",

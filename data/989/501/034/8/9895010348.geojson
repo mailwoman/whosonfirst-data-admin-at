@@ -9,7 +9,20 @@
     "geom:bbox":"13.81488,48.2046,13.81488,48.2046",
     "geom:latitude":48.2046,
     "geom:longitude":13.81488,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"408",
+    "gn:asciiname":"Thongraben",
+    "gn:country_code":"AT",
+    "gn:dem":370,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703880,
+    "gn:latitude":48.2046,
+    "gn:longitude":13.81488,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Thongraben",
     "gn:population":72,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835175 (Gallspach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703880: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703880"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010348,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Thongraben",
     "wof:parent_id":1108835175,
     "wof:placetype":"locality",

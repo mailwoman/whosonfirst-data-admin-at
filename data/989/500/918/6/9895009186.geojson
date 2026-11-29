@@ -9,7 +9,20 @@
     "geom:bbox":"15.40421,48.40223,15.40421,48.40223",
     "geom:latitude":48.40223,
     "geom:longitude":15.40421,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"313",
+    "gn:asciiname":"Neusiedl",
+    "gn:country_code":"AT",
+    "gn:dem":675,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669111,
+    "gn:latitude":48.40223,
+    "gn:longitude":15.40421,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Neusiedl",
     "gn:population":5,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835745 (Weinzierl am Walde), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669111: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669111"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009186,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Neusiedl",
     "wof:parent_id":1108835745,
     "wof:placetype":"locality",

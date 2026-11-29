@@ -9,6 +9,19 @@
     "geom:bbox":"13.4328,48.29036,13.4328,48.29036",
     "geom:latitude":48.29036,
     "geom:longitude":13.4328,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"412",
+    "gn:asciiname":"Sankt Martin Diesseits",
+    "gn:country_code":"AT",
+    "gn:dem":376,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668945,
+    "gn:latitude":48.29036,
+    "gn:longitude":13.4328,
+    "gn:modification_date":"2017-10-10",
+    "gn:name":"Sankt Martin Diesseits",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835687 (St. Martin im Innkreis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668945: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668945"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895009040,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Sankt Martin Diesseits",
     "wof:parent_id":1108835687,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"14.83024,46.68998,14.83024,46.68998",
     "geom:latitude":46.68998,
     "geom:longitude":14.83024,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"209",
+    "gn:asciiname":"Granitztal-Weissenegg",
+    "gn:country_code":"AT",
+    "gn:dem":429,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919621,
+    "gn:latitude":46.68998,
+    "gn:longitude":14.83024,
+    "gn:modification_date":"2018-08-18",
+    "gn:name":"Granitztal-Wei\u00dfenegg",
     "gn:population":422,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838111 (Sankt Paul Im Lavanttal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919621: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919621"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010937,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Granitztal-Wei\u00dfenegg",
     "wof:parent_id":1108838111,
     "wof:placetype":"locality",

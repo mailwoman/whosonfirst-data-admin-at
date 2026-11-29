@@ -9,7 +9,20 @@
     "geom:bbox":"13.13295,46.94059,13.13295,46.94059",
     "geom:latitude":46.94059,
     "geom:longitude":13.13295,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"206",
+    "gn:asciiname":"Flattachberg",
+    "gn:country_code":"AT",
+    "gn:dem":965,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703877,
+    "gn:latitude":46.94059,
+    "gn:longitude":13.13295,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Flattachberg",
     "gn:population":98,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838261 (Flattach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703877: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703877"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010345,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Flattachberg",
     "wof:parent_id":1108838261,
     "wof:placetype":"locality",

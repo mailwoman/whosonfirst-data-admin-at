@@ -9,7 +9,20 @@
     "geom:bbox":"14.80605,48.21095,14.80605,48.21095",
     "geom:latitude":48.21095,
     "geom:longitude":14.80605,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"411",
+    "gn:asciiname":"Reitberg",
+    "gn:country_code":"AT",
+    "gn:dem":353,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695195,
+    "gn:latitude":48.21095,
+    "gn:longitude":14.80605,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Reitberg",
     "gn:population":46,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835617 (Saxen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695195: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695195"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010057,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Reitberg",
     "wof:parent_id":1108835617,
     "wof:placetype":"locality",

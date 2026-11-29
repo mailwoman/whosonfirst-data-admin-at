@@ -9,7 +9,20 @@
     "geom:bbox":"13.10244,46.74851,13.10244,46.74851",
     "geom:latitude":46.74851,
     "geom:longitude":13.10244,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"206",
+    "gn:asciiname":"Grientschnig",
+    "gn:country_code":"AT",
+    "gn:dem":733,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11670479,
+    "gn:latitude":46.74851,
+    "gn:longitude":13.10244,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Grientschnig",
     "gn:population":52,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838255 (Dellach Im Drautal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11670479: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11670479"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009651,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Grientschnig",
     "wof:parent_id":1108838255,
     "wof:placetype":"locality",

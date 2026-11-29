@@ -9,7 +9,20 @@
     "geom:bbox":"13.49229,47.92627,13.49229,47.92627",
     "geom:latitude":47.92627,
     "geom:longitude":13.49229,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"417",
+    "gn:asciiname":"Lohened",
+    "gn:country_code":"AT",
+    "gn:dem":550,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919875,
+    "gn:latitude":47.92627,
+    "gn:longitude":13.49229,
+    "gn:modification_date":"2018-08-24",
+    "gn:name":"Lohened",
     "gn:population":174,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836493 (St. Georgen im Attergau), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919875: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919875"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010986,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Lohened",
     "wof:parent_id":1108836493,
     "wof:placetype":"locality",

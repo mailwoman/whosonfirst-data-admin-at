@@ -9,7 +9,20 @@
     "geom:bbox":"13.09291,47.9128,13.09291,47.9128",
     "geom:latitude":47.9128,
     "geom:longitude":13.09291,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"503",
+    "gn:asciiname":"Schoengumprechting",
+    "gn:country_code":"AT",
+    "gn:dem":584,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11746164,
+    "gn:latitude":47.9128,
+    "gn:longitude":13.09291,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Sch\u00f6ngumprechting",
     "gn:population":295,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837191 (Seekirchen am Wallersee), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746164: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746164"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010473,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Sch\u00f6ngumprechting",
     "wof:parent_id":1108837191,
     "wof:placetype":"locality",

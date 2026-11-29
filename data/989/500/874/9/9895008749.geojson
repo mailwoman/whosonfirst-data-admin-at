@@ -9,7 +9,20 @@
     "geom:bbox":"14.34196,47.18948,14.34196,47.18948",
     "geom:latitude":47.18948,
     "geom:longitude":14.34196,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"614",
+    "gn:asciiname":"Schoenberg-Lachtal",
+    "gn:country_code":"AT",
+    "gn:dem":935,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11594519,
+    "gn:latitude":47.18948,
+    "gn:longitude":14.34196,
+    "gn:modification_date":"2017-07-03",
+    "gn:name":"Sch\u00f6nberg-Lachtal",
     "gn:population":418,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838785 (Oberw\u00f6lz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11594519: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11594519"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008749,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Sch\u00f6nberg-Lachtal",
     "wof:parent_id":1108838785,
     "wof:placetype":"locality",

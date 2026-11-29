@@ -9,7 +9,20 @@
     "geom:bbox":"14.92873,47.95443,14.92873,47.95443",
     "geom:latitude":47.95443,
     "geom:longitude":14.92873,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"305",
+    "gn:asciiname":"Haselgraben",
+    "gn:country_code":"AT",
+    "gn:dem":447,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919703,
+    "gn:latitude":47.95443,
+    "gn:longitude":14.92873,
+    "gn:modification_date":"2018-08-20",
+    "gn:name":"Haselgraben",
     "gn:population":227,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836827 (Ybbsitz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919703: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919703"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010961,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Haselgraben",
     "wof:parent_id":1108836827,
     "wof:placetype":"locality",

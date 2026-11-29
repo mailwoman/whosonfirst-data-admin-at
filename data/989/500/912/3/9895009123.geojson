@@ -9,7 +9,20 @@
     "geom:bbox":"13.52893,48.18709,13.52893,48.18709",
     "geom:latitude":48.18709,
     "geom:longitude":13.52893,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"412",
+    "gn:asciiname":"Woetzling",
+    "gn:country_code":"AT",
+    "gn:dem":486,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669030,
+    "gn:latitude":48.18709,
+    "gn:longitude":13.52893,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"W\u00f6tzling",
     "gn:population":21,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835643 (Hohenzell), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669030: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669030"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009123,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"W\u00f6tzling",
     "wof:parent_id":1108835643,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"13.40984,48.22081,13.40984,48.22081",
     "geom:latitude":48.22081,
     "geom:longitude":13.40984,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"412",
+    "gn:asciiname":"Blindenhofen",
+    "gn:country_code":"AT",
+    "gn:dem":439,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669012,
+    "gn:latitude":48.22081,
+    "gn:longitude":13.40984,
+    "gn:modification_date":"2017-08-09",
+    "gn:name":"Blindenhofen",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835655 (Mehrnbach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669012: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669012"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895009105,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Blindenhofen",
     "wof:parent_id":1108835655,
     "wof:placetype":"locality",

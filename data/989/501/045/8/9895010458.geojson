@@ -9,7 +9,20 @@
     "geom:bbox":"13.68922,46.82931,13.68922,46.82931",
     "geom:latitude":46.82931,
     "geom:longitude":13.68922,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"206",
+    "gn:asciiname":"Ebene",
+    "gn:country_code":"AT",
+    "gn:dem":1125,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11746109,
+    "gn:latitude":46.82931,
+    "gn:longitude":13.68922,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Ebene",
     "gn:population":24,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838289 (Radenthein), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746109: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746109"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010458,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Ebene",
     "wof:parent_id":1108838289,
     "wof:placetype":"locality",

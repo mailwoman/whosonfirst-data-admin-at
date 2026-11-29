@@ -9,7 +9,20 @@
     "geom:bbox":"13.44293,48.17542,13.44293,48.17542",
     "geom:latitude":48.17542,
     "geom:longitude":13.44293,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"412",
+    "gn:asciiname":"Hoerzing",
+    "gn:country_code":"AT",
+    "gn:dem":541,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694731,
+    "gn:latitude":48.17542,
+    "gn:longitude":13.44293,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"H\u00f6rzing",
     "gn:population":19,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835663 (Neuhofen im Innkreis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694731: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694731"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009928,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"H\u00f6rzing",
     "wof:parent_id":1108835663,
     "wof:placetype":"locality",

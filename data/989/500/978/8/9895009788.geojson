@@ -9,7 +9,20 @@
     "geom:bbox":"13.55554,46.78099,13.55554,46.78099",
     "geom:latitude":46.78099,
     "geom:longitude":13.55554,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"206",
+    "gn:asciiname":"Unterzmoeln",
+    "gn:country_code":"AT",
+    "gn:dem":694,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694235,
+    "gn:latitude":46.78099,
+    "gn:longitude":13.55554,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Unterzm\u00f6ln",
     "gn:population":5,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838301 (Spittal An Der Drau), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694235: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694235"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009788,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Unterzm\u00f6ln",
     "wof:parent_id":1108838301,
     "wof:placetype":"locality",

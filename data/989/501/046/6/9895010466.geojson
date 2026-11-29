@@ -9,7 +9,20 @@
     "geom:bbox":"13.84269,48.22416,13.84269,48.22416",
     "geom:latitude":48.22416,
     "geom:longitude":13.84269,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"408",
+    "gn:asciiname":"Fischleithen",
+    "gn:country_code":"AT",
+    "gn:dem":356,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11746118,
+    "gn:latitude":48.22416,
+    "gn:longitude":13.84269,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Fischleithen",
     "gn:population":78,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835225 (Schl\u00fc\u00dflberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746118: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746118"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010466,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Fischleithen",
     "wof:parent_id":1108835225,
     "wof:placetype":"locality",

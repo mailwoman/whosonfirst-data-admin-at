@@ -9,7 +9,20 @@
     "geom:bbox":"13.67665,48.46293,13.67665,48.46293",
     "geom:latitude":48.46293,
     "geom:longitude":13.67665,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"414",
+    "gn:asciiname":"Pratztrum",
+    "gn:country_code":"AT",
+    "gn:dem":649,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694706,
+    "gn:latitude":48.46293,
+    "gn:longitude":13.67665,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Pratztrum",
     "gn:population":25,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836047 (Kopfing im Innkreis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694706: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694706"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009905,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Pratztrum",
     "wof:parent_id":1108836047,
     "wof:placetype":"locality",

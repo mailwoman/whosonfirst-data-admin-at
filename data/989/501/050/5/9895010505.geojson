@@ -9,7 +9,20 @@
     "geom:bbox":"14.79322,47.95191,14.79322,47.95191",
     "geom:latitude":47.95191,
     "geom:longitude":14.79322,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"303",
+    "gn:asciiname":"Zell-Arzberg",
+    "gn:country_code":"AT",
+    "gn:dem":377,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11746591,
+    "gn:latitude":47.95191,
+    "gn:longitude":14.79322,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Zell-Arzberg",
     "gn:population":1536,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835029 (Waidhofen an der Ybbs), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746591: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746591"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010505,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Zell-Arzberg",
     "wof:parent_id":1108835029,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"14.95376,48.16973,14.95376,48.16973",
     "geom:latitude":48.16973,
     "geom:longitude":14.95376,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"305",
+    "gn:asciiname":"Kleinwolfstein",
+    "gn:country_code":"AT",
+    "gn:dem":347,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11905971,
+    "gn:latitude":48.16973,
+    "gn:longitude":14.95376,
+    "gn:modification_date":"2018-08-16",
+    "gn:name":"Kleinwolfstein",
     "gn:population":293,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836181 (Neustadtl an der Donau), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11905971: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11905971"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010912,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Kleinwolfstein",
     "wof:parent_id":1108836181,
     "wof:placetype":"locality",

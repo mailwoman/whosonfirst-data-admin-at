@@ -9,7 +9,20 @@
     "geom:bbox":"15.88623,48.00951,15.88623,48.00951",
     "geom:latitude":48.00951,
     "geom:longitude":15.88623,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"314",
+    "gn:asciiname":"Laabach",
+    "gn:country_code":"AT",
+    "gn:dem":537,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669272,
+    "gn:latitude":48.00951,
+    "gn:longitude":15.88623,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Laabach",
     "gn:population":155,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835339 (Kaumberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669272: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669272"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009314,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Laabach",
     "wof:parent_id":1108835339,
     "wof:placetype":"locality",

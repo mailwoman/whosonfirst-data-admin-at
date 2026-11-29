@@ -9,7 +9,20 @@
     "geom:bbox":"11.6,47.28333,11.6,47.28333",
     "geom:latitude":47.28333,
     "geom:longitude":11.6,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"703",
+    "gn:asciiname":"Wattenberg",
+    "gn:country_code":"AT",
+    "gn:dem":782,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":2761835,
+    "gn:latitude":47.28333,
+    "gn:longitude":11.6,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Wattenberg",
     "gn:population":739,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837639 (Wattenberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2761835: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2761835"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008590,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Wattenberg",
     "wof:parent_id":1108837639,
     "wof:placetype":"locality",

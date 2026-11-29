@@ -9,6 +9,19 @@
     "geom:bbox":"13.42807,47.54307,13.42807,47.54307",
     "geom:latitude":47.54307,
     "geom:longitude":13.42807,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"502",
+    "gn:asciiname":"Weinau",
+    "gn:country_code":"AT",
+    "gn:dem":915,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13527263,
+    "gn:latitude":47.54307,
+    "gn:longitude":13.42807,
+    "gn:modification_date":"2025-10-09",
+    "gn:name":"Weinau",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837085 (Annaberg-Lung\u00f6tz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13527263: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13527263"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895011064,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Weinau",
     "wof:parent_id":1108837085,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"14.10334,47.97908,14.10334,47.97908",
     "geom:latitude":47.97908,
     "geom:longitude":14.10334,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"409",
+    "gn:asciiname":"Strienzing",
+    "gn:country_code":"AT",
+    "gn:dem":413,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11819484,
+    "gn:latitude":47.97908,
+    "gn:longitude":14.10334,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Strienzing",
     "gn:population":641,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835513 (Wartberg an der Krems), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11819484: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11819484"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010727,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Strienzing",
     "wof:parent_id":1108835513,
     "wof:placetype":"locality",
