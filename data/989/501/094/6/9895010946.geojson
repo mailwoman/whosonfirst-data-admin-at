@@ -9,7 +9,20 @@
     "geom:bbox":"13.74995,47.8139,13.74995,47.8139",
     "geom:latitude":47.8139,
     "geom:longitude":13.74995,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"407",
+    "gn:asciiname":"Kohlstatt",
+    "gn:country_code":"AT",
+    "gn:dem":516,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919670,
+    "gn:latitude":47.8139,
+    "gn:longitude":13.74995,
+    "gn:modification_date":"2018-08-18",
+    "gn:name":"Kohlstatt",
     "gn:population":340,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835129 (Ebensee), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919670: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919670"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010946,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Kohlstatt",
     "wof:parent_id":1108835129,
     "wof:placetype":"locality",

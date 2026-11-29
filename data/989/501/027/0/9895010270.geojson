@@ -9,7 +9,20 @@
     "geom:bbox":"14.22772,46.9134,14.22772,46.9134",
     "geom:latitude":46.9134,
     "geom:longitude":14.22772,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"205",
+    "gn:asciiname":"Wurz",
+    "gn:country_code":"AT",
+    "gn:dem":1162,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696237,
+    "gn:latitude":46.9134,
+    "gn:longitude":14.22772,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Wurz",
     "gn:population":3,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838245 (Weitensfeld Im Gurktal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696237: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696237"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010270,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Wurz",
     "wof:parent_id":1108838245,
     "wof:placetype":"locality",

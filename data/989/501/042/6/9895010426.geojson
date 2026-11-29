@@ -9,7 +9,20 @@
     "geom:bbox":"14.80983,48.30247,14.80983,48.30247",
     "geom:latitude":48.30247,
     "geom:longitude":14.80983,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"411",
+    "gn:asciiname":"Mitter-Pabneukirchen",
+    "gn:country_code":"AT",
+    "gn:dem":543,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11746072,
+    "gn:latitude":48.30247,
+    "gn:longitude":14.80983,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Mitter-Pabneukirchen",
     "gn:population":81,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835599 (Pabneukirchen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746072: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746072"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010426,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Mitter-Pabneukirchen",
     "wof:parent_id":1108835599,
     "wof:placetype":"locality",

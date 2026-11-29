@@ -9,6 +9,19 @@
     "geom:bbox":"16.0798,46.8542,16.0798,46.8542",
     "geom:latitude":46.8542,
     "geom:longitude":16.0798,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"105",
+    "gn:asciiname":"Pelzereck",
+    "gn:country_code":"AT",
+    "gn:dem":363,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2608290,
+    "gn:latitude":46.8542,
+    "gn:longitude":16.0798,
+    "gn:modification_date":"2020-07-18",
+    "gn:name":"Pelzereck",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838537 (Minihof-Liebau), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2608290: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2608290"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895008580,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Pelzereck",
     "wof:parent_id":1108838537,
     "wof:placetype":"locality",

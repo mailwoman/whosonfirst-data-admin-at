@@ -9,7 +9,20 @@
     "geom:bbox":"12.59634,47.27725,12.59634,47.27725",
     "geom:latitude":47.27725,
     "geom:longitude":12.59634,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"506",
+    "gn:asciiname":"Schwarzenbach",
+    "gn:country_code":"AT",
+    "gn:dem":771,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669117,
+    "gn:latitude":47.27725,
+    "gn:longitude":12.59634,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Schwarzenbach",
     "gn:population":60,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837245 (Uttendorf), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669117: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669117"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009190,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Schwarzenbach",
     "wof:parent_id":1108837245,
     "wof:placetype":"locality",

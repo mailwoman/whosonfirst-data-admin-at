@@ -9,7 +9,20 @@
     "geom:bbox":"12.41667,47.3,12.41667,47.3",
     "geom:latitude":47.3,
     "geom:longitude":12.41667,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"506",
+    "gn:asciiname":"Jochberg",
+    "gn:country_code":"AT",
+    "gn:dem":1124,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2775069,
+    "gn:latitude":47.3,
+    "gn:longitude":12.41667,
+    "gn:modification_date":"2026-04-02",
+    "gn:name":"Jochberg",
     "gn:population":16,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837221 (Mittersill), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2775069: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2775069"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008681,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Jochberg",
     "wof:parent_id":1108837221,
     "wof:placetype":"locality",

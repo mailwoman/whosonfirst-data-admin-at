@@ -9,6 +9,19 @@
     "geom:bbox":"14.56152,48.27425,14.56152,48.27425",
     "geom:latitude":48.27425,
     "geom:longitude":14.56152,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"411",
+    "gn:asciiname":"Wasserburg",
+    "gn:country_code":"AT",
+    "gn:dem":264,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":11694166,
+    "gn:latitude":48.27425,
+    "gn:longitude":14.56152,
+    "gn:modification_date":"2017-09-07",
+    "gn:name":"Wasserburg",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835619 (Schwertberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694166: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694166"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895009734,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Wasserburg",
     "wof:parent_id":1108835619,
     "wof:placetype":"locality",

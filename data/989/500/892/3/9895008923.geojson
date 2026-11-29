@@ -9,7 +9,20 @@
     "geom:bbox":"13.88238,48.31517,13.88238,48.31517",
     "geom:latitude":48.31517,
     "geom:longitude":13.88238,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"408",
+    "gn:asciiname":"Gfoell",
+    "gn:country_code":"AT",
+    "gn:dem":403,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668757,
+    "gn:latitude":48.31517,
+    "gn:longitude":13.88238,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Gf\u00f6ll",
     "gn:population":37,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835233 (Waizenkirchen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668757: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668757"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008923,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Gf\u00f6ll",
     "wof:parent_id":1108835233,
     "wof:placetype":"locality",

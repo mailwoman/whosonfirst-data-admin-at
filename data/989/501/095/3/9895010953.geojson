@@ -9,7 +9,20 @@
     "geom:bbox":"14.33119,48.16315,14.33119,48.16315",
     "geom:latitude":48.16315,
     "geom:longitude":14.33119,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"410",
+    "gn:asciiname":"Doerfl",
+    "gn:country_code":"AT",
+    "gn:dem":322,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919678,
+    "gn:latitude":48.16315,
+    "gn:longitude":14.33119,
+    "gn:modification_date":"2018-08-18",
+    "gn:name":"D\u00f6rfl",
     "gn:population":290,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835549 (Niederneukirchen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919678: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919678"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010953,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"D\u00f6rfl",
     "wof:parent_id":1108835549,
     "wof:placetype":"locality",

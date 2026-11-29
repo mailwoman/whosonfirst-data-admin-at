@@ -9,7 +9,20 @@
     "geom:bbox":"14.70093,46.70273,14.70093,46.70273",
     "geom:latitude":46.70273,
     "geom:longitude":14.70093,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"208",
+    "gn:asciiname":"Untergrafenbach",
+    "gn:country_code":"AT",
+    "gn:dem":544,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696288,
+    "gn:latitude":46.70273,
+    "gn:longitude":14.70093,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Untergrafenbach",
     "gn:population":14,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838121 (Griffen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696288: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696288"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010315,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Untergrafenbach",
     "wof:parent_id":1108838121,
     "wof:placetype":"locality",

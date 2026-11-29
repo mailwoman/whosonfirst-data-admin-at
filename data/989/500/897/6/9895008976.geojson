@@ -9,7 +9,20 @@
     "geom:bbox":"14.54126,48.48072,14.54126,48.48072",
     "geom:latitude":48.48072,
     "geom:longitude":14.54126,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"406",
+    "gn:asciiname":"Edelhof",
+    "gn:country_code":"AT",
+    "gn:dem":696,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668867,
+    "gn:latitude":48.48072,
+    "gn:longitude":14.54126,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Edelhof",
     "gn:population":21,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835079 (Lasberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668867: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668867"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008976,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Edelhof",
     "wof:parent_id":1108835079,
     "wof:placetype":"locality",

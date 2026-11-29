@@ -9,7 +9,20 @@
     "geom:bbox":"13.45061,48.11918,13.45061,48.11918",
     "geom:latitude":48.11918,
     "geom:longitude":13.45061,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"412",
+    "gn:asciiname":"Wirglau",
+    "gn:country_code":"AT",
+    "gn:dem":614,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668967,
+    "gn:latitude":48.11918,
+    "gn:longitude":13.45061,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Wirglau",
     "gn:population":32,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835699 (Waldzell), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668967: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668967"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009062,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Wirglau",
     "wof:parent_id":1108835699,
     "wof:placetype":"locality",

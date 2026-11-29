@@ -9,6 +9,19 @@
     "geom:bbox":"9.66178,47.36442,9.66178,47.36442",
     "geom:latitude":47.36442,
     "geom:longitude":9.66178,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"803",
+    "gn:asciiname":"Hohenems Im Sand",
+    "gn:country_code":"AT",
+    "gn:dem":409,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12253558,
+    "gn:latitude":47.36442,
+    "gn:longitude":9.66178,
+    "gn:modification_date":"2021-07-05",
+    "gn:name":"Hohenems Im Sand",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837963 (Hohenems), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12253558: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12253558"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895011020,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Hohenems Im Sand",
     "wof:parent_id":1108837963,
     "wof:placetype":"locality",

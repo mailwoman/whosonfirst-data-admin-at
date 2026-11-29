@@ -9,7 +9,20 @@
     "geom:bbox":"14.55973,48.11766,14.55973,48.11766",
     "geom:latitude":48.11766,
     "geom:longitude":14.55973,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"305",
+    "gn:asciiname":"Edelhof",
+    "gn:country_code":"AT",
+    "gn:dem":341,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919608,
+    "gn:latitude":48.11766,
+    "gn:longitude":14.55973,
+    "gn:modification_date":"2018-08-18",
+    "gn:name":"Edelhof",
     "gn:population":622,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835427 (Haag), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919608: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919608"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010929,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Edelhof",
     "wof:parent_id":1108835427,
     "wof:placetype":"locality",

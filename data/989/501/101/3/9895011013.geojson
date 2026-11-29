@@ -9,6 +9,19 @@
     "geom:bbox":"9.67335,47.36111,9.67335,47.36111",
     "geom:latitude":47.36111,
     "geom:longitude":9.67335,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"803",
+    "gn:asciiname":"Rossa",
+    "gn:country_code":"AT",
+    "gn:dem":411,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12253423,
+    "gn:latitude":47.36111,
+    "gn:longitude":9.67335,
+    "gn:modification_date":"2021-06-22",
+    "gn:name":"Rossa",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837963 (Hohenems), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12253423: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12253423"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895011013,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Rossa",
     "wof:parent_id":1108837963,
     "wof:placetype":"locality",

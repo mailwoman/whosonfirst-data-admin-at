@@ -9,7 +9,20 @@
     "geom:bbox":"14.02396,48.4789,14.02396,48.4789",
     "geom:latitude":48.4789,
     "geom:longitude":14.02396,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"413",
+    "gn:asciiname":"Schoergenhub",
+    "gn:country_code":"AT",
+    "gn:dem":550,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695166,
+    "gn:latitude":48.4789,
+    "gn:longitude":14.02396,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Sch\u00f6rgenhub",
     "gn:population":25,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835963 (Kleinzell im M\u00fchlkreis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695166: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695166"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010036,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Sch\u00f6rgenhub",
     "wof:parent_id":1108835963,
     "wof:placetype":"locality",

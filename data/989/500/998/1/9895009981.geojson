@@ -9,7 +9,20 @@
     "geom:bbox":"13.5797,48.15624,13.5797,48.15624",
     "geom:latitude":48.15624,
     "geom:longitude":13.5797,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"412",
+    "gn:asciiname":"Moos",
+    "gn:country_code":"AT",
+    "gn:dem":548,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695003,
+    "gn:latitude":48.15624,
+    "gn:longitude":13.5797,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Moos",
     "gn:population":41,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835633 (Eberschwang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695003: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695003"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009981,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Moos",
     "wof:parent_id":1108835633,
     "wof:placetype":"locality",

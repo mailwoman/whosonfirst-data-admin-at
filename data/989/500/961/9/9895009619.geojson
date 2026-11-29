@@ -9,7 +9,20 @@
     "geom:bbox":"13.69553,48.33143,13.69553,48.33143",
     "geom:latitude":48.33143,
     "geom:longitude":13.69553,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"414",
+    "gn:asciiname":"Altenseng",
+    "gn:country_code":"AT",
+    "gn:dem":430,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11670420,
+    "gn:latitude":48.33143,
+    "gn:longitude":13.69553,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Altenseng",
     "gn:population":13,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836023 (Altschwendt), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11670420: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11670420"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009619,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Altenseng",
     "wof:parent_id":1108836023,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"16.02506,47.23,16.02506,47.23",
     "geom:latitude":47.23,
     "geom:longitude":16.02506,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"622",
+    "gn:asciiname":"Hartl",
+    "gn:country_code":"AT",
+    "gn:dem":427,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11048248,
+    "gn:latitude":47.23,
+    "gn:longitude":16.02506,
+    "gn:modification_date":"2016-01-09",
+    "gn:name":"Hartl",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108839093 (Buch-St. Magdalena), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11048248: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11048248"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895008742,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Hartl",
     "wof:parent_id":1108839093,
     "wof:placetype":"locality",

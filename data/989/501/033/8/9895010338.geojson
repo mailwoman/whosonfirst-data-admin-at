@@ -9,7 +9,20 @@
     "geom:bbox":"13.57404,46.81898,13.57404,46.81898",
     "geom:latitude":46.81898,
     "geom:longitude":13.57404,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"206",
+    "gn:asciiname":"Hohengass",
+    "gn:country_code":"AT",
+    "gn:dem":908,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703658,
+    "gn:latitude":46.81898,
+    "gn:longitude":13.57404,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Hohenga\u00df",
     "gn:population":28,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838279 (Millstatt), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703658: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703658"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010338,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Hohenga\u00df",
     "wof:parent_id":1108838279,
     "wof:placetype":"locality",

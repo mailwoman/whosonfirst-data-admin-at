@@ -9,6 +9,19 @@
     "geom:bbox":"15.03599,48.78001,15.03599,48.78001",
     "geom:latitude":48.78001,
     "geom:longitude":15.03599,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"309",
+    "gn:asciiname":"Anderlfabrik",
+    "gn:country_code":"AT",
+    "gn:dem":532,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669385,
+    "gn:latitude":48.78001,
+    "gn:longitude":15.03599,
+    "gn:modification_date":"2017-08-11",
+    "gn:name":"Anderlfabrik",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835365 (Hoheneich), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669385: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669385"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895009423,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Anderlfabrik",
     "wof:parent_id":1108835365,
     "wof:placetype":"locality",

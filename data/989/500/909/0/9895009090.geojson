@@ -9,7 +9,20 @@
     "geom:bbox":"13.37744,48.19044,13.37744,48.19044",
     "geom:latitude":48.19044,
     "geom:longitude":13.37744,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"412",
+    "gn:asciiname":"Grading",
+    "gn:country_code":"AT",
+    "gn:dem":444,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668997,
+    "gn:latitude":48.19044,
+    "gn:longitude":13.37744,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Grading",
     "gn:population":23,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835657 (Mettmach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668997: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668997"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009090,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Grading",
     "wof:parent_id":1108835657,
     "wof:placetype":"locality",

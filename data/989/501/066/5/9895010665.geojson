@@ -9,7 +9,20 @@
     "geom:bbox":"15.06148,48.06466,15.06148,48.06466",
     "geom:latitude":48.06466,
     "geom:longitude":15.06148,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"320",
+    "gn:asciiname":"Hausberg",
+    "gn:country_code":"AT",
+    "gn:dem":313,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11747617,
+    "gn:latitude":48.06466,
+    "gn:longitude":15.06148,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Hausberg",
     "gn:population":44,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835725 (Steinakirchen am Forst), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11747617: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11747617"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010665,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Hausberg",
     "wof:parent_id":1108835725,
     "wof:placetype":"locality",

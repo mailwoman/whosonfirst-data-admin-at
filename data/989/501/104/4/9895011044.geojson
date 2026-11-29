@@ -9,6 +9,19 @@
     "geom:bbox":"13.34609,47.42286,13.34609,47.42286",
     "geom:latitude":47.42286,
     "geom:longitude":13.34609,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"504",
+    "gn:asciiname":"Niedernfritz",
+    "gn:country_code":"AT",
+    "gn:dem":843,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405498,
+    "gn:latitude":47.42286,
+    "gn:longitude":13.34609,
+    "gn:modification_date":"2025-06-25",
+    "gn:name":"Niedernfritz",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837001 (Eben im Pongau), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405498: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405498"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895011044,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Niedernfritz",
     "wof:parent_id":1108837001,
     "wof:placetype":"locality",

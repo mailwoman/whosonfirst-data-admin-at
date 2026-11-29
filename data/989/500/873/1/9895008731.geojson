@@ -9,7 +9,20 @@
     "geom:bbox":"15.33897,47.00426,15.33897,47.00426",
     "geom:latitude":47.00426,
     "geom:longitude":15.33897,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"606",
+    "gn:asciiname":"Attendorf",
+    "gn:country_code":"AT",
+    "gn:dem":383,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":2782292,
+    "gn:latitude":47.00426,
+    "gn:longitude":15.33897,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Attendorf",
     "gn:population":362,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108839191 (Haselsdorf-Tobelbad), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2782292: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2782292"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008731,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Attendorf",
     "wof:parent_id":1108839191,
     "wof:placetype":"locality",

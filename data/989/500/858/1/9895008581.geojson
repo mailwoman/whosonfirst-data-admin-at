@@ -9,6 +9,19 @@
     "geom:bbox":"10.49011,46.93029,10.49011,46.93029",
     "geom:latitude":46.93029,
     "geom:longitude":10.49011,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"706",
+    "gn:asciiname":"Hochfinstermunz",
+    "gn:country_code":"AT",
+    "gn:dem":1123,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2660330,
+    "gn:latitude":46.93029,
+    "gn:longitude":10.49011,
+    "gn:modification_date":"2017-09-19",
+    "gn:name":"Hochfinsterm\u00fcnz",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837311 (Nauders), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2660330: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2660330"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895008581,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Hochfinsterm\u00fcnz",
     "wof:parent_id":1108837311,
     "wof:placetype":"locality",

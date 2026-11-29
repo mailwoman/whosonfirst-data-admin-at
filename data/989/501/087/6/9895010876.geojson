@@ -9,7 +9,20 @@
     "geom:bbox":"13.94996,47.46179,13.94996,47.46179",
     "geom:latitude":47.46179,
     "geom:longitude":13.94996,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"612",
+    "gn:asciiname":"Mitterberg",
+    "gn:country_code":"AT",
+    "gn:dem":797,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11903673,
+    "gn:latitude":47.46179,
+    "gn:longitude":13.94996,
+    "gn:modification_date":"2018-07-30",
+    "gn:name":"Mitterberg",
     "gn:population":871,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838899 (Mitterberg-St. Martin), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11903673: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11903673"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010876,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Mitterberg",
     "wof:parent_id":1108838899,
     "wof:placetype":"locality",

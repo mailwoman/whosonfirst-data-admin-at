@@ -9,7 +9,20 @@
     "geom:bbox":"15.34588,48.13697,15.34588,48.13697",
     "geom:latitude":48.13697,
     "geom:longitude":15.34588,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"315",
+    "gn:asciiname":"Loitsbach",
+    "gn:country_code":"AT",
+    "gn:dem":277,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668674,
+    "gn:latitude":48.13697,
+    "gn:longitude":15.34588,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Loitsbach",
     "gn:population":29,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108834887 (Mank), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668674: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668674"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008873,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Loitsbach",
     "wof:parent_id":1108834887,
     "wof:placetype":"locality",

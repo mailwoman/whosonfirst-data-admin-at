@@ -9,7 +9,20 @@
     "geom:bbox":"13.25046,47.98897,13.25046,47.98897",
     "geom:latitude":47.98897,
     "geom:longitude":13.25046,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"503",
+    "gn:asciiname":"Latein",
+    "gn:country_code":"AT",
+    "gn:dem":564,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669076,
+    "gn:latitude":47.98897,
+    "gn:longitude":13.25046,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Latein",
     "gn:population":76,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837183 (Stra\u00dfwalchen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669076: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669076"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009163,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Latein",
     "wof:parent_id":1108837183,
     "wof:placetype":"locality",

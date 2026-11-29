@@ -9,7 +9,20 @@
     "geom:bbox":"13.08836,48.10064,13.08836,48.10064",
     "geom:latitude":48.10064,
     "geom:longitude":13.08836,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"404",
+    "gn:asciiname":"Pfaffing",
+    "gn:country_code":"AT",
+    "gn:dem":490,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11610145,
+    "gn:latitude":48.10064,
+    "gn:longitude":13.08836,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Pfaffing",
     "gn:population":21,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108834777 (Pischelsdorf am Engelbach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11610145: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11610145"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008753,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Pfaffing",
     "wof:parent_id":1108834777,
     "wof:placetype":"locality",

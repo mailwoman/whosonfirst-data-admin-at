@@ -9,7 +9,20 @@
     "geom:bbox":"14.78262,48.44497,14.78262,48.44497",
     "geom:latitude":48.44497,
     "geom:longitude":14.78262,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"406",
+    "gn:asciiname":"Obermuehl",
+    "gn:country_code":"AT",
+    "gn:dem":633,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695152,
+    "gn:latitude":48.44497,
+    "gn:longitude":14.78262,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Oberm\u00fchl",
     "gn:population":113,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835105 (Unterwei\u00dfenbach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695152: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695152"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010023,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Oberm\u00fchl",
     "wof:parent_id":1108835105,
     "wof:placetype":"locality",

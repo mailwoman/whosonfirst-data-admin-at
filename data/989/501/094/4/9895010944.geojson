@@ -9,7 +9,20 @@
     "geom:bbox":"14.5259,48.24087,14.5259,48.24087",
     "geom:latitude":48.24087,
     "geom:longitude":14.5259,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"411",
+    "gn:asciiname":"Vormarkt",
+    "gn:country_code":"AT",
+    "gn:dem":246,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919667,
+    "gn:latitude":48.24087,
+    "gn:longitude":14.5259,
+    "gn:modification_date":"2018-08-18",
+    "gn:name":"Vormarkt",
     "gn:population":344,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835589 (Mauthausen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919667: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919667"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010944,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Vormarkt",
     "wof:parent_id":1108835589,
     "wof:placetype":"locality",

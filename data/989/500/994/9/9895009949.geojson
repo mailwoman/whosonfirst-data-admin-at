@@ -9,7 +9,20 @@
     "geom:bbox":"13.73926,47.95737,13.73926,47.95737",
     "geom:latitude":47.95737,
     "geom:longitude":13.73926,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"417",
+    "gn:asciiname":"Tiefenweg",
+    "gn:country_code":"AT",
+    "gn:dem":481,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694957,
+    "gn:latitude":47.95737,
+    "gn:longitude":13.73926,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Tiefenweg",
     "gn:population":84,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836487 (Regau), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694957: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694957"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009949,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Tiefenweg",
     "wof:parent_id":1108836487,
     "wof:placetype":"locality",

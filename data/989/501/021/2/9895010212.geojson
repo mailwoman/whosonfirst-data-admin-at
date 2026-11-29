@@ -9,6 +9,19 @@
     "geom:bbox":"15.51373,48.65721,15.51373,48.65721",
     "geom:latitude":48.65721,
     "geom:longitude":15.51373,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"311",
+    "gn:asciiname":"Greilleinstein",
+    "gn:country_code":"AT",
+    "gn:dem":448,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695760,
+    "gn:latitude":48.65721,
+    "gn:longitude":15.51373,
+    "gn:modification_date":"2017-09-19",
+    "gn:name":"Greilleinstein",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835921 (R\u00f6hrenbach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695760: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695760"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895010212,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Greilleinstein",
     "wof:parent_id":1108835921,
     "wof:placetype":"locality",

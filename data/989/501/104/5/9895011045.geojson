@@ -9,6 +9,20 @@
     "geom:bbox":"12.82414,47.28678,12.82414,47.28678",
     "geom:latitude":47.28678,
     "geom:longitude":12.82414,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"506",
+    "gn:asciiname":"Dorfplatz Bruck an der Grossglocknerstrasse",
+    "gn:country_code":"AT",
+    "gn:dem":781,
+    "gn:elevation":759,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405790,
+    "gn:latitude":47.28678,
+    "gn:longitude":12.82414,
+    "gn:modification_date":"2025-07-08",
+    "gn:name":"Dorfplatz Bruck an der Gro\u00dfglocknerstra\u00dfe",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837195 (Bruck an der Gro\u00dfglocknerstra\u00dfe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405790: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405790"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +76,7 @@
         }
     ],
     "wof:id":9895011045,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Dorfplatz Bruck an der Gro\u00dfglocknerstra\u00dfe",
     "wof:parent_id":1108837195,
     "wof:placetype":"locality",

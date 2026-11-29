@@ -9,6 +9,19 @@
     "geom:bbox":"12.21061,47.54452,12.21061,47.54452",
     "geom:latitude":47.54452,
     "geom:longitude":12.21061,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"705",
+    "gn:asciiname":"Hinterstein",
+    "gn:country_code":"AT",
+    "gn:dem":959,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13527107,
+    "gn:latitude":47.54452,
+    "gn:longitude":12.21061,
+    "gn:modification_date":"2025-10-06",
+    "gn:name":"Hinterstein",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837263 (Scheffau am Wilden Kaiser), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13527107: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13527107"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895011056,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Hinterstein",
     "wof:parent_id":1108837263,
     "wof:placetype":"locality",

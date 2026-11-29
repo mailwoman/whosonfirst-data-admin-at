@@ -9,7 +9,20 @@
     "geom:bbox":"13.92371,48.57754,13.92371,48.57754",
     "geom:latitude":48.57754,
     "geom:longitude":13.92371,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"413",
+    "gn:asciiname":"Rutzersdorf",
+    "gn:country_code":"AT",
+    "gn:dem":535,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11670075,
+    "gn:latitude":48.57754,
+    "gn:longitude":13.92371,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Rutzersdorf",
     "gn:population":41,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836013 (Sarleinsbach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11670075: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11670075"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009567,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Rutzersdorf",
     "wof:parent_id":1108836013,
     "wof:placetype":"locality",

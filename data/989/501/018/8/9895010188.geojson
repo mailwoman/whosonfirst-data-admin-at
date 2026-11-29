@@ -9,6 +9,19 @@
     "geom:bbox":"14.84652,48.30455,14.84652,48.30455",
     "geom:latitude":48.30455,
     "geom:longitude":14.84652,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"411",
+    "gn:asciiname":"Obereisendorf",
+    "gn:country_code":"AT",
+    "gn:dem":579,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695653,
+    "gn:latitude":48.30455,
+    "gn:longitude":14.84652,
+    "gn:modification_date":"2017-09-18",
+    "gn:name":"Obereisendorf",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835599 (Pabneukirchen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695653: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695653"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895010188,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Obereisendorf",
     "wof:parent_id":1108835599,
     "wof:placetype":"locality",

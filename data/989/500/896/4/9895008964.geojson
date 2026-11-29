@@ -9,7 +9,20 @@
     "geom:bbox":"15.44094,48.11442,15.44094,48.11442",
     "geom:latitude":48.11442,
     "geom:longitude":15.44094,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"315",
+    "gn:asciiname":"Taubenwang",
+    "gn:country_code":"AT",
+    "gn:dem":272,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668800,
+    "gn:latitude":48.11442,
+    "gn:longitude":15.44094,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Taubenwang",
     "gn:population":6,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836335 (Kilb), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668800: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668800"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008964,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Taubenwang",
     "wof:parent_id":1108836335,
     "wof:placetype":"locality",

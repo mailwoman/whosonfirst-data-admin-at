@@ -9,7 +9,20 @@
     "geom:bbox":"13.65045,48.43719,13.65045,48.43719",
     "geom:latitude":48.43719,
     "geom:longitude":13.65045,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"414",
+    "gn:asciiname":"Kopfingerdorf",
+    "gn:country_code":"AT",
+    "gn:dem":520,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694702,
+    "gn:latitude":48.43719,
+    "gn:longitude":13.65045,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Kopfingerdorf",
     "gn:population":188,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836047 (Kopfing im Innkreis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694702: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694702"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009901,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Kopfingerdorf",
     "wof:parent_id":1108836047,
     "wof:placetype":"locality",

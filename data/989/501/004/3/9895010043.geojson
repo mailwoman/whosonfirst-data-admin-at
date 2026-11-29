@@ -9,7 +9,20 @@
     "geom:bbox":"14.72631,48.2909,14.72631,48.2909",
     "geom:latitude":48.2909,
     "geom:longitude":14.72631,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"411",
+    "gn:asciiname":"Kemet",
+    "gn:country_code":"AT",
+    "gn:dem":474,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695174,
+    "gn:latitude":48.2909,
+    "gn:longitude":14.72631,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Kemet",
     "gn:population":16,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835603 (Rechberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695174: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695174"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010043,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Kemet",
     "wof:parent_id":1108835603,
     "wof:placetype":"locality",

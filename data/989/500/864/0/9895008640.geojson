@@ -9,7 +9,20 @@
     "geom:bbox":"15.91167,46.96278,15.91167,46.96278",
     "geom:latitude":46.96278,
     "geom:longitude":15.91167,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"623",
+    "gn:asciiname":"Raabau",
+    "gn:country_code":"AT",
+    "gn:dem":289,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":2768178,
+    "gn:latitude":46.96278,
+    "gn:longitude":15.91167,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Raabau",
     "gn:population":602,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108839259 (Feldbach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2768178: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2768178"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008640,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Raabau",
     "wof:parent_id":1108839259,
     "wof:placetype":"locality",

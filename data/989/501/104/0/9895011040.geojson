@@ -9,6 +9,19 @@
     "geom:bbox":"12.50057,46.7232,12.50057,46.7232",
     "geom:latitude":46.7232,
     "geom:longitude":12.50057,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"707",
+    "gn:asciiname":"Neuwinkl",
+    "gn:country_code":"AT",
+    "gn:dem":1454,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12750473,
+    "gn:latitude":46.7232,
+    "gn:longitude":12.50057,
+    "gn:modification_date":"2024-04-16",
+    "gn:name":"Neuwinkl",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837673 (Kartitsch), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12750473: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12750473"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895011040,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Neuwinkl",
     "wof:parent_id":1108837673,
     "wof:placetype":"locality",

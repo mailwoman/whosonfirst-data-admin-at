@@ -9,7 +9,20 @@
     "geom:bbox":"13.63605,48.44347,13.63605,48.44347",
     "geom:latitude":48.44347,
     "geom:longitude":13.63605,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"414",
+    "gn:asciiname":"Beharding",
+    "gn:country_code":"AT",
+    "gn:dem":502,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694694,
+    "gn:latitude":48.44347,
+    "gn:longitude":13.63605,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Beharding",
     "gn:population":18,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836047 (Kopfing im Innkreis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694694: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694694"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009894,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Beharding",
     "wof:parent_id":1108836047,
     "wof:placetype":"locality",

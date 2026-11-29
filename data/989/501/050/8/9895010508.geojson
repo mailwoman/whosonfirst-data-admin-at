@@ -9,6 +9,19 @@
     "geom:bbox":"9.65136,47.0878,9.65136,47.0878",
     "geom:latitude":47.0878,
     "geom:longitude":9.65136,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"801",
+    "gn:asciiname":"Nenzinger Himmel",
+    "gn:country_code":"AT",
+    "gn:dem":1357,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11746601,
+    "gn:latitude":47.0878,
+    "gn:longitude":9.65136,
+    "gn:modification_date":"2017-10-14",
+    "gn:name":"Nenzinger Himmel",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838015 (Nenzing), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746601: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746601"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895010508,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Nenzinger Himmel",
     "wof:parent_id":1108838015,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"13.94664,46.61263,13.94664,46.61263",
     "geom:latitude":46.61263,
     "geom:longitude":13.94664,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"207",
+    "gn:asciiname":"Zettin",
+    "gn:country_code":"AT",
+    "gn:dem":588,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11862777,
+    "gn:latitude":46.61263,
+    "gn:longitude":13.94664,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Zettin",
     "gn:population":34,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838363 (Wernberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11862777: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11862777"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010825,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Zettin",
     "wof:parent_id":1108838363,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"15.08369,48.22031,15.08369,48.22031",
     "geom:latitude":48.22031,
     "geom:longitude":15.08369,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"315",
+    "gn:asciiname":"Feldmuellerstall",
+    "gn:country_code":"AT",
+    "gn:dem":571,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694262,
+    "gn:latitude":48.22031,
+    "gn:longitude":15.08369,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Feldm\u00fcllerstall",
     "gn:population":8,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836871 (Hofamt Priel), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694262: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694262"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009811,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Feldm\u00fcllerstall",
     "wof:parent_id":1108836871,
     "wof:placetype":"locality",

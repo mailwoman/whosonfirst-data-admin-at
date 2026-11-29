@@ -9,7 +9,20 @@
     "geom:bbox":"13.68682,48.15403,13.68682,48.15403",
     "geom:latitude":48.15403,
     "geom:longitude":13.68682,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"408",
+    "gn:asciiname":"Untergmain",
+    "gn:country_code":"AT",
+    "gn:dem":520,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11670406,
+    "gn:latitude":48.15403,
+    "gn:longitude":13.68682,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Untergmain",
     "gn:population":22,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835177 (Gaspoltshofen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11670406: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11670406"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009609,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Untergmain",
     "wof:parent_id":1108835177,
     "wof:placetype":"locality",

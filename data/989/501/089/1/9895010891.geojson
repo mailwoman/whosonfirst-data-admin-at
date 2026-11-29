@@ -9,7 +9,20 @@
     "geom:bbox":"14.4366,48.28682,14.4366,48.28682",
     "geom:latitude":48.28682,
     "geom:longitude":14.4366,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"411",
+    "gn:asciiname":"Knieruebl",
+    "gn:country_code":"AT",
+    "gn:dem":299,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11903736,
+    "gn:latitude":48.28682,
+    "gn:longitude":14.4366,
+    "gn:modification_date":"2018-08-01",
+    "gn:name":"Knier\u00fcbl",
     "gn:population":272,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835587 (Luftenberg an der Donau), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11903736: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11903736"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010891,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Knier\u00fcbl",
     "wof:parent_id":1108835587,
     "wof:placetype":"locality",

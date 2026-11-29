@@ -9,7 +9,20 @@
     "geom:bbox":"13.65459,48.29573,13.65459,48.29573",
     "geom:latitude":48.29573,
     "geom:longitude":13.65459,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"414",
+    "gn:asciiname":"Habach",
+    "gn:country_code":"AT",
+    "gn:dem":402,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11670423,
+    "gn:latitude":48.29573,
+    "gn:longitude":13.65459,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Habach",
     "gn:population":39,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836057 (Riedau), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11670423: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11670423"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009622,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Habach",
     "wof:parent_id":1108836057,
     "wof:placetype":"locality",

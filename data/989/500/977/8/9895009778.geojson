@@ -9,7 +9,20 @@
     "geom:bbox":"14.28583,46.98131,14.28583,46.98131",
     "geom:latitude":46.98131,
     "geom:longitude":14.28583,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"205",
+    "gn:asciiname":"Leimersberg",
+    "gn:country_code":"AT",
+    "gn:dem":789,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694225,
+    "gn:latitude":46.98131,
+    "gn:longitude":14.28583,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Leimersberg",
     "gn:population":11,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838211 (Friesach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694225: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694225"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009778,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Leimersberg",
     "wof:parent_id":1108838211,
     "wof:placetype":"locality",

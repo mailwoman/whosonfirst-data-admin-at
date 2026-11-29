@@ -9,6 +9,19 @@
     "geom:bbox":"13.94328,46.72486,13.94328,46.72486",
     "geom:latitude":46.72486,
     "geom:longitude":13.94328,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"207",
+    "gn:asciiname":"Adelprecht",
+    "gn:country_code":"AT",
+    "gn:dem":1153,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668524,
+    "gn:latitude":46.72486,
+    "gn:longitude":13.94328,
+    "gn:modification_date":"2017-08-07",
+    "gn:name":"Adelprecht",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838325 (Arriach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668524: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668524"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895008763,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Adelprecht",
     "wof:parent_id":1108838325,
     "wof:placetype":"locality",

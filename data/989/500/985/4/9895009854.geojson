@@ -9,7 +9,20 @@
     "geom:bbox":"13.14815,48.27277,13.14815,48.27277",
     "geom:latitude":48.27277,
     "geom:longitude":13.14815,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"404",
+    "gn:asciiname":"Kaltenau",
+    "gn:country_code":"AT",
+    "gn:dem":346,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694631,
+    "gn:latitude":48.27277,
+    "gn:longitude":13.14815,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Kaltenau",
     "gn:population":21,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108834757 (Mining), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694631: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694631"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009854,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Kaltenau",
     "wof:parent_id":1108834757,
     "wof:placetype":"locality",

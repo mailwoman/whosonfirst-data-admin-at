@@ -9,6 +9,19 @@
     "geom:bbox":"13.46018,48.20268,13.46018,48.20268",
     "geom:latitude":48.20268,
     "geom:longitude":13.46018,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"412",
+    "gn:asciiname":"Schwarzenstrass",
+    "gn:country_code":"AT",
+    "gn:dem":446,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669019,
+    "gn:latitude":48.20268,
+    "gn:longitude":13.46018,
+    "gn:modification_date":"2017-08-09",
+    "gn:name":"Schwarzenstra\u00df",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835655 (Mehrnbach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669019: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669019"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895009112,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Schwarzenstra\u00df",
     "wof:parent_id":1108835655,
     "wof:placetype":"locality",

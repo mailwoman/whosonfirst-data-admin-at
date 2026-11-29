@@ -9,7 +9,20 @@
     "geom:bbox":"14.43041,46.70147,14.43041,46.70147",
     "geom:latitude":46.70147,
     "geom:longitude":14.43041,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"204",
+    "gn:asciiname":"Eixendorf",
+    "gn:country_code":"AT",
+    "gn:dem":560,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669297,
+    "gn:latitude":46.70147,
+    "gn:longitude":14.43041,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Eixendorf",
     "gn:population":154,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838199 (Magdalensberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669297: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669297"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009337,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Eixendorf",
     "wof:parent_id":1108838199,
     "wof:placetype":"locality",

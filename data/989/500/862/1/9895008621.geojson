@@ -9,7 +9,20 @@
     "geom:bbox":"15.45194,46.82111,15.45194,46.82111",
     "geom:latitude":46.82111,
     "geom:longitude":15.45194,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"610",
+    "gn:asciiname":"Sankt Nikolai im Sausal",
+    "gn:country_code":"AT",
+    "gn:dem":325,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":2766485,
+    "gn:latitude":46.82111,
+    "gn:longitude":15.45194,
+    "gn:modification_date":"2019-10-08",
+    "gn:name":"Sankt Nikolai im Sausal",
     "gn:population":294,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108839031 (St. Nikolai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2766485: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2766485"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008621,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Sankt Nikolai im Sausal",
     "wof:parent_id":1108839031,
     "wof:placetype":"locality",

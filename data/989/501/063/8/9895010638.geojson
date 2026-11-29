@@ -9,7 +9,20 @@
     "geom:bbox":"13.31672,48.30472,13.31672,48.30472",
     "geom:latitude":48.30472,
     "geom:longitude":13.31672,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"412",
+    "gn:asciiname":"Grub",
+    "gn:country_code":"AT",
+    "gn:dem":349,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11747589,
+    "gn:latitude":48.30472,
+    "gn:longitude":13.31672,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Grub",
     "gn:population":19,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835681 (St. Georgen bei Obernberg am Inn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11747589: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11747589"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010638,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Grub",
     "wof:parent_id":1108835681,
     "wof:placetype":"locality",

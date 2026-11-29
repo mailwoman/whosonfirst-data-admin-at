@@ -9,7 +9,20 @@
     "geom:bbox":"15.00556,48.0755,15.00556,48.0755",
     "geom:latitude":48.0755,
     "geom:longitude":15.00556,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"320",
+    "gn:asciiname":"Strass",
+    "gn:country_code":"AT",
+    "gn:dem":341,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11747622,
+    "gn:latitude":48.0755,
+    "gn:longitude":15.00556,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Stra\u00df",
     "gn:population":12,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835725 (Steinakirchen am Forst), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11747622: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11747622"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010670,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Stra\u00df",
     "wof:parent_id":1108835725,
     "wof:placetype":"locality",

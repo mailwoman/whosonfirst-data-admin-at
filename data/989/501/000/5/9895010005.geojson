@@ -9,7 +9,20 @@
     "geom:bbox":"13.72999,48.04435,13.72999,48.04435",
     "geom:latitude":48.04435,
     "geom:longitude":13.72999,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"417",
+    "gn:asciiname":"Ennsberg",
+    "gn:country_code":"AT",
+    "gn:dem":448,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695038,
+    "gn:latitude":48.04435,
+    "gn:longitude":13.72999,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Ennsberg",
     "gn:population":116,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836481 (P\u00fchret), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695038: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695038"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010005,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Ennsberg",
     "wof:parent_id":1108836481,
     "wof:placetype":"locality",

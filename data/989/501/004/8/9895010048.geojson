@@ -9,7 +9,20 @@
     "geom:bbox":"14.74219,48.23179,14.74219,48.23179",
     "geom:latitude":48.23179,
     "geom:longitude":14.74219,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"411",
+    "gn:asciiname":"Hehenberg",
+    "gn:country_code":"AT",
+    "gn:dem":262,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695179,
+    "gn:latitude":48.23179,
+    "gn:longitude":14.74219,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Hehenberg",
     "gn:population":1,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835569 (Arbing), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695179: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695179"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010048,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Hehenberg",
     "wof:parent_id":1108835569,
     "wof:placetype":"locality",

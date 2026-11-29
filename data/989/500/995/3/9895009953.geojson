@@ -9,7 +9,20 @@
     "geom:bbox":"12.82572,47.48789,12.82572,47.48789",
     "geom:latitude":47.48789,
     "geom:longitude":12.82572,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"506",
+    "gn:asciiname":"Hohlwegen",
+    "gn:country_code":"AT",
+    "gn:dem":696,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694962,
+    "gn:latitude":47.48789,
+    "gn:longitude":12.82572,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Hohlwegen",
     "gn:population":64,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837235 (Saalfelden am Steinernen Meer), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694962: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694962"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009953,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Hohlwegen",
     "wof:parent_id":1108837235,
     "wof:placetype":"locality",

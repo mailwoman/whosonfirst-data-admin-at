@@ -9,7 +9,20 @@
     "geom:bbox":"13.27957,48.23818,13.27957,48.23818",
     "geom:latitude":48.23818,
     "geom:longitude":13.27957,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"404",
+    "gn:asciiname":"Graham",
+    "gn:country_code":"AT",
+    "gn:dem":387,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11746702,
+    "gn:latitude":48.23818,
+    "gn:longitude":13.27957,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Graham",
     "gn:population":22,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108834779 (Polling im Innkreis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746702: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746702"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010514,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Graham",
     "wof:parent_id":1108834779,
     "wof:placetype":"locality",

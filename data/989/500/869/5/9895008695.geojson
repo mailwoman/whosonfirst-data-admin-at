@@ -9,6 +9,19 @@
     "geom:bbox":"15.30001,46.8072,15.30001,46.8072",
     "geom:latitude":46.8072,
     "geom:longitude":15.30001,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"603",
+    "gn:asciiname":"Grub bei Gross Sankt Florian",
+    "gn:country_code":"AT",
+    "gn:dem":379,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":2777504,
+    "gn:latitude":46.8072,
+    "gn:longitude":15.30001,
+    "gn:modification_date":"2018-08-24",
+    "gn:name":"Grub bei Gross Sankt Florian",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108839295 (St. Florian), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2777504: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2777504"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895008695,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Grub bei Gross Sankt Florian",
     "wof:parent_id":1108839295,
     "wof:placetype":"locality",

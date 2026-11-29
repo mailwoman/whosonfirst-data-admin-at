@@ -9,7 +9,20 @@
     "geom:bbox":"13.61455,48.47349,13.61455,48.47349",
     "geom:latitude":48.47349,
     "geom:longitude":13.61455,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"414",
+    "gn:asciiname":"Wienetsdorf",
+    "gn:country_code":"AT",
+    "gn:dem":563,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11747600,
+    "gn:latitude":48.47349,
+    "gn:longitude":13.61455,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Wienetsdorf",
     "gn:population":119,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836067 (St. Roman), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11747600: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11747600"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010648,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Wienetsdorf",
     "wof:parent_id":1108836067,
     "wof:placetype":"locality",

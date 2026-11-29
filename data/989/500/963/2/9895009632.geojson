@@ -9,7 +9,20 @@
     "geom:bbox":"13.94028,48.20174,13.94028,48.20174",
     "geom:latitude":48.20174,
     "geom:longitude":13.94028,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"418",
+    "gn:asciiname":"Geigen",
+    "gn:country_code":"AT",
+    "gn:dem":356,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11670458,
+    "gn:latitude":48.20174,
+    "gn:longitude":13.94028,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Geigen",
     "gn:population":42,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836557 (Krenglbach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11670458: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11670458"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009632,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Geigen",
     "wof:parent_id":1108836557,
     "wof:placetype":"locality",

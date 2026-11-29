@@ -9,7 +9,20 @@
     "geom:bbox":"13.57249,48.35357,13.57249,48.35357",
     "geom:latitude":48.35357,
     "geom:longitude":13.57249,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"414",
+    "gn:asciiname":"Edt bei Heitzing",
+    "gn:country_code":"AT",
+    "gn:dem":351,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694668,
+    "gn:latitude":48.35357,
+    "gn:longitude":13.57249,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Edt bei Heitzing",
     "gn:population":2,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836025 (Andorf), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694668: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694668"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009884,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Edt bei Heitzing",
     "wof:parent_id":1108836025,
     "wof:placetype":"locality",

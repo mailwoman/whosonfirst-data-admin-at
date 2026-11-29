@@ -9,6 +9,19 @@
     "geom:bbox":"13.8911,48.33266,13.8911,48.33266",
     "geom:latitude":48.33266,
     "geom:longitude":13.8911,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"408",
+    "gn:asciiname":"Manzingnot Hueb",
+    "gn:country_code":"AT",
+    "gn:dem":366,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668748,
+    "gn:latitude":48.33266,
+    "gn:longitude":13.8911,
+    "gn:modification_date":"2017-08-08",
+    "gn:name":"Manzingnot Hueb",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835233 (Waizenkirchen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668748: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668748"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895008915,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Manzingnot Hueb",
     "wof:parent_id":1108835233,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"14.69413,48.48117,14.69413,48.48117",
     "geom:latitude":48.48117,
     "geom:longitude":14.69413,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"406",
+    "gn:asciiname":"Reitern",
+    "gn:country_code":"AT",
+    "gn:dem":805,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11748036,
+    "gn:latitude":48.48117,
+    "gn:longitude":14.69413,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Reitern",
     "gn:population":32,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835115 (Weitersfelden), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11748036: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11748036"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010696,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Reitern",
     "wof:parent_id":1108835115,
     "wof:placetype":"locality",

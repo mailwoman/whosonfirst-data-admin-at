@@ -9,7 +9,20 @@
     "geom:bbox":"13.79663,47.9543,13.79663,47.9543",
     "geom:latitude":47.9543,
     "geom:longitude":13.79663,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"407",
+    "gn:asciiname":"Hochbau",
+    "gn:country_code":"AT",
+    "gn:dem":516,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11819800,
+    "gn:latitude":47.9543,
+    "gn:longitude":13.79663,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Hochbau",
     "gn:population":411,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835149 (Ohlsdorf), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11819800: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11819800"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010736,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Hochbau",
     "wof:parent_id":1108835149,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"13.95564,48.0471,13.95564,48.0471",
     "geom:latitude":48.0471,
     "geom:longitude":13.95564,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"418",
+    "gn:asciiname":"Schnelling",
+    "gn:country_code":"AT",
+    "gn:dem":430,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11746181,
+    "gn:latitude":48.0471,
+    "gn:longitude":13.95564,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Schnelling",
     "gn:population":74,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836581 (Steinerkirchen an der Traun), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11746181: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11746181"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010482,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Schnelling",
     "wof:parent_id":1108836581,
     "wof:placetype":"locality",

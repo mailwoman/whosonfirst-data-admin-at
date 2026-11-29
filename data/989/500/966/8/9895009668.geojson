@@ -9,7 +9,20 @@
     "geom:bbox":"14.58856,46.53782,14.58856,46.53782",
     "geom:latitude":46.53782,
     "geom:longitude":14.58856,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"208",
+    "gn:asciiname":"Winkel",
+    "gn:country_code":"AT",
+    "gn:dem":476,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11670504,
+    "gn:latitude":46.53782,
+    "gn:longitude":14.58856,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Winkel",
     "gn:population":21,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838389 (Sittersdorf), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11670504: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11670504"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009668,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Winkel",
     "wof:parent_id":1108838389,
     "wof:placetype":"locality",

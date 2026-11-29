@@ -9,6 +9,19 @@
     "geom:bbox":"14.90305,47.94328,14.90305,47.94328",
     "geom:latitude":47.94328,
     "geom:longitude":14.90305,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"305",
+    "gn:asciiname":"Ybbsitz-Waldamt",
+    "gn:country_code":"AT",
+    "gn:dem":525,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13527270,
+    "gn:latitude":47.94328,
+    "gn:longitude":14.90305,
+    "gn:modification_date":"2025-10-09",
+    "gn:name":"Ybbsitz-Waldamt",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836827 (Ybbsitz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13527270: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13527270"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895011067,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Ybbsitz-Waldamt",
     "wof:parent_id":1108836827,
     "wof:placetype":"locality",

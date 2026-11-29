@@ -9,7 +9,20 @@
     "geom:bbox":"14.9,47.21667,14.9,47.21667",
     "geom:latitude":47.21667,
     "geom:longitude":14.9,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"620",
+    "gn:asciiname":"Rachau",
+    "gn:country_code":"AT",
+    "gn:dem":796,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":2768139,
+    "gn:latitude":47.21667,
+    "gn:longitude":14.9,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Rachau",
     "gn:population":299,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838951 (St. Margarethen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2768139: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2768139"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008638,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Rachau",
     "wof:parent_id":1108838951,
     "wof:placetype":"locality",

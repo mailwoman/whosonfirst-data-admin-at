@@ -9,7 +9,20 @@
     "geom:bbox":"15.07629,48.29259,15.07629,48.29259",
     "geom:latitude":48.29259,
     "geom:longitude":15.07629,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"315",
+    "gn:asciiname":"Naechst Altenmarkt",
+    "gn:country_code":"AT",
+    "gn:dem":567,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669097,
+    "gn:latitude":48.29259,
+    "gn:longitude":15.07629,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"N\u00e4chst Altenmarkt",
     "gn:population":184,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108834993 (Yspertal), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669097: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669097"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009177,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"N\u00e4chst Altenmarkt",
     "wof:parent_id":1108834993,
     "wof:placetype":"locality",

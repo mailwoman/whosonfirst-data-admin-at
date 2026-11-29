@@ -9,6 +9,19 @@
     "geom:bbox":"14.57431,46.84675,14.57431,46.84675",
     "geom:latitude":46.84675,
     "geom:longitude":14.57431,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"205",
+    "gn:asciiname":"Granihuette",
+    "gn:country_code":"AT",
+    "gn:dem":1062,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668987,
+    "gn:latitude":46.84675,
+    "gn:longitude":14.57431,
+    "gn:modification_date":"2017-08-09",
+    "gn:name":"Granih\u00fctte",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838225 (Klein Sankt Paul), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668987: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668987"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895009081,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Granih\u00fctte",
     "wof:parent_id":1108838225,
     "wof:placetype":"locality",

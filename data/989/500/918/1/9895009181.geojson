@@ -9,6 +9,19 @@
     "geom:bbox":"14.70829,47.83669,14.70829,47.83669",
     "geom:latitude":47.83669,
     "geom:longitude":14.70829,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"415",
+    "gn:asciiname":"Pichl",
+    "gn:country_code":"AT",
+    "gn:dem":498,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669105,
+    "gn:latitude":47.83669,
+    "gn:longitude":14.70829,
+    "gn:modification_date":"2017-08-10",
+    "gn:name":"Pichl",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836133 (Weyer), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669105: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669105"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895009181,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Pichl",
     "wof:parent_id":1108836133,
     "wof:placetype":"locality",

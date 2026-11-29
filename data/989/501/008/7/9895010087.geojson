@@ -9,6 +9,19 @@
     "geom:bbox":"13.8005,48.27128,13.8005,48.27128",
     "geom:latitude":48.27128,
     "geom:longitude":13.8005,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"408",
+    "gn:asciiname":"Pulsam",
+    "gn:country_code":"AT",
+    "gn:dem":403,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695231,
+    "gn:latitude":48.27128,
+    "gn:longitude":13.8005,
+    "gn:modification_date":"2017-09-15",
+    "gn:name":"Pulsam",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835197 (Michaelnbach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695231: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695231"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895010087,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Pulsam",
     "wof:parent_id":1108835197,
     "wof:placetype":"locality",

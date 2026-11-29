@@ -9,6 +9,19 @@
     "geom:bbox":"16.49639,48.15873,16.49639,48.15873",
     "geom:latitude":48.15873,
     "geom:longitude":16.49639,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"900",
+    "gn:asciiname":"Alberner Hafen",
+    "gn:country_code":"AT",
+    "gn:dem":150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13562121,
+    "gn:latitude":48.15873,
+    "gn:longitude":16.49639,
+    "gn:modification_date":"2026-01-05",
+    "gn:name":"Alberner Hafen",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838101 (Wien), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13562121: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13562121"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011071,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Alberner Hafen",
     "wof:parent_id":1108838101,
     "wof:placetype":"locality",

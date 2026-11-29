@@ -9,7 +9,20 @@
     "geom:bbox":"14.42874,46.69496,14.42874,46.69496",
     "geom:latitude":46.69496,
     "geom:longitude":14.42874,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"204",
+    "gn:asciiname":"Kronabeth",
+    "gn:country_code":"AT",
+    "gn:dem":551,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669303,
+    "gn:latitude":46.69496,
+    "gn:longitude":14.42874,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Kronabeth",
     "gn:population":25,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838199 (Magdalensberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669303: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669303"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009343,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Kronabeth",
     "wof:parent_id":1108838199,
     "wof:placetype":"locality",

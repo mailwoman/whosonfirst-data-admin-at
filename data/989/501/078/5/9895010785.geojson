@@ -9,7 +9,20 @@
     "geom:bbox":"15.23362,48.16651,15.23362,48.16651",
     "geom:latitude":48.16651,
     "geom:longitude":15.23362,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"315",
+    "gn:asciiname":"Hofstetten",
+    "gn:country_code":"AT",
+    "gn:dem":233,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11862644,
+    "gn:latitude":48.16651,
+    "gn:longitude":15.23362,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Hofstetten",
     "gn:population":36,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835387 (Zelking - Matzleinsdorf), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11862644: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11862644"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010785,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Hofstetten",
     "wof:parent_id":1108835387,
     "wof:placetype":"locality",

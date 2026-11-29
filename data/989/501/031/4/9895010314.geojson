@@ -9,7 +9,20 @@
     "geom:bbox":"14.72404,46.70285,14.72404,46.70285",
     "geom:latitude":46.70285,
     "geom:longitude":14.72404,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"208",
+    "gn:asciiname":"Schlossberg",
+    "gn:country_code":"AT",
+    "gn:dem":488,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696287,
+    "gn:latitude":46.70285,
+    "gn:longitude":14.72404,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Schlo\u00dfberg",
     "gn:population":157,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838121 (Griffen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696287: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696287"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010314,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Schlo\u00dfberg",
     "wof:parent_id":1108838121,
     "wof:placetype":"locality",

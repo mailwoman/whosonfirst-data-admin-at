@@ -9,7 +9,20 @@
     "geom:bbox":"13.64202,47.02579,13.64202,47.02579",
     "geom:latitude":47.02579,
     "geom:longitude":13.64202,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"206",
+    "gn:asciiname":"Frankenberg",
+    "gn:country_code":"AT",
+    "gn:dem":1498,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11670052,
+    "gn:latitude":47.02579,
+    "gn:longitude":13.64202,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Frankenberg",
     "gn:population":88,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838293 (Rennweg Am Katschberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11670052: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11670052"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009549,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Frankenberg",
     "wof:parent_id":1108838293,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"13.50198,48.18703,13.50198,48.18703",
     "geom:latitude":48.18703,
     "geom:longitude":13.50198,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"412",
+    "gn:asciiname":"Rettenbrunn",
+    "gn:country_code":"AT",
+    "gn:dem":479,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669026,
+    "gn:latitude":48.18703,
+    "gn:longitude":13.50198,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Rettenbrunn",
     "gn:population":14,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835663 (Neuhofen im Innkreis), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669026: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669026"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009119,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Rettenbrunn",
     "wof:parent_id":1108835663,
     "wof:placetype":"locality",

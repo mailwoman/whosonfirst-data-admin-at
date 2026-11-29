@@ -9,7 +9,20 @@
     "geom:bbox":"13.84827,48.4206,13.84827,48.4206",
     "geom:latitude":48.4206,
     "geom:longitude":13.84827,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"414",
+    "gn:asciiname":"Strass",
+    "gn:country_code":"AT",
+    "gn:dem":591,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694203,
+    "gn:latitude":48.4206,
+    "gn:longitude":13.84827,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Stra\u00df",
     "gn:population":19,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836085 (Waldkirchen am Wesen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694203: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694203"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009760,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Stra\u00df",
     "wof:parent_id":1108836085,
     "wof:placetype":"locality",

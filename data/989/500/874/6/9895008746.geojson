@@ -9,7 +9,20 @@
     "geom:bbox":"14.97179,47.41351,14.97179,47.41351",
     "geom:latitude":47.41351,
     "geom:longitude":14.97179,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"611",
+    "gn:asciiname":"Gai",
+    "gn:country_code":"AT",
+    "gn:dem":711,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11593184,
+    "gn:latitude":47.41351,
+    "gn:longitude":14.97179,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Gai",
     "gn:population":92,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838989 (Trofaiach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11593184: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11593184"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895008746,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Gai",
     "wof:parent_id":1108838989,
     "wof:placetype":"locality",

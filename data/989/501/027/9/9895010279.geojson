@@ -9,7 +9,20 @@
     "geom:bbox":"13.76759,48.11497,13.76759,48.11497",
     "geom:latitude":48.11497,
     "geom:longitude":13.76759,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"418",
+    "gn:asciiname":"Stoetten",
+    "gn:country_code":"AT",
+    "gn:dem":460,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696246,
+    "gn:latitude":48.11497,
+    "gn:longitude":13.76759,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"St\u00f6tten",
     "gn:population":12,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836537 (Aichkirchen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696246: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696246"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010279,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"St\u00f6tten",
     "wof:parent_id":1108836537,
     "wof:placetype":"locality",

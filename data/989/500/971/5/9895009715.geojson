@@ -9,7 +9,20 @@
     "geom:bbox":"14.49749,48.26654,14.49749,48.26654",
     "geom:latitude":48.26654,
     "geom:longitude":14.49749,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"411",
+    "gn:asciiname":"Kollnerberg",
+    "gn:country_code":"AT",
+    "gn:dem":335,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694146,
+    "gn:latitude":48.26654,
+    "gn:longitude":14.49749,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Kollnerberg",
     "gn:population":13,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835605 (Ried in der Riedmark), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694146: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694146"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009715,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Kollnerberg",
     "wof:parent_id":1108835605,
     "wof:placetype":"locality",

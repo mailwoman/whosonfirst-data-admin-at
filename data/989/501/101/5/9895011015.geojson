@@ -9,6 +9,19 @@
     "geom:bbox":"9.7015,47.36955,9.7015,47.36955",
     "geom:latitude":47.36955,
     "geom:longitude":9.7015,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"803",
+    "gn:asciiname":"Buchenau",
+    "gn:country_code":"AT",
+    "gn:dem":549,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12253431,
+    "gn:latitude":47.36955,
+    "gn:longitude":9.7015,
+    "gn:modification_date":"2021-06-22",
+    "gn:name":"Buchenau",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837963 (Hohenems), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12253431: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12253431"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895011015,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Buchenau",
     "wof:parent_id":1108837963,
     "wof:placetype":"locality",

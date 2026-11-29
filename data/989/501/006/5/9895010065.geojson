@@ -9,7 +9,20 @@
     "geom:bbox":"14.88094,48.19845,14.88094,48.19845",
     "geom:latitude":48.19845,
     "geom:longitude":14.88094,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"305",
+    "gn:asciiname":"Schaltberg",
+    "gn:country_code":"AT",
+    "gn:dem":405,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695203,
+    "gn:latitude":48.19845,
+    "gn:longitude":14.88094,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Schaltberg",
     "gn:population":147,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836181 (Neustadtl an der Donau), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695203: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695203"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010065,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Schaltberg",
     "wof:parent_id":1108836181,
     "wof:placetype":"locality",

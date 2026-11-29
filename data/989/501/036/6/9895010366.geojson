@@ -9,7 +9,20 @@
     "geom:bbox":"16.58478,48.00833,16.58478,48.00833",
     "geom:latitude":48.00833,
     "geom:longitude":16.58478,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"307",
+    "gn:asciiname":"Sandberg",
+    "gn:country_code":"AT",
+    "gn:dem":174,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704053,
+    "gn:latitude":48.00833,
+    "gn:longitude":16.58478,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Sandberg",
     "gn:population":79,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836593 (Mannersdorf am Leithagebirge), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704053: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704053"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010366,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Sandberg",
     "wof:parent_id":1108836593,
     "wof:placetype":"locality",

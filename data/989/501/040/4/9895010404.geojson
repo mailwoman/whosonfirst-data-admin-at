@@ -9,7 +9,20 @@
     "geom:bbox":"13.18347,47.95174,13.18347,47.95174",
     "geom:latitude":47.95174,
     "geom:longitude":13.18347,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"503",
+    "gn:asciiname":"Hilgertsheim",
+    "gn:country_code":"AT",
+    "gn:dem":557,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704098,
+    "gn:latitude":47.95174,
+    "gn:longitude":13.18347,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Hilgertsheim",
     "gn:population":104,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837153 (K\u00f6stendorf), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704098: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704098"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010404,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Hilgertsheim",
     "wof:parent_id":1108837153,
     "wof:placetype":"locality",

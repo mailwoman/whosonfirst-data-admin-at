@@ -9,6 +9,19 @@
     "geom:bbox":"16.18333,47.56667,16.18333,47.56667",
     "geom:latitude":47.56667,
     "geom:longitude":16.18333,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"318",
+    "gn:asciiname":"Wiesfleck",
+    "gn:country_code":"AT",
+    "gn:dem":843,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2761280,
+    "gn:latitude":47.56667,
+    "gn:longitude":16.18333,
+    "gn:modification_date":"2013-07-28",
+    "gn:name":"Wiesfleck",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835293 (Thomasberg), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2761280: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2761280"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895008587,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Wiesfleck",
     "wof:parent_id":1108835293,
     "wof:placetype":"locality",

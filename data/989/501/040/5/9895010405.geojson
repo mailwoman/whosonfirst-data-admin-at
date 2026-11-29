@@ -9,7 +9,20 @@
     "geom:bbox":"13.1472,47.93133,13.1472,47.93133",
     "geom:latitude":47.93133,
     "geom:longitude":13.1472,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"503",
+    "gn:asciiname":"Toedtleinsdorf",
+    "gn:country_code":"AT",
+    "gn:dem":604,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704099,
+    "gn:latitude":47.93133,
+    "gn:longitude":13.1472,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"T\u00f6dtleinsdorf",
     "gn:population":135,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837153 (K\u00f6stendorf), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704099: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704099"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010405,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"T\u00f6dtleinsdorf",
     "wof:parent_id":1108837153,
     "wof:placetype":"locality",

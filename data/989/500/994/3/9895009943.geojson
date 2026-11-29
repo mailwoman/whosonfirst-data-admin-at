@@ -9,7 +9,20 @@
     "geom:bbox":"13.70605,47.96786,13.70605,47.96786",
     "geom:latitude":47.96786,
     "geom:longitude":13.70605,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"417",
+    "gn:asciiname":"Dorf",
+    "gn:country_code":"AT",
+    "gn:dem":461,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694950,
+    "gn:latitude":47.96786,
+    "gn:longitude":13.70605,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Dorf",
     "gn:population":33,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836487 (Regau), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694950: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694950"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009943,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Dorf",
     "wof:parent_id":1108836487,
     "wof:placetype":"locality",

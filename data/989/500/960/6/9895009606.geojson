@@ -9,6 +9,19 @@
     "geom:bbox":"13.74098,48.14464,13.74098,48.14464",
     "geom:latitude":48.14464,
     "geom:longitude":13.74098,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"408",
+    "gn:asciiname":"Kirchdorf",
+    "gn:country_code":"AT",
+    "gn:dem":439,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11670403,
+    "gn:latitude":48.14464,
+    "gn:longitude":13.74098,
+    "gn:modification_date":"2017-09-05",
+    "gn:name":"Kirchdorf",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835177 (Gaspoltshofen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11670403: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11670403"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895009606,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Kirchdorf",
     "wof:parent_id":1108835177,
     "wof:placetype":"locality",

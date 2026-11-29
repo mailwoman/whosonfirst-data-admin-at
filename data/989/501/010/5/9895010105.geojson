@@ -9,6 +9,19 @@
     "geom:bbox":"14.72318,48.18609,14.72318,48.18609",
     "geom:latitude":48.18609,
     "geom:longitude":14.72318,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"411",
+    "gn:asciiname":"Kaindlau",
+    "gn:country_code":"AT",
+    "gn:dem":230,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695265,
+    "gn:latitude":48.18609,
+    "gn:longitude":14.72318,
+    "gn:modification_date":"2017-09-15",
+    "gn:name":"Kaindlau",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835591 (Mitterkirchen im Machland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695265: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695265"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895010105,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Kaindlau",
     "wof:parent_id":1108835591,
     "wof:placetype":"locality",

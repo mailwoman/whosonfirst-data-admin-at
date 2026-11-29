@@ -9,7 +9,20 @@
     "geom:bbox":"15.90228,48.20415,15.90228,48.20415",
     "geom:latitude":48.20415,
     "geom:longitude":15.90228,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"319",
+    "gn:asciiname":"Kleinrassberg",
+    "gn:country_code":"AT",
+    "gn:dem":221,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11696191,
+    "gn:latitude":48.20415,
+    "gn:longitude":15.90228,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Kleinra\u00dfberg",
     "gn:population":56,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108834967 (Neulengbach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11696191: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11696191"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010230,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Kleinra\u00dfberg",
     "wof:parent_id":1108834967,
     "wof:placetype":"locality",

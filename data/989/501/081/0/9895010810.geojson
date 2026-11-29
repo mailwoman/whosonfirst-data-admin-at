@@ -9,7 +9,20 @@
     "geom:bbox":"15.18324,48.11421,15.18324,48.11421",
     "geom:latitude":48.11421,
     "geom:longitude":15.18324,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"320",
+    "gn:asciiname":"Grossa",
+    "gn:country_code":"AT",
+    "gn:dem":331,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11862716,
+    "gn:latitude":48.11421,
+    "gn:longitude":15.18324,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Gro\u00dfa",
     "gn:population":49,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836719 (Wieselburg-Land), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11862716: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11862716"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010810,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Gro\u00dfa",
     "wof:parent_id":1108836719,
     "wof:placetype":"locality",

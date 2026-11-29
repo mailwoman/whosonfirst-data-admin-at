@@ -9,7 +9,20 @@
     "geom:bbox":"15.23559,47.9919,15.23559,47.9919",
     "geom:latitude":47.9919,
     "geom:longitude":15.23559,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"320",
+    "gn:asciiname":"Gaertenberg",
+    "gn:country_code":"AT",
+    "gn:dem":821,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669061,
+    "gn:latitude":47.9919,
+    "gn:longitude":15.23559,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"G\u00e4rtenberg",
     "gn:population":95,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836343 (St. Anton an der Je\u00dfnitz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669061: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669061"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009148,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"G\u00e4rtenberg",
     "wof:parent_id":1108836343,
     "wof:placetype":"locality",

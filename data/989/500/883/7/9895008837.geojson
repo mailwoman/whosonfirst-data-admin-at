@@ -9,6 +9,19 @@
     "geom:bbox":"13.63498,48.34493,13.63498,48.34493",
     "geom:latitude":48.34493,
     "geom:longitude":13.63498,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"414",
+    "gn:asciiname":"Krennhof-Siedlung",
+    "gn:country_code":"AT",
+    "gn:dem":416,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668636,
+    "gn:latitude":48.34493,
+    "gn:longitude":13.63498,
+    "gn:modification_date":"2017-08-08",
+    "gn:name":"Krennhof-Siedlung",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836053 (Raab), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668636: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668636"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895008837,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Krennhof-Siedlung",
     "wof:parent_id":1108836053,
     "wof:placetype":"locality",

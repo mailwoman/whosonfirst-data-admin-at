@@ -9,7 +9,20 @@
     "geom:bbox":"13.52396,48.32889,13.52396,48.32889",
     "geom:latitude":48.32889,
     "geom:longitude":13.52396,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"414",
+    "gn:asciiname":"Heiligenbaum",
+    "gn:country_code":"AT",
+    "gn:dem":394,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11668921,
+    "gn:latitude":48.32889,
+    "gn:longitude":13.52396,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Heiligenbaum",
     "gn:population":32,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836049 (Mayrhof), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11668921: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11668921"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009016,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Heiligenbaum",
     "wof:parent_id":1108836049,
     "wof:placetype":"locality",

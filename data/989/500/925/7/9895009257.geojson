@@ -9,6 +9,19 @@
     "geom:bbox":"14.50633,46.80552,14.50633,46.80552",
     "geom:latitude":46.80552,
     "geom:longitude":14.50633,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"205",
+    "gn:asciiname":"Mauer",
+    "gn:country_code":"AT",
+    "gn:dem":677,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669188,
+    "gn:latitude":46.80552,
+    "gn:longitude":14.50633,
+    "gn:modification_date":"2017-08-10",
+    "gn:name":"Mauer",
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108838221 (Kappel Am Krappfeld), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669188: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669188"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +75,7 @@
         }
     ],
     "wof:id":9895009257,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Mauer",
     "wof:parent_id":1108838221,
     "wof:placetype":"locality",

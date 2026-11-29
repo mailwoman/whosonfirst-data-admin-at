@@ -9,7 +9,20 @@
     "geom:bbox":"13.92753,48.11136,13.92753,48.11136",
     "geom:latitude":48.11136,
     "geom:longitude":13.92753,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"418",
+    "gn:asciiname":"Unterroithen",
+    "gn:country_code":"AT",
+    "gn:dem":354,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669159,
+    "gn:latitude":48.11136,
+    "gn:longitude":13.92753,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Unterroithen",
     "gn:population":38,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836547 (Edt bei Lambach), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669159: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669159"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009228,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Unterroithen",
     "wof:parent_id":1108836547,
     "wof:placetype":"locality",

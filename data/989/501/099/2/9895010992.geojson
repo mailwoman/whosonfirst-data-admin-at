@@ -9,7 +9,20 @@
     "geom:bbox":"14.06309,48.37512,14.06309,48.37512",
     "geom:latitude":48.37512,
     "geom:longitude":14.06309,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"416",
+    "gn:asciiname":"Oberwallsee",
+    "gn:country_code":"AT",
+    "gn:dem":355,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919917,
+    "gn:latitude":48.37512,
+    "gn:longitude":14.06309,
+    "gn:modification_date":"2018-08-25",
+    "gn:name":"Oberwallsee",
     "gn:population":165,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108836147 (Feldkirchen an der Donau), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919917: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919917"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010992,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Oberwallsee",
     "wof:parent_id":1108836147,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"13.04257,47.29338,13.04257,47.29338",
     "geom:latitude":47.29338,
     "geom:longitude":13.04257,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"506",
+    "gn:asciiname":"Teufenbach",
+    "gn:country_code":"AT",
+    "gn:dem":832,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11704050,
+    "gn:latitude":47.29338,
+    "gn:longitude":13.04257,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Teufenbach",
     "gn:population":30,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837209 (Lend), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11704050: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11704050"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895010363,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Teufenbach",
     "wof:parent_id":1108837209,
     "wof:placetype":"locality",

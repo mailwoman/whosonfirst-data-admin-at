@@ -9,7 +9,20 @@
     "geom:bbox":"13.97053,48.38023,13.97053,48.38023",
     "geom:latitude":48.38023,
     "geom:longitude":13.97053,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"405",
+    "gn:asciiname":"Gfehret",
+    "gn:country_code":"AT",
+    "gn:dem":341,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669171,
+    "gn:latitude":48.38023,
+    "gn:longitude":13.97053,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Gfehret",
     "gn:population":47,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108835045 (Hartkirchen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669171: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669171"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009240,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Gfehret",
     "wof:parent_id":1108835045,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"13.2902,47.59737,13.2902,47.59737",
     "geom:latitude":47.59737,
     "geom:longitude":13.2902,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"502",
+    "gn:asciiname":"Wallingwinkl",
+    "gn:country_code":"AT",
+    "gn:dem":768,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669393,
+    "gn:latitude":47.59737,
+    "gn:longitude":13.2902,
+    "gn:modification_date":"2018-07-28",
+    "gn:name":"Wallingwinkl",
     "gn:population":131,
+    "gn:timezone":"Europe/Vienna",
     "iso:country":"AT",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108837105 (Scheffau am Tennengebirge), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669393: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669393"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895009429,
-    "wof:lastmodified":1795734979,
+    "wof:lastmodified":1795932336,
     "wof:name":"Wallingwinkl",
     "wof:parent_id":1108837105,
     "wof:placetype":"locality",
