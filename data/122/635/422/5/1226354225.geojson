@@ -28,6 +28,12 @@
     "lbl:bbox":"15.36333,48.53,15.40333,48.57",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8311958110089: \"e051a7ec-b19c-4261-9016-93b8230ddaaf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777642
+        "gn:id":2777642,
+        "ovtr:id":"e051a7ec-b19c-4261-9016-93b8230ddaaf"
     },
     "wof:country":"AT",
     "wof:geomhash":"df7760cf8e9bede6d1f7979e75c29d4a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226354225,
-    "wof:lastmodified":1566599841,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grossmotten",
     "wof:parent_id":1108834899,
     "wof:placetype":"locality",

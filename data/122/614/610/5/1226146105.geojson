@@ -28,6 +28,12 @@
     "lbl:bbox":"13.98635,46.83268,14.02635,46.87268",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8585416796727: \"f24dae39-9bf2-42a3-a5b4-4697e8c2dc4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11551068
+        "gn:id":11551068,
+        "ovtr:id":"f24dae39-9bf2-42a3-a5b4-4697e8c2dc4c"
     },
     "wof:country":"AT",
     "wof:geomhash":"3a637a2343016ea961f99123f4994609",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226146105,
-    "wof:lastmodified":1566599851,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hochrindl-Tatermann",
     "wof:parent_id":1108838117,
     "wof:placetype":"locality",

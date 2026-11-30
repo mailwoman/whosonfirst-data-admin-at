@@ -28,6 +28,12 @@
     "lbl:bbox":"9.93151,47.32466,9.97151,47.36466",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8338885892190: \"bc577c86-af35-4f82-b2cb-4a78f4c59ba3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9781868
+        "gn:id":9781868,
+        "ovtr:id":"bc577c86-af35-4f82-b2cb-4a78f4c59ba3"
     },
     "wof:country":"AT",
     "wof:geomhash":"274abba4fcc79ddccd3acb0fc8e3d801",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226165171,
-    "wof:lastmodified":1566599816,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buehlenvorsaess",
     "wof:parent_id":1108838037,
     "wof:placetype":"locality",

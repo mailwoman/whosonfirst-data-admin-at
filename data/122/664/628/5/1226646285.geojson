@@ -28,6 +28,12 @@
     "lbl:bbox":"14.44672,48.44843,14.48672,48.48843",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8988982665762: \"b3c9d2d1-23a2-4ac4-a717-333b28850ce8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2762535
+        "gn:id":2762535,
+        "ovtr:id":"b3c9d2d1-23a2-4ac4-a717-333b28850ce8"
     },
     "wof:country":"AT",
     "wof:geomhash":"b2543b261d31b045edf962c7b03eb335",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226646285,
-    "wof:lastmodified":1566599884,
+    "wof:lastmodified":1796066469,
     "wof:name":"Unterzeiss",
     "wof:parent_id":1108835085,
     "wof:placetype":"locality",

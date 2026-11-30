@@ -28,6 +28,12 @@
     "lbl:bbox":"13.08577,46.91443,13.12577,46.95443",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8582520383451: \"7daf3941-a5a0-498a-90bf-566f47c0c729\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2782140
+        "gn:id":2782140,
+        "ovtr:id":"7daf3941-a5a0-498a-90bf-566f47c0c729"
     },
     "wof:country":"AT",
     "wof:geomhash":"1bdd01b105f088673354b6bb8e2058d7",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242590707,
-    "wof:lastmodified":1566599586,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ausserfragant",
     "wof:parent_id":1108838261,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"13.45548,48.01918,13.49548,48.05918",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8323650483067: \"82fb56e0-ec7b-4fd0-8d1e-5498fe9a4a03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2782134
+        "gn:id":2782134,
+        "ovtr:id":"82fb56e0-ec7b-4fd0-8d1e-5498fe9a4a03"
     },
     "wof:country":"AT",
     "wof:geomhash":"0709ab982358a5e6c4c9e53e158faafe",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343494343,
-    "wof:lastmodified":1566597314,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ausserhoergersteig",
     "wof:parent_id":1108836437,
     "wof:placetype":"locality",

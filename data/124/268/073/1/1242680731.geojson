@@ -28,6 +28,12 @@
     "lbl:bbox":"14.29845,46.742,14.33845,46.782",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8358688937888: \"8ee1a57a-6d25-4e3e-b150-86a2db37b9aa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11612021
+        "gn:id":11612021,
+        "ovtr:id":"8ee1a57a-6d25-4e3e-b150-86a2db37b9aa"
     },
     "wof:country":"AT",
     "wof:geomhash":"b3dac4e05b3bfa02f0d6b0e8229f702c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242680731,
-    "wof:lastmodified":1566599584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grassdorf",
     "wof:parent_id":1108838247,
     "wof:placetype":"locality",

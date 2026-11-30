@@ -29,6 +29,12 @@
     "lbl:bbox":"13.86174,48.26131,13.90174,48.30131",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8996289878311: \"c8192ff5-61e5-4ba3-a22d-91b6a200a282\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777702
+        "gn:id":2777702,
+        "ovtr:id":"c8192ff5-61e5-4ba3-a22d-91b6a200a282"
     },
     "wof:country":"AT",
     "wof:geomhash":"b4d12478fc6083bdefab9a3c534bddb3",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209112377,
-    "wof:lastmodified":1566597947,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grossgerstdopl",
     "wof:parent_id":85632785,
     "wof:placetype":"locality",

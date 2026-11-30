@@ -29,6 +29,12 @@
     "lbl:bbox":"15.70281,48.00277,15.74281,48.04277",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8199017395843: \"e430f005-60c6-4330-8375-bfe86e9beb6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2782135
+        "gn:id":2782135,
+        "ovtr:id":"e430f005-60c6-4330-8375-bfe86e9beb6f"
     },
     "wof:country":"AT",
     "wof:geomhash":"12f4b10c40aa4da26483e821bb4181c0",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1242679553,
-    "wof:lastmodified":1566599590,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ausserhalbach",
     "wof:parent_id":1108836175,
     "wof:placetype":"locality",

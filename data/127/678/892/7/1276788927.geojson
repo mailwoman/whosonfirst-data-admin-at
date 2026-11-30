@@ -29,6 +29,12 @@
     "lbl:bbox":"15.62217,46.72048,15.66217,46.76048",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8002451941140: \"7fd7797c-1758-4c56-a7ed-61a523d80643\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -88,6 +94,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":2766361,
+        "ovtr:id":"7fd7797c-1758-4c56-a7ed-61a523d80643",
         "wk:page":"Sankt_Veit_am_Vogau"
     },
     "wof:country":"AT",
@@ -103,7 +110,7 @@
         }
     ],
     "wof:id":1276788927,
-    "wof:lastmodified":1566597769,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sankt Veit am Vogau",
     "wof:parent_id":1108839027,
     "wof:placetype":"locality",

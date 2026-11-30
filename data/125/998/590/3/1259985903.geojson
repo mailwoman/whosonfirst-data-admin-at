@@ -28,6 +28,12 @@
     "lbl:bbox":"14.12721,47.86481,14.16721,47.90481",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8186547554657: \"41d61f32-3820-4e1d-b54a-99f8a409bb16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2782282
+        "gn:id":2782282,
+        "ovtr:id":"41d61f32-3820-4e1d-b54a-99f8a409bb16"
     },
     "wof:country":"AT",
     "wof:geomhash":"a0624b350e2595afdb1ec898dc48541f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259985903,
-    "wof:lastmodified":1566599690,
+    "wof:lastmodified":1796066469,
     "wof:name":"Atzeldorf",
     "wof:parent_id":1108835259,
     "wof:placetype":"locality",

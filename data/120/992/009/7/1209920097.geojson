@@ -28,6 +28,12 @@
     "lbl:bbox":"14.53,48.36333,14.57,48.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8006170468095: \"dd97d1f3-023e-454f-b814-7dc98250afe0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2760963
+        "gn:id":2760963,
+        "ovtr:id":"dd97d1f3-023e-454f-b814-7dc98250afe0"
     },
     "wof:country":"AT",
     "wof:geomhash":"61ad857a7bca4c91337ae5268d5f26ae",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209920097,
-    "wof:lastmodified":1566597915,
+    "wof:lastmodified":1796066469,
     "wof:name":"Woegersdorf",
     "wof:parent_id":1108835089,
     "wof:placetype":"locality",

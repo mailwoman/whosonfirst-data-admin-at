@@ -28,6 +28,12 @@
     "lbl:bbox":"16.08694,48.48528,16.12694,48.52528",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8682017998483: \"9b3d26c7-079a-4996-a695-1dff81787330\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777578
+        "gn:id":2777578,
+        "ovtr:id":"9b3d26c7-079a-4996-a695-1dff81787330"
     },
     "wof:country":"AT",
     "wof:geomhash":"7f5ae428b55d8466f8d92b6e811d708d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293012311,
-    "wof:lastmodified":1566597505,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grossstelzendorf",
     "wof:parent_id":1108836839,
     "wof:placetype":"locality",

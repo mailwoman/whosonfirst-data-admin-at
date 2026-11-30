@@ -47,6 +47,10 @@
             "citation":"GeoNames row 11668971: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/11668971"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8853974719958: \"de8202bd-480f-4c56-9e38-bc486a4b1b4d\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11668971
+        "gn:id":11668971,
+        "ovtr:id":"de8202bd-480f-4c56-9e38-bc486a4b1b4d"
     },
     "wof:country":"AT",
     "wof:geomhash":"fd4030c9ccaf2e941f2ddf734fee0b58",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895009065,
-    "wof:lastmodified":1795932336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gross Reith",
     "wof:parent_id":1108835657,
     "wof:placetype":"locality",

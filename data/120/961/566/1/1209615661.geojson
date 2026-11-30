@@ -28,6 +28,12 @@
     "lbl:bbox":"13.48,48.46333,13.52,48.50333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8945593483976: \"1e596d95-02b1-4158-b1d4-12ee208ed21d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2761960
+        "gn:id":2761960,
+        "ovtr:id":"1e596d95-02b1-4158-b1d4-12ee208ed21d"
     },
     "wof:country":"AT",
     "wof:geomhash":"8bad39ccc3d5e567014bec6f67e124ed",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209615661,
-    "wof:lastmodified":1566597906,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wallersham",
     "wof:parent_id":85632785,
     "wof:placetype":"locality",

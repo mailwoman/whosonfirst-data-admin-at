@@ -28,6 +28,12 @@
     "lbl:bbox":"15.03,48.81333,15.07,48.85333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8720362509599: \"37f7bc6c-b862-48d5-8a60-838961f8ad60\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2770731
+        "gn:id":2770731,
+        "ovtr:id":"37f7bc6c-b862-48d5-8a60-838961f8ad60"
     },
     "wof:country":"AT",
     "wof:geomhash":"7604e5cb6291202fd4cedd588ae555f2",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343568817,
-    "wof:lastmodified":1566597340,
+    "wof:lastmodified":1796066469,
     "wof:name":"Neulangegg",
     "wof:parent_id":1108836821,
     "wof:placetype":"locality",

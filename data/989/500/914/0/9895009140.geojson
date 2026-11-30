@@ -48,6 +48,10 @@
             "citation":"GeoNames row 11669047: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/11669047"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8574555334154: \"56d16523-0430-467a-8125-0d6a22de8108\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11669047
+        "gn:id":11669047,
+        "ovtr:id":"56d16523-0430-467a-8125-0d6a22de8108"
     },
     "wof:country":"AT",
     "wof:geomhash":"3c01e90264e1d35c410cf59330d0864b",
@@ -76,7 +81,7 @@
         }
     ],
     "wof:id":9895009140,
-    "wof:lastmodified":1795932336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Unter Sankt Thomas",
     "wof:parent_id":1108835615,
     "wof:placetype":"locality",

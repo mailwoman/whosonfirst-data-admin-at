@@ -28,6 +28,12 @@
     "lbl:bbox":"14.21433,48.14878,14.25433,48.18878",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960575115857: \"54576a26-a16b-4626-a558-b365705c8a6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2761607
+        "gn:id":2761607,
+        "ovtr:id":"54576a26-a16b-4626-a558-b365705c8a6f"
     },
     "wof:country":"AT",
     "wof:geomhash":"39f7d50506b598c1dc5eb9f7829c347b",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1209920177,
-    "wof:lastmodified":1566597916,
+    "wof:lastmodified":1796066469,
     "wof:name":"Weissenberg",
     "wof:parent_id":1108835547,
     "wof:placetype":"locality",

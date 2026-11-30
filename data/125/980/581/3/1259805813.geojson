@@ -28,6 +28,12 @@
     "lbl:bbox":"16.03,46.89667,16.07,46.93667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8100676000609: \"d5f72d10-f099-44b7-9a68-9808d362e41d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2608127
+        "gn:id":2608127,
+        "ovtr:id":"d5f72d10-f099-44b7-9a68-9808d362e41d"
     },
     "wof:country":"AT",
     "wof:geomhash":"8ded7a15567cf2e9018d8a29aaf9e8ba",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259805813,
-    "wof:lastmodified":1566599768,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hirzenriegel",
     "wof:parent_id":1108839261,
     "wof:placetype":"locality",

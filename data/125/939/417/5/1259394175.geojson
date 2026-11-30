@@ -28,6 +28,12 @@
     "lbl:bbox":"14.98,48.43,15.02,48.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8357103803001: \"234f383f-68e2-40a1-a386-1d0325ed2d9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2774019
+        "gn:id":2774019,
+        "ovtr:id":"234f383f-68e2-40a1-a386-1d0325ed2d9c"
     },
     "wof:country":"AT",
     "wof:geomhash":"143b22d6768c44328b03e206b9f60bfa",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259394175,
-    "wof:lastmodified":1566599695,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kleinsiegharts",
     "wof:parent_id":1108835479,
     "wof:placetype":"locality",

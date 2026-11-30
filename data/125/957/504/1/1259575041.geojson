@@ -28,6 +28,12 @@
     "lbl:bbox":"12.33,46.89667,12.37,46.93667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8188078224980: \"5cd6c855-0d72-4883-8e2d-3f836bf34639\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2766604
+        "gn:id":2766604,
+        "ovtr:id":"5cd6c855-0d72-4883-8e2d-3f836bf34639"
     },
     "wof:country":"AT",
     "wof:geomhash":"2eac577e83ae7c1fbfa4fe4a4ddbf417",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1259575041,
-    "wof:lastmodified":1566599738,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sankt Leonhard",
     "wof:parent_id":1108837527,
     "wof:placetype":"locality",

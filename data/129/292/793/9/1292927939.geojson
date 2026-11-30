@@ -28,6 +28,12 @@
     "lbl:bbox":"14.64568,47.70339,14.68568,47.74339",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473980206950: \"c40ba4f5-613a-42a4-aaa9-3f20f3cf0b98\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11593156
+        "gn:id":11593156,
+        "ovtr:id":"c40ba4f5-613a-42a4-aaa9-3f20f3cf0b98"
     },
     "wof:country":"AT",
     "wof:geomhash":"addfbf6a14690c2ed353733f538dfb2b",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1292927939,
-    "wof:lastmodified":1566597519,
+    "wof:lastmodified":1796066469,
     "wof:name":"Essling",
     "wof:parent_id":1108838969,
     "wof:placetype":"locality",

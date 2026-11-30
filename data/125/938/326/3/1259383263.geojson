@@ -28,6 +28,12 @@
     "lbl:bbox":"14.46796,48.51019,14.50796,48.55019",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8956364501093: \"9f342a71-9f93-4994-bcba-d260a370d89f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2780680
+        "gn:id":2780680,
+        "ovtr:id":"9f342a71-9f93-4994-bcba-d260a370d89f"
     },
     "wof:country":"AT",
     "wof:geomhash":"16451348407275c7451078185b4c0186",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259383263,
-    "wof:lastmodified":1566599686,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dreissgen",
     "wof:parent_id":1108835093,
     "wof:placetype":"locality",

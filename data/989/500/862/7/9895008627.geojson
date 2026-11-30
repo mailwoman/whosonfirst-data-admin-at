@@ -48,6 +48,10 @@
             "citation":"GeoNames row 2766626: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/2766626"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8003007317338: \"8d3e5c28-b3ab-4df2-a721-ad9b4316914d\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2766626
+        "gn:id":2766626,
+        "ovtr:id":"8d3e5c28-b3ab-4df2-a721-ad9b4316914d"
     },
     "wof:country":"AT",
     "wof:geomhash":"1a8d9adbba02ac1fa5709526ed56a574",
@@ -76,7 +81,7 @@
         }
     ],
     "wof:id":9895008627,
-    "wof:lastmodified":1795932336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sankt Kathrein am Hauenstein",
     "wof:parent_id":1108839391,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"13.54421,47.93418,13.58421,47.97418",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8928397732740: \"a6a4018e-3df8-4cb6-8974-980feedc7576\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11609745
+        "gn:id":11609745,
+        "ovtr:id":"a6a4018e-3df8-4cb6-8974-980feedc7576"
     },
     "wof:country":"AT",
     "wof:geomhash":"f9ede9a2fb0c36a94cc521dc8ba06199",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309929781,
-    "wof:lastmodified":1566599208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Neissing",
     "wof:parent_id":1108836505,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"12.78,46.81333,12.82,46.85333",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8545548053346: \"0ea5fc83-3637-4f1d-82db-c68a16138235\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3323844
+        "gn:id":3323844,
+        "ovtr:id":"0ea5fc83-3637-4f1d-82db-c68a16138235"
     },
     "wof:country":"AT",
     "wof:geomhash":"7159f3687df02ca061659c654427ded6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259474813,
-    "wof:lastmodified":1566599732,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nussdorf",
     "wof:parent_id":1108837515,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"11.87124,47.39961,11.91124,47.43961",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8099340756271: \"53cbb640-970b-49ac-a731-1461c30db243\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2782733
+        "gn:id":2782733,
+        "ovtr:id":"53cbb640-970b-49ac-a731-1461c30db243"
     },
     "wof:country":"AT",
     "wof:geomhash":"a909f8025b49a6da31006ee0e2f4598e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242895173,
-    "wof:lastmodified":1566599568,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alpsteig",
     "wof:parent_id":1108837259,
     "wof:placetype":"locality",

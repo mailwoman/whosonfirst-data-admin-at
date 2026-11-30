@@ -28,6 +28,12 @@
     "lbl:bbox":"15.54667,47.11333,15.58667,47.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8267003020171: \"fa2d7ec0-625a-42f6-83c3-f45c5fa4d7ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2760889
+        "gn:id":2760889,
+        "ovtr:id":"fa2d7ec0-625a-42f6-83c3-f45c5fa4d7ae"
     },
     "wof:country":"AT",
     "wof:geomhash":"3af24b08a1134ffb345270af463ea9de",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293684369,
-    "wof:lastmodified":1566597568,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wolkersdorf",
     "wof:parent_id":1108839209,
     "wof:placetype":"locality",

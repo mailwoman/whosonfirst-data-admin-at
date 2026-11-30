@@ -28,6 +28,12 @@
     "lbl:bbox":"13.52812,47.95688,13.56812,47.99688",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8690806207328: \"76726e22-10e2-4c59-b4f3-9b9492861e4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2762394
+        "gn:id":2762394,
+        "ovtr:id":"76726e22-10e2-4c59-b4f3-9b9492861e4b"
     },
     "wof:country":"AT",
     "wof:geomhash":"bdf208fe15522c035506d3377c7ea0cc",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343964137,
-    "wof:lastmodified":1566597253,
+    "wof:lastmodified":1796066469,
     "wof:name":"Viehhaus",
     "wof:parent_id":1108836443,
     "wof:placetype":"locality",

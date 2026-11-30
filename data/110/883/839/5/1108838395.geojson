@@ -42,6 +42,12 @@
     "lbl:longitude":14.950819,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307801003428: \"2110c2d2-dbd1-4520-9840-828708162a74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":11.0,
@@ -82,6 +88,7 @@
         "eurostat:nuts_2021_id":"20905",
         "gn:id":7871678,
         "gp:id":23388466,
+        "ovtr:id":"2110c2d2-dbd1-4520-9840-828708162a74",
         "qs_pg:id":968706
     },
     "wof:concordances_alt":{
@@ -101,7 +108,7 @@
         }
     ],
     "wof:id":1108838395,
-    "wof:lastmodified":1695877037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Frantschach-st. Gertraud",
     "wof:parent_id":102049693,
     "wof:placetype":"localadmin",

@@ -28,6 +28,12 @@
     "lbl:bbox":"9.98624,47.2346,10.02624,47.2746",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8725373606968: \"853233ef-7d72-4004-931e-c122a365a3a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2763023
+        "gn:id":2763023,
+        "ovtr:id":"853233ef-7d72-4004-931e-c122a365a3a3"
     },
     "wof:country":"AT",
     "wof:geomhash":"8d116588243034dba2408c600691e280",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209300067,
-    "wof:lastmodified":1566597854,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ischkarneialpe",
     "wof:parent_id":85632785,
     "wof:placetype":"locality",

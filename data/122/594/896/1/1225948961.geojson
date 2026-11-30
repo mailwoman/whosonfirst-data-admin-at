@@ -28,6 +28,12 @@
     "lbl:bbox":"13.58176,47.07684,13.62176,47.11684",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8675818597615: \"327da9b7-7de0-46e5-8de4-36e812e6bb82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2762561
+        "gn:id":2762561,
+        "ovtr:id":"327da9b7-7de0-46e5-8de4-36e812e6bb82"
     },
     "wof:country":"AT",
     "wof:geomhash":"08958aeb7e87db186ec006d860fd3bc1",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1225948961,
-    "wof:lastmodified":1566599781,
+    "wof:lastmodified":1796066469,
     "wof:name":"Unterweissburg",
     "wof:parent_id":1108837063,
     "wof:placetype":"locality",

@@ -48,6 +48,10 @@
             "citation":"GeoNames row 11668958: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/11668958"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8132575151116: \"e07f64a8-d32d-46f2-b058-784cf41fe03b\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11668958
+        "gn:id":11668958,
+        "ovtr:id":"e07f64a8-d32d-46f2-b058-784cf41fe03b"
     },
     "wof:country":"AT",
     "wof:geomhash":"2e45fdfda786ac1d98ce0df6332cb45b",
@@ -76,7 +81,7 @@
         }
     ],
     "wof:id":9895009053,
-    "wof:lastmodified":1795932336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Weissenbrunn",
     "wof:parent_id":1108835699,
     "wof:placetype":"locality",

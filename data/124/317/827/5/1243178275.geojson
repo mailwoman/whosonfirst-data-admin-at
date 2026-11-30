@@ -28,6 +28,12 @@
     "lbl:bbox":"13.84535,48.32438,13.88535,48.36438",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8376652476415: \"0eb0dfe5-bdfd-44c9-a473-dce5a2288c92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11609923
+        "gn:id":11609923,
+        "ovtr:id":"0eb0dfe5-bdfd-44c9-a473-dce5a2288c92"
     },
     "wof:country":"AT",
     "wof:geomhash":"52fbeb679ec3b63ae725d3b5fea1875c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243178275,
-    "wof:lastmodified":1566599666,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stroiss",
     "wof:parent_id":1108835233,
     "wof:placetype":"locality",

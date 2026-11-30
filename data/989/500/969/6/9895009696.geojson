@@ -48,6 +48,10 @@
             "citation":"GeoNames row 11694116: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/11694116"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8197267187534: \"e974f4a6-57ae-4422-8e29-7493a4abfd5e\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11694116
+        "gn:id":11694116,
+        "ovtr:id":"e974f4a6-57ae-4422-8e29-7493a4abfd5e"
     },
     "wof:country":"AT",
     "wof:geomhash":"bbb576893d5cd962973ba1d69e94ea56",
@@ -76,7 +81,7 @@
         }
     ],
     "wof:id":9895009696,
-    "wof:lastmodified":1795932336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Unterr\u00f6d",
     "wof:parent_id":1108834773,
     "wof:placetype":"locality",

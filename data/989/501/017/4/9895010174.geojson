@@ -48,6 +48,10 @@
             "citation":"GeoNames row 11695637: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/11695637"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8358446504998: \"4971fcec-d22f-4e4f-b5f8-b6eb4a577b51\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11695637
+        "gn:id":11695637,
+        "ovtr:id":"4971fcec-d22f-4e4f-b5f8-b6eb4a577b51"
     },
     "wof:country":"AT",
     "wof:geomhash":"855cd1f10c6e6f9b842ce784898f174e",
@@ -76,7 +81,7 @@
         }
     ],
     "wof:id":9895010174,
-    "wof:lastmodified":1795932336,
+    "wof:lastmodified":1796066469,
     "wof:name":"M\u00fchllehen",
     "wof:parent_id":1108835215,
     "wof:placetype":"locality",

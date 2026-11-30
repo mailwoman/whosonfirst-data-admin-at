@@ -28,6 +28,12 @@
     "lbl:bbox":"14.93,48.66333,14.97,48.70333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8725487005341: \"1fefcf4f-5da8-492f-b5c5-636a8c12741c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2761751
+        "gn:id":2761751,
+        "ovtr:id":"1fefcf4f-5da8-492f-b5c5-636a8c12741c"
     },
     "wof:country":"AT",
     "wof:geomhash":"aefc0f94e0bc524fa7d383820a8c590b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310206839,
-    "wof:lastmodified":1566598881,
+    "wof:lastmodified":1796066469,
     "wof:name":"Weidenhofe",
     "wof:parent_id":1108836327,
     "wof:placetype":"locality",

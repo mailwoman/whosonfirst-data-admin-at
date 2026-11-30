@@ -47,6 +47,10 @@
             "citation":"GeoNames row 2777504: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/2777504"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8198034745910: \"8e756e5c-d2eb-4f40-a66e-b924a62b5801\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777504
+        "gn:id":2777504,
+        "ovtr:id":"8e756e5c-d2eb-4f40-a66e-b924a62b5801"
     },
     "wof:country":"AT",
     "wof:geomhash":"4fbdfe835feff91386b97a08383d8f4d",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895008695,
-    "wof:lastmodified":1795932336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grub bei Gross Sankt Florian",
     "wof:parent_id":1108839295,
     "wof:placetype":"locality",

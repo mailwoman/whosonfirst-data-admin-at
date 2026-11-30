@@ -28,6 +28,12 @@
     "lbl:bbox":"12.55076,46.75523,12.59076,46.79523",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8159874032398: \"83ed7d6c-f637-49e4-924a-1f42417b0864\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11591875
+        "gn:id":11591875,
+        "ovtr:id":"83ed7d6c-f637-49e4-924a-1f42417b0864"
     },
     "wof:country":"AT",
     "wof:geomhash":"2e3bd0d13fe4683c0c17bf48b980db14",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242769589,
-    "wof:lastmodified":1566599636,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mairwiesen",
     "wof:parent_id":1108837487,
     "wof:placetype":"locality",

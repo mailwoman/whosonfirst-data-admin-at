@@ -28,6 +28,12 @@
     "lbl:bbox":"13.40903,48.00759,13.44903,48.04759",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8147491426207: \"2f47ca37-056f-4815-874d-5ba0e61c5947\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11594530
+        "gn:id":11594530,
+        "ovtr:id":"2f47ca37-056f-4815-874d-5ba0e61c5947"
     },
     "wof:country":"AT",
     "wof:geomhash":"ef56fe604d598d42107979da5612a2aa",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225845915,
-    "wof:lastmodified":1566599918,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaissen",
     "wof:parent_id":1108836435,
     "wof:placetype":"locality",

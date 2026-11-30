@@ -28,6 +28,12 @@
     "lbl:bbox":"15.28,48.16333,15.32,48.20333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8480766998316: \"fe8bdc76-14ee-4e9d-9916-706c7a5a64ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777549
+        "gn:id":2777549,
+        "ovtr:id":"fe8bdc76-14ee-4e9d-9916-706c7a5a64ad"
     },
     "wof:country":"AT",
     "wof:geomhash":"dc90f5ba1e16f8687dcca34ae7321cab",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327243309,
-    "wof:lastmodified":1566597028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grossweichselbach",
     "wof:parent_id":1108835729,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"15.33,47.06333,15.37,47.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8967806460442: \"ec9014d5-cb9c-4dce-8e3b-e6a39e619d6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2770307
+        "gn:id":2770307,
+        "ovtr:id":"ec9014d5-cb9c-4dce-8e3b-e6a39e619d6d"
     },
     "wof:country":"AT",
     "wof:geomhash":"2a9504b0629b84d480c3b403deb91d25",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243285817,
-    "wof:lastmodified":1566599664,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oberbuchl",
     "wof:parent_id":1108839149,
     "wof:placetype":"locality",

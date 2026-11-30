@@ -29,6 +29,12 @@
     "lbl:bbox":"13.56005,48.33551,13.60005,48.37551",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281391979111: \"dd20f0d8-5cb8-47a6-a728-69eeb11b6761\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777595
+        "gn:id":2777595,
+        "ovtr:id":"dd20f0d8-5cb8-47a6-a728-69eeb11b6761"
     },
     "wof:country":"AT",
     "wof:geomhash":"afa61350ab732c3a2593fca936104a1a",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1242778339,
-    "wof:lastmodified":1566599624,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grossschoergern",
     "wof:parent_id":1108836025,
     "wof:placetype":"locality",

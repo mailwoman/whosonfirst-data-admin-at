@@ -28,6 +28,12 @@
     "lbl:bbox":"14.23081,48.02257,14.27081,48.06257",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8944615715264: \"e384d0cc-71e2-48e1-ba40-d42a628361d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777644
+        "gn:id":2777644,
+        "ovtr:id":"e384d0cc-71e2-48e1-ba40-d42a628361d7"
     },
     "wof:country":"AT",
     "wof:geomhash":"59e17260c2e22f6967f043e9df67a8bd",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326654223,
-    "wof:lastmodified":1566597109,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grossmengersdorf",
     "wof:parent_id":1108836095,
     "wof:placetype":"locality",

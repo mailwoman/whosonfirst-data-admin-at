@@ -28,6 +28,12 @@
     "lbl:bbox":"11.80667,47.5,11.84667,47.54",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8756658644985: \"2410234c-1a63-46f0-8e1b-b30163b774f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3334130
+        "gn:id":3334130,
+        "ovtr:id":"2410234c-1a63-46f0-8e1b-b30163b774f9"
     },
     "wof:country":"AT",
     "wof:geomhash":"5e9f86589da0e650603215d561a34047",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360076675,
-    "wof:lastmodified":1566598944,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aussersteinberg",
     "wof:parent_id":1108837651,
     "wof:placetype":"locality",

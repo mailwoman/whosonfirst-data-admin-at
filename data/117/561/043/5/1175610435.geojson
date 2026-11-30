@@ -15,6 +15,12 @@
     "lbl:longitude":16.196386,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1108834997 name=Wiener Neustadt: \"Wiener Neustadt is a statutory city with its own municipality (localadmin 1108834997 under county 102049795), not part of Bad Fischau-Brunn in the surrounding district.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":47.814585,
     "mps:longitude":16.196386,
     "mz:hierarchy_label":1,
@@ -374,11 +380,11 @@
     "src:lbl_centroid":"mapshaper",
     "src:population":"geonames",
     "wof:belongsto":[
-        85681671,
-        102191581,
-        1108835771,
         85632785,
-        102049805
+        85681671,
+        102049795,
+        102191581,
+        1108834997
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -397,15 +403,16 @@
         {
             "continent_id":102191581,
             "country_id":85632785,
-            "county_id":102049805,
-            "localadmin_id":1108835771,
+            "county_id":102049795,
+            "localadmin_id":1108834997,
+            "locality_id":1175610435,
             "region_id":85681671
         }
     ],
     "wof:id":1175610435,
-    "wof:lastmodified":1690850961,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wiener Neustadt",
-    "wof:parent_id":1108835771,
+    "wof:parent_id":1108834997,
     "wof:placetype":"locality",
     "wof:population":38481,
     "wof:population_rank":7,

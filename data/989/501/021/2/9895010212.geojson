@@ -47,6 +47,10 @@
             "citation":"GeoNames row 11695760: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/11695760"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8419468828254: \"c587589a-feba-41d6-9ccd-1ea768c7eb31\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11695760
+        "gn:id":11695760,
+        "ovtr:id":"c587589a-feba-41d6-9ccd-1ea768c7eb31"
     },
     "wof:country":"AT",
     "wof:geomhash":"b01bd4fec674916fe966d1bb7e8bf25b",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895010212,
-    "wof:lastmodified":1795932336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Greilleinstein",
     "wof:parent_id":1108835921,
     "wof:placetype":"locality",

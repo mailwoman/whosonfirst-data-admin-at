@@ -28,6 +28,12 @@
     "lbl:bbox":"15.44858,47.80203,15.48858,47.84203",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8793821619202: \"54d9d031-a886-4a0d-bc78-692e861afb7c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777393
+        "gn:id":2777393,
+        "ovtr:id":"54d9d031-a886-4a0d-bc78-692e861afb7c"
     },
     "wof:country":"AT",
     "wof:geomhash":"16fb5167b986c1019ca4079553125ed7",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243566145,
-    "wof:lastmodified":1566599618,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gschaid",
     "wof:parent_id":1108836245,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"14.78,48.58,14.82,48.62",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8251228889921: \"fa0b6a35-70fe-4ffa-a3bc-9a26735b9399\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2767776
+        "gn:id":2767776,
+        "ovtr:id":"fa0b6a35-70fe-4ffa-a3bc-9a26735b9399"
     },
     "wof:country":"AT",
     "wof:geomhash":"37fd10fde95e40d711925e18e8c2ceb3",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1344168725,
-    "wof:lastmodified":1566597363,
+    "wof:lastmodified":1796066469,
     "wof:name":"Reichenau am Freiwalde",
     "wof:parent_id":1108836723,
     "wof:placetype":"locality",

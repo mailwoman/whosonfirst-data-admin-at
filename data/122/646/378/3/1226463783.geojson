@@ -28,6 +28,12 @@
     "lbl:bbox":"10.76333,47.09667,10.80333,47.13667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8008206890536: \"b6ae07d6-b967-44b4-8d3d-98a467873b88\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2767417
+        "gn:id":2767417,
+        "ovtr:id":"b6ae07d6-b967-44b4-8d3d-98a467873b88"
     },
     "wof:country":"AT",
     "wof:geomhash":"54139756cd45491f4e3fdb095388dd38",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226463783,
-    "wof:lastmodified":1566599877,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rietzenried",
     "wof:parent_id":1108837441,
     "wof:placetype":"locality",

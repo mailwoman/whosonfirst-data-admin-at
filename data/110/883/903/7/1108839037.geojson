@@ -39,6 +39,12 @@
     "lbl:longitude":15.408057,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8409882688536: \"0f7e682b-a1c5-4cae-97ec-52fad1ae1e7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     "wof:concordances":{
         "austriaod:number":"61030",
         "eg:gisco_id":"AT_61030",
-        "eurostat:nuts_2021_id":"61030"
+        "eurostat:nuts_2021_id":"61030",
+        "ovtr:id":"0f7e682b-a1c5-4cae-97ec-52fad1ae1e7b"
     },
     "wof:concordances_official":"austriaod:number",
     "wof:country":"AT",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1108839037,
-    "wof:lastmodified":1695877074,
+    "wof:lastmodified":1796066469,
     "wof:name":"St. Andr\u00e4-H\u00f6ch",
     "wof:parent_id":102049699,
     "wof:placetype":"localadmin",

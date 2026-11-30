@@ -47,6 +47,10 @@
             "citation":"GeoNames row 11704070: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/11704070"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8694229812173: \"b18602f6-c4b3-46a7-880c-bfdeddfb3e98\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11704070
+        "gn:id":11704070,
+        "ovtr:id":"b18602f6-c4b3-46a7-880c-bfdeddfb3e98"
     },
     "wof:country":"AT",
     "wof:geomhash":"3c1b9924b4ddfe031c2e2142e536f70d",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895010378,
-    "wof:lastmodified":1795932336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Schatten",
     "wof:parent_id":1108836653,
     "wof:placetype":"locality",

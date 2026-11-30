@@ -28,6 +28,12 @@
     "lbl:bbox":"15.35931,48.15856,15.39931,48.19856",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8829116917764: \"cbc8c43d-ebd2-4d3d-92d6-6a7e3da56c09\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777599
+        "gn:id":2777599,
+        "ovtr:id":"cbc8c43d-ebd2-4d3d-92d6-6a7e3da56c09"
     },
     "wof:country":"AT",
     "wof:geomhash":"2fcc8fe25cb462550d1459e6e23016c5",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1344268597,
-    "wof:lastmodified":1566597354,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gross-Schollach",
     "wof:parent_id":1108836383,
     "wof:placetype":"locality",

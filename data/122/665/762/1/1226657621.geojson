@@ -28,6 +28,12 @@
     "lbl:bbox":"15.14667,48.08,15.18667,48.12",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8932223860407: \"e46d3208-70f2-447e-83cd-720584de3f18\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2775969
+        "gn:id":2775969,
+        "ovtr:id":"e46d3208-70f2-447e-83cd-720584de3f18"
     },
     "wof:country":"AT",
     "wof:geomhash":"96a9a0feaf547455f7ae911171bcd7d0",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226657621,
-    "wof:lastmodified":1566599890,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hochriess",
     "wof:parent_id":1108836719,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"15.85396,48.20078,15.89396,48.24078",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8902103154050: \"d2fa2b47-e6e4-477d-9c18-61bc05be36d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2782726
+        "gn:id":2782726,
+        "ovtr:id":"d2fa2b47-e6e4-477d-9c18-61bc05be36d0"
     },
     "wof:country":"AT",
     "wof:geomhash":"92fd3c828cfca630018c47e94ae9e9fe",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226144941,
-    "wof:lastmodified":1566599855,
+    "wof:lastmodified":1796066469,
     "wof:name":"Altanzing",
     "wof:parent_id":1108834967,
     "wof:placetype":"locality",

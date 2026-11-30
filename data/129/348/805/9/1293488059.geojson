@@ -28,6 +28,12 @@
     "lbl:bbox":"13.38491,47.93915,13.42491,47.97915",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8553771395163: \"4ba6f515-a55c-47e8-84f7-8f94c7185f7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2778617
+        "gn:id":2778617,
+        "ovtr:id":"4ba6f515-a55c-47e8-84f7-8f94c7185f7b"
     },
     "wof:country":"AT",
     "wof:geomhash":"f9ad7ba721462a0b500a0da879d94775",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293488059,
-    "wof:lastmodified":1566597530,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gesslingen",
     "wof:parent_id":1108836525,
     "wof:placetype":"locality",

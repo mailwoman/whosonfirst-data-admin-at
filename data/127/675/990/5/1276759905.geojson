@@ -28,6 +28,12 @@
     "lbl:bbox":"15.7907,47.08156,15.8307,47.12156",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650426388195: \"09699f73-d794-4055-83c5-9500ade467b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11592414
+        "gn:id":11592414,
+        "ovtr:id":"09699f73-d794-4055-83c5-9500ade467b5"
     },
     "wof:country":"AT",
     "wof:geomhash":"61309c77ce56e4a5e86775b2d46bdc40",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276759905,
-    "wof:lastmodified":1566597680,
+    "wof:lastmodified":1796066469,
     "wof:name":"Untergrossau",
     "wof:parent_id":1108838913,
     "wof:placetype":"locality",

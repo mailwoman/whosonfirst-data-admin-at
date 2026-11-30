@@ -28,6 +28,12 @@
     "lbl:bbox":"14.17785,46.72836,14.21785,46.76836",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8487047009515: \"c53be422-2b7f-4ea1-aa11-cf60ca1ad2d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11593793
+        "gn:id":11593793,
+        "ovtr:id":"c53be422-2b7f-4ea1-aa11-cf60ca1ad2d0"
     },
     "wof:country":"AT",
     "wof:geomhash":"f671cb8664bb183b4799e41615391bc7",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293402989,
-    "wof:lastmodified":1566597544,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goesseberg",
     "wof:parent_id":1108838137,
     "wof:placetype":"locality",

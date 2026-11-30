@@ -28,6 +28,12 @@
     "lbl:bbox":"16.01333,47.71333,16.05333,47.75333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8872519521757: \"d7e2af38-8bc7-4491-9d49-b1a69392fe4d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2772115
+        "gn:id":2772115,
+        "ovtr:id":"d7e2af38-8bc7-4491-9d49-b1a69392fe4d"
     },
     "wof:country":"AT",
     "wof:geomhash":"de90b89f982c332d8d16acfb13b01b9d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293211929,
-    "wof:lastmodified":1566597644,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mahresdorf",
     "wof:parent_id":1108835287,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"14.74667,46.61333,14.78667,46.65333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8306828775454: \"af321158-9b15-484f-8027-d7345d90fa3f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2773586
+        "gn:id":2773586,
+        "ovtr:id":"af321158-9b15-484f-8027-d7345d90fa3f"
     },
     "wof:country":"AT",
     "wof:geomhash":"9ad2978a6ca1efcb6da024296b5c5259",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326642915,
-    "wof:lastmodified":1566597094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krassnitz",
     "wof:parent_id":1108838365,
     "wof:placetype":"locality",

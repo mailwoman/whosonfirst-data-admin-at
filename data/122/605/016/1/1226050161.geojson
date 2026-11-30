@@ -28,6 +28,12 @@
     "lbl:bbox":"15.89318,47.64053,15.93318,47.68053",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8819273587371: \"f5e9cc60-d8ee-4e45-a7b0-e03dc44011ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2761634
+        "gn:id":2761634,
+        "ovtr:id":"f5e9cc60-d8ee-4e45-a7b0-e03dc44011ca"
     },
     "wof:country":"AT",
     "wof:geomhash":"d0022e05f23ffa3bc6fe71f0bc6b397b",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1226050161,
-    "wof:lastmodified":1566599829,
+    "wof:lastmodified":1796066469,
     "wof:name":"Weissenbach",
     "wof:parent_id":1108836613,
     "wof:placetype":"locality",

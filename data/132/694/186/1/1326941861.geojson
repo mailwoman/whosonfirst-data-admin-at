@@ -28,6 +28,12 @@
     "lbl:bbox":"15.9912,48.05865,16.0312,48.09865",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8907061152311: \"a7aa6aeb-46f3-477f-8f3f-757cc94789d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777658
+        "gn:id":2777658,
+        "ovtr:id":"a7aa6aeb-46f3-477f-8f3f-757cc94789d5"
     },
     "wof:country":"AT",
     "wof:geomhash":"38f52d7839770f0537f4e392c6153940",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326941861,
-    "wof:lastmodified":1566597009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grosskrottenbach",
     "wof:parent_id":1108836637,
     "wof:placetype":"locality",

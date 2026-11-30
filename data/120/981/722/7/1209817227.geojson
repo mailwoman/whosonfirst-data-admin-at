@@ -29,6 +29,12 @@
     "lbl:bbox":"14.96333,48.41333,15.00333,48.45333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8186342964566: \"42d96430-1051-4dc5-9790-9f6938113b00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777630
+        "gn:id":2777630,
+        "ovtr:id":"42d96430-1051-4dc5-9790-9f6938113b00"
     },
     "wof:country":"AT",
     "wof:geomhash":"590d586020cf16281453d782268a6747",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1209817227,
-    "wof:lastmodified":1566597977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grosspertenschlag",
     "wof:parent_id":1108834969,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"14.75065,48.00214,14.79065,48.04214",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8218894967240: \"b23db6de-556c-4b6f-8c42-8eed9a5e73a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2768237
+        "gn:id":2768237,
+        "ovtr:id":"b23db6de-556c-4b6f-8c42-8eed9a5e73a5"
     },
     "wof:country":"AT",
     "wof:geomhash":"d8494de81005583938a1c5aa02375925",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343370479,
-    "wof:lastmodified":1566597261,
+    "wof:lastmodified":1796066469,
     "wof:name":"Purgstall",
     "wof:parent_id":1108836341,
     "wof:placetype":"locality",

@@ -48,6 +48,10 @@
             "citation":"GeoNames row 11668904: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/11668904"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8133118148040: \"3db1196e-8543-49df-bdd4-50afc1f7a6f4\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11668904
+        "gn:id":11668904,
+        "ovtr:id":"3db1196e-8543-49df-bdd4-50afc1f7a6f4"
     },
     "wof:country":"AT",
     "wof:geomhash":"63659a8b5fc3e7c43371038ab788ebfa",
@@ -76,7 +81,7 @@
         }
     ],
     "wof:id":9895008999,
-    "wof:lastmodified":1795932336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aichedt",
     "wof:parent_id":1108836079,
     "wof:placetype":"locality",

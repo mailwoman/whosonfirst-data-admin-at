@@ -28,6 +28,12 @@
     "lbl:bbox":"15.61852,48.23486,15.65852,48.27486",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8016865374588: \"fed61969-018e-412a-a3dc-455f1398fea8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777688
+        "gn:id":2777688,
+        "ovtr:id":"fed61969-018e-412a-a3dc-455f1398fea8"
     },
     "wof:country":"AT",
     "wof:geomhash":"7c84cc69adaca6b33de3ad9266272f90",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259891399,
-    "wof:lastmodified":1566599771,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grosshain",
     "wof:parent_id":1108834925,
     "wof:placetype":"locality",

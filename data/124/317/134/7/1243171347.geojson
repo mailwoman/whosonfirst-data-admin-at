@@ -28,6 +28,12 @@
     "lbl:bbox":"13.67532,47.09091,13.71532,47.13091",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8157452823825: \"adc06940-b509-48dc-9007-a538bd798f0e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2770692
+        "gn:id":2770692,
+        "ovtr:id":"adc06940-b509-48dc-9007-a538bd798f0e"
     },
     "wof:country":"AT",
     "wof:geomhash":"a91b6e6e02d481d71a0feab32acfd145",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243171347,
-    "wof:lastmodified":1566599666,
+    "wof:lastmodified":1796066469,
     "wof:name":"Neusess",
     "wof:parent_id":1108837051,
     "wof:placetype":"locality",

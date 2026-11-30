@@ -28,6 +28,12 @@
     "lbl:bbox":"13.27114,47.96119,13.31114,48.00119",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8786535045311: \"bd2219a8-60e0-4eea-b4d6-64b364b8f0d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2782126
+        "gn:id":2782126,
+        "ovtr:id":"bd2219a8-60e0-4eea-b4d6-64b364b8f0d3"
     },
     "wof:country":"AT",
     "wof:geomhash":"e07360ffebedfdb7e786b4d92c49898f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259381965,
-    "wof:lastmodified":1566599685,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ausserroid",
     "wof:parent_id":1108837183,
     "wof:placetype":"locality",

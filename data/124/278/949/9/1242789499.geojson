@@ -28,6 +28,12 @@
     "lbl:bbox":"15.04667,48.94667,15.08667,48.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8190245597081: \"575c1485-62f6-419a-8954-661d111bf65f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2766919
+        "gn:id":2766919,
+        "ovtr:id":"575c1485-62f6-419a-8954-661d111bf65f"
     },
     "wof:country":"AT",
     "wof:geomhash":"0c76e083ff49bc6e8832c5646cd6f163",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242789499,
-    "wof:lastmodified":1566599632,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saass",
     "wof:parent_id":1108836269,
     "wof:placetype":"locality",

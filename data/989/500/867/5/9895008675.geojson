@@ -47,6 +47,10 @@
             "citation":"GeoNames row 2773684: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/2773684"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8721741393603: \"5dfafd80-f464-465c-b981-9076e45ac5f5\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2773684
+        "gn:id":2773684,
+        "ovtr:id":"5dfafd80-f464-465c-b981-9076e45ac5f5"
     },
     "wof:country":"AT",
     "wof:geomhash":"26861fe637248dd6e114e7bf51d71240",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895008675,
-    "wof:lastmodified":1795932336,
+    "wof:lastmodified":1796066469,
     "wof:name":"K\u00f6sslwang",
     "wof:parent_id":1108836541,
     "wof:placetype":"locality",

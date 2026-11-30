@@ -28,6 +28,12 @@
     "lbl:bbox":"15.44667,47.43,15.48667,47.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397650366206: \"38d3037e-a4b7-4ebe-8845-2174331cce76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2763449
+        "gn:id":2763449,
+        "ovtr:id":"38d3037e-a4b7-4ebe-8845-2174331cce76"
     },
     "wof:country":"AT",
     "wof:geomhash":"0374f206040cb4caea3de4928b53be56",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327228951,
-    "wof:lastmodified":1566597017,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trassnitz",
     "wof:parent_id":1108838881,
     "wof:placetype":"locality",

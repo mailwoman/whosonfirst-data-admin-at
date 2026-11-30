@@ -29,6 +29,12 @@
     "lbl:bbox":"15.99667,47.53,16.03667,47.57",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8915594626853: \"b3cbc3a1-cccc-43f5-bb70-07f854fd7650\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2766441
+        "gn:id":2766441,
+        "ovtr:id":"b3cbc3a1-cccc-43f5-bb70-07f854fd7650"
     },
     "wof:country":"AT",
     "wof:geomhash":"79185997a020cebba45608469846fcd1",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259494845,
-    "wof:lastmodified":1566599733,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sankt Peter am Wechsel",
     "wof:parent_id":1108835009,
     "wof:placetype":"locality",

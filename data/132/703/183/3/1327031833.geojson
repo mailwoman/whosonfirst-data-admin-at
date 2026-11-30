@@ -28,6 +28,12 @@
     "lbl:bbox":"15.45012,47.87816,15.49012,47.91816",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8315622432918: \"fa496a5f-75bb-4aa9-bdd8-2b32aea67821\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2761756
+        "gn:id":2761756,
+        "ovtr:id":"fa496a5f-75bb-4aa9-bdd8-2b32aea67821"
     },
     "wof:country":"AT",
     "wof:geomhash":"eb87af23eb51b3a94da0597836c02159",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327031833,
-    "wof:lastmodified":1566597064,
+    "wof:lastmodified":1796066469,
     "wof:name":"Weidenaurote",
     "wof:parent_id":1108835855,
     "wof:placetype":"locality",

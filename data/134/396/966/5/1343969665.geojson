@@ -29,6 +29,12 @@
     "lbl:bbox":"15.3418,48.07241,15.3818,48.11241",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8637898074390: \"9712927a-e256-432d-9d24-313edc304b64\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777909
+        "gn:id":2777909,
+        "ovtr:id":"9712927a-e256-432d-9d24-313edc304b64"
     },
     "wof:country":"AT",
     "wof:geomhash":"28be0370ab2603f9b4c9648b690cc50b",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343969665,
-    "wof:lastmodified":1566597255,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grossaigen",
     "wof:parent_id":1108834887,
     "wof:placetype":"locality",

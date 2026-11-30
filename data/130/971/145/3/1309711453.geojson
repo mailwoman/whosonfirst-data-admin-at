@@ -28,6 +28,12 @@
     "lbl:bbox":"13.06056,47.97056,13.10056,48.01056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8103645663701: \"1a3e5f85-a5bb-4cf6-a997-37bba6a156e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3323089
+        "gn:id":3323089,
+        "ovtr:id":"1a3e5f85-a5bb-4cf6-a997-37bba6a156e2"
     },
     "wof:country":"AT",
     "wof:geomhash":"7bbf130ae64edda314bab0df138ea8be",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1309711453,
-    "wof:lastmodified":1566599200,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stemesedt",
     "wof:parent_id":1108837117,
     "wof:placetype":"locality",

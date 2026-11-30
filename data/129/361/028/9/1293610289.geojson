@@ -28,6 +28,12 @@
     "lbl:bbox":"12.63,46.86333,12.67,46.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8189608172030: \"1a6b882a-775f-4341-9f49-24cad5bd5211\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2778341
+        "gn:id":2778341,
+        "ovtr:id":"1a6b882a-775f-4341-9f49-24cad5bd5211"
     },
     "wof:country":"AT",
     "wof:geomhash":"7e2d052dc92b4c3cd5d131ff9e7e7fcb",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293610289,
-    "wof:lastmodified":1566597558,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gontzach",
     "wof:parent_id":1108837783,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"13.63545,48.0639,13.67545,48.1039",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8609787987860: \"4c8bd5b4-7932-48ea-be92-c59cb23dd938\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11611054
+        "gn:id":11611054,
+        "ovtr:id":"4c8bd5b4-7932-48ea-be92-c59cb23dd938"
     },
     "wof:country":"AT",
     "wof:geomhash":"b3b056c2bbc65f14ba2e33d0a009f4ae",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344181085,
-    "wof:lastmodified":1566597369,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baernthal",
     "wof:parent_id":1108836467,
     "wof:placetype":"locality",

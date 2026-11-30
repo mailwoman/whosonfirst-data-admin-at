@@ -28,6 +28,12 @@
     "lbl:bbox":"14.01333,47.44667,14.05333,47.48667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036046165814: \"e3e63a8d-8d16-4d73-8bcd-b53a3cad2c97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2764179
+        "gn:id":2764179,
+        "ovtr:id":"e3e63a8d-8d16-4d73-8bcd-b53a3cad2c97"
     },
     "wof:country":"AT",
     "wof:geomhash":"b8cc7f02db227325be261389a876d1bb",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226464703,
-    "wof:lastmodified":1566599876,
+    "wof:lastmodified":1796066469,
     "wof:name":"Strasserberg",
     "wof:parent_id":1108838929,
     "wof:placetype":"locality",

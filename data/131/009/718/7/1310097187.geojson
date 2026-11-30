@@ -29,6 +29,12 @@
     "lbl:bbox":"12.26917,46.89861,12.30917,46.93861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539578894497: \"a5472f58-30ff-454d-8cdf-a1df9ae28aec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -126,7 +132,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2781346
+        "gn:id":2781346,
+        "ovtr:id":"a5472f58-30ff-454d-8cdf-a1df9ae28aec"
     },
     "wof:country":"AT",
     "wof:geomhash":"2602d140155ebe52c50a0012ef01ebee",
@@ -141,7 +148,7 @@
         }
     ],
     "wof:id":1310097187,
-    "wof:lastmodified":1566598848,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mariahilf",
     "wof:parent_id":1108837527,
     "wof:placetype":"locality",

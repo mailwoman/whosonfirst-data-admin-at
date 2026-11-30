@@ -28,6 +28,12 @@
     "lbl:bbox":"14.00833,47.14417,14.04833,47.18417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8732131843218: \"e7b468ac-cc4b-4a26-8c70-bba97baa8a5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3324863
+        "gn:id":3324863,
+        "ovtr:id":"e7b468ac-cc4b-4a26-8c70-bba97baa8a5c"
     },
     "wof:country":"AT",
     "wof:geomhash":"af4168e5121895482d807c6ace520318",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1292901011,
-    "wof:lastmodified":1566597601,
+    "wof:lastmodified":1796066469,
     "wof:name":"Otherling",
     "wof:parent_id":1108838789,
     "wof:placetype":"locality",

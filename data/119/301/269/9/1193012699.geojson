@@ -28,6 +28,12 @@
     "lbl:bbox":"12.58,47.49667,12.62,47.53667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8686610798484: \"05d0e7ad-ccc3-4ecc-9844-d026ffcd801b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2761568
+        "gn:id":2761568,
+        "ovtr:id":"05d0e7ad-ccc3-4ecc-9844-d026ffcd801b"
     },
     "wof:country":"AT",
     "wof:geomhash":"db280f936ba3a39eecf4e28d741a080e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193012699,
-    "wof:lastmodified":1566598028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Weissleiten",
     "wof:parent_id":1108837375,
     "wof:placetype":"locality",

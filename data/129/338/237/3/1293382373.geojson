@@ -28,6 +28,12 @@
     "lbl:bbox":"14.48,47.24667,14.52,47.28667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8040320984025: \"e5afa2d2-eea2-45e5-bbeb-6fc31a153d7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -71,7 +77,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2768311
+        "gn:id":2768311,
+        "ovtr:id":"e5afa2d2-eea2-45e5-bbeb-6fc31a153d7b"
     },
     "wof:country":"AT",
     "wof:geomhash":"8adf3ea9f5d09048df8fe1956144dcf9",
@@ -86,7 +93,7 @@
         }
     ],
     "wof:id":1293382373,
-    "wof:lastmodified":1566597481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Probstei",
     "wof:parent_id":1108838953,
     "wof:placetype":"locality",

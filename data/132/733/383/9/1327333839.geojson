@@ -28,6 +28,12 @@
     "lbl:bbox":"13.15836,48.01201,13.19836,48.05201",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319845470805: \"01a89f16-a258-4ffc-9480-a416f1a21495\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11611831
+        "gn:id":11611831,
+        "ovtr:id":"01a89f16-a258-4ffc-9480-a416f1a21495"
     },
     "wof:country":"AT",
     "wof:geomhash":"d61e287e431933707763747323b993c1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327333839,
-    "wof:lastmodified":1566597050,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oberweissau",
     "wof:parent_id":1108834747,
     "wof:placetype":"locality",

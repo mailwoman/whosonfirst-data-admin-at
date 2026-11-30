@@ -28,6 +28,12 @@
     "lbl:bbox":"15.10091,48.91136,15.14091,48.95136",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8475472423515: \"f934e695-0085-4106-bc34-43f8388f5e58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777617
+        "gn:id":2777617,
+        "ovtr:id":"f934e695-0085-4106-bc34-43f8388f5e58"
     },
     "wof:country":"AT",
     "wof:geomhash":"57ba6c601b696842c90fdb8ef5c3dee6",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193017893,
-    "wof:lastmodified":1566598031,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gross-Radischen",
     "wof:parent_id":1108836887,
     "wof:placetype":"locality",

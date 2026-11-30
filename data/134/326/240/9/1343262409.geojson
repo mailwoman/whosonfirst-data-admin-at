@@ -28,6 +28,12 @@
     "lbl:bbox":"13.63489,48.24508,13.67489,48.28508",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8259973745456: \"645b8a30-002c-413d-9611-9df883522932\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11609195
+        "gn:id":11609195,
+        "ovtr:id":"645b8a30-002c-413d-9611-9df883522932"
     },
     "wof:country":"AT",
     "wof:geomhash":"f982209e612f6c526c58aea025754ad2",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343262409,
-    "wof:lastmodified":1566597393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gesswagen",
     "wof:parent_id":1108835191,
     "wof:placetype":"locality",

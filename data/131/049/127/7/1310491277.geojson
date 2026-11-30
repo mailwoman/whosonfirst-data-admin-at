@@ -27,6 +27,12 @@
     "lbl:bbox":"10.0175,47.27361,10.0575,47.31361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620993698723: \"93f9d5f7-872f-4fbe-8d51-4cb6a0822c6d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2766166
+        "gn:id":2766166,
+        "ovtr:id":"93f9d5f7-872f-4fbe-8d51-4cb6a0822c6d"
     },
     "wof:country":"AT",
     "wof:geomhash":"dd9487d9614080db5131045ee4a88d9e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310491277,
-    "wof:lastmodified":1566598826,
+    "wof:lastmodified":1796066469,
     "wof:name":"Schalzbachvorsass",
     "wof:parent_id":1108838041,
     "wof:placetype":"locality",

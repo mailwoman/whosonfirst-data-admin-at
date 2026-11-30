@@ -28,6 +28,12 @@
     "lbl:bbox":"13.28298,47.29183,13.32298,47.33183",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8186709361496: \"99e55f3f-ebfe-4a79-bb50-05b97394f8c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2605947
+        "gn:id":2605947,
+        "ovtr:id":"99e55f3f-ebfe-4a79-bb50-05b97394f8c0"
     },
     "wof:country":"AT",
     "wof:geomhash":"4b90f72126356f7ef84c68fa4970b82a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343863177,
-    "wof:lastmodified":1566597405,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hofmarkt",
     "wof:parent_id":1108837039,
     "wof:placetype":"locality",

@@ -39,6 +39,12 @@
     "lbl:longitude":15.259968,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8309149149594: \"b09f92ac-5d9f-495b-bedb-6908debf7240\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     "wof:concordances":{
         "austriaod:number":"60305",
         "eg:gisco_id":"AT_60305",
-        "eurostat:nuts_2021_id":"60305"
+        "eurostat:nuts_2021_id":"60305",
+        "ovtr:id":"b09f92ac-5d9f-495b-bedb-6908debf7240"
     },
     "wof:concordances_official":"austriaod:number",
     "wof:country":"AT",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1108839297,
-    "wof:lastmodified":1695877092,
+    "wof:lastmodified":1796066469,
     "wof:name":"Frauental",
     "wof:parent_id":102049691,
     "wof:placetype":"localadmin",

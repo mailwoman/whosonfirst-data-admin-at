@@ -28,6 +28,12 @@
     "lbl:bbox":"15.65028,48.72544,15.69028,48.76544",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8703277932914: \"0a96bd17-8a54-47f8-97d6-5b71a6225ab8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2775472
+        "gn:id":2775472,
+        "ovtr:id":"0a96bd17-8a54-47f8-97d6-5b71a6225ab8"
     },
     "wof:country":"AT",
     "wof:geomhash":"2d9f10b6b52598054df8d2fda183438c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360297109,
-    "wof:lastmodified":1566598983,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hozelsdorf",
     "wof:parent_id":1108835299,
     "wof:placetype":"locality",

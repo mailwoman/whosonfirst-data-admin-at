@@ -28,6 +28,12 @@
     "lbl:bbox":"13.03194,47.91861,13.07194,47.95861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8451738817788: \"4ed47cc4-9cc4-4bab-a517-0ef5b650e7cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3323039
+        "gn:id":3323039,
+        "ovtr:id":"4ed47cc4-9cc4-4bab-a517-0ef5b650e7cc"
     },
     "wof:country":"AT",
     "wof:geomhash":"e034175cf0fac02c01e88dd0826f0768",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226147727,
-    "wof:lastmodified":1566599855,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kothingstrass",
     "wof:parent_id":1108837169,
     "wof:placetype":"locality",

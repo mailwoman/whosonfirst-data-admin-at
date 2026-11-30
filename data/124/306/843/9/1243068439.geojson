@@ -28,6 +28,12 @@
     "lbl:bbox":"13.64133,48.19346,13.68133,48.23346",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8148379455008: \"280b0c68-07bf-439d-85d4-c2fb08f3d302\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777554
+        "gn:id":2777554,
+        "ovtr:id":"280b0c68-07bf-439d-85d4-c2fb08f3d302"
     },
     "wof:country":"AT",
     "wof:geomhash":"0952796b2c400377d25af8361ce3831b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243068439,
-    "wof:lastmodified":1566599549,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grosswaldenberg",
     "wof:parent_id":1108835215,
     "wof:placetype":"locality",

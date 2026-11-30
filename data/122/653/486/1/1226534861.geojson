@@ -28,6 +28,12 @@
     "lbl:bbox":"15.68594,46.77673,15.72594,46.81673",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8644351905606: \"c784f849-29b7-4cef-b1c9-2c55dc06890b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2767964
+        "gn:id":2767964,
+        "ovtr:id":"c784f849-29b7-4cef-b1c9-2c55dc06890b"
     },
     "wof:country":"AT",
     "wof:geomhash":"1bffb70c6e76ddef505e1bea9ed96f29",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226534861,
-    "wof:lastmodified":1566599898,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rannersdorf am Sassbach",
     "wof:parent_id":1108839345,
     "wof:placetype":"locality",

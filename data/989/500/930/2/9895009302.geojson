@@ -47,6 +47,10 @@
             "citation":"GeoNames row 11669254: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/11669254"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8231674348015: \"9e923844-d38b-4640-922e-845f85239969\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -60,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11669254
+        "gn:id":11669254,
+        "ovtr:id":"9e923844-d38b-4640-922e-845f85239969"
     },
     "wof:country":"AT",
     "wof:geomhash":"637ab39d4243c31b4e8e5cc082ae1dc5",
@@ -75,7 +80,7 @@
         }
     ],
     "wof:id":9895009302,
-    "wof:lastmodified":1795932336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Neuweinzierl",
     "wof:parent_id":1108835931,
     "wof:placetype":"locality",

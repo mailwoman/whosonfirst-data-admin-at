@@ -28,6 +28,12 @@
     "lbl:bbox":"11.73,47.14667,11.77,47.18667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8877166446400: \"c496130e-56ec-43c0-8e9b-3c971398fe3f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3319518
+        "gn:id":3319518,
+        "ovtr:id":"c496130e-56ec-43c0-8e9b-3c971398fe3f"
     },
     "wof:country":"AT",
     "wof:geomhash":"e8734866c4e9254e87b2958873ff3bf5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327131179,
-    "wof:lastmodified":1566597021,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ausserrettenbach",
     "wof:parent_id":1108837707,
     "wof:placetype":"locality",

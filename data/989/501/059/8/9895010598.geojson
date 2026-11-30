@@ -48,6 +48,10 @@
             "citation":"GeoNames row 11747549: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/11747549"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8829280460194: \"8cd2575a-0140-41a3-a541-a82e5d73ad43\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11747549
+        "gn:id":11747549,
+        "ovtr:id":"8cd2575a-0140-41a3-a541-a82e5d73ad43"
     },
     "wof:country":"AT",
     "wof:geomhash":"e7ad5ecd639bc1300e1d80fb9a11422f",
@@ -76,7 +81,7 @@
         }
     ],
     "wof:id":9895010598,
-    "wof:lastmodified":1795932336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maierh\u00f6fen",
     "wof:parent_id":1108834989,
     "wof:placetype":"locality",

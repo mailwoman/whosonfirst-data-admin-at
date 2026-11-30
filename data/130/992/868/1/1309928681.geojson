@@ -28,6 +28,12 @@
     "lbl:bbox":"13.02556,47.92333,13.06556,47.96333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8725395040492: \"dbf730a4-a746-447f-a888-3557eb916c33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3323048
+        "gn:id":3323048,
+        "ovtr:id":"dbf730a4-a746-447f-a888-3557eb916c33"
     },
     "wof:country":"AT",
     "wof:geomhash":"e2eb0774a049e9f1de9beaeb9031aada",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1309928681,
-    "wof:lastmodified":1566599207,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ausserwall",
     "wof:parent_id":1108837169,
     "wof:placetype":"locality",

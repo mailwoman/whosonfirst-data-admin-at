@@ -28,6 +28,12 @@
     "lbl:bbox":"15.36456,47.34894,15.40456,47.38894",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8630366194159: \"0c898bf5-cfea-4bce-9e36-e8fbb12ab054\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2767926
+        "gn:id":2767926,
+        "ovtr:id":"0c898bf5-cfea-4bce-9e36-e8fbb12ab054"
     },
     "wof:country":"AT",
     "wof:geomhash":"4c617b15c6a9c7c589048d4d600ed933",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226745141,
-    "wof:lastmodified":1566599814,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rossgraben",
     "wof:parent_id":1108839317,
     "wof:placetype":"locality",

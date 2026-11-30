@@ -28,6 +28,12 @@
     "lbl:bbox":"15.56333,47.06333,15.60333,47.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8674407908136: \"29ffe3ab-9870-4b45-92d0-bfe5c5ff1282\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2769972
+        "gn:id":2769972,
+        "ovtr:id":"29ffe3ab-9870-4b45-92d0-bfe5c5ff1282"
     },
     "wof:country":"AT",
     "wof:geomhash":"ab17cda0af37abf0a3a56e3c275c7c9b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276326429,
-    "wof:lastmodified":1566597733,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oberlassnitz",
     "wof:parent_id":1108839179,
     "wof:placetype":"locality",

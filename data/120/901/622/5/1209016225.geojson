@@ -28,6 +28,12 @@
     "lbl:bbox":"16.1481,47.93567,16.1881,47.97567",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8982690060206: \"a75421c8-513e-4ead-9ef5-d2b6e3deada5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777899
+        "gn:id":2777899,
+        "ovtr:id":"a75421c8-513e-4ead-9ef5-d2b6e3deada5"
     },
     "wof:country":"AT",
     "wof:geomhash":"0644493083dfecbd59e880440757f80d",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209016225,
-    "wof:lastmodified":1566597851,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grossau",
     "wof:parent_id":85632785,
     "wof:placetype":"locality",

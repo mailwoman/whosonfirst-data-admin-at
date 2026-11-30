@@ -28,6 +28,12 @@
     "lbl:bbox":"14.48,48.16333,14.52,48.20333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539924399374: \"24edc386-319c-4099-afc2-4edd2833d3bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2778358
+        "gn:id":2778358,
+        "ovtr:id":"24edc386-319c-4099-afc2-4edd2833d3bc"
     },
     "wof:country":"AT",
     "wof:geomhash":"a81b78b3b93944ac05b7ae2b79e36bc6",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343263513,
-    "wof:lastmodified":1566597392,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gollnsdorf",
     "wof:parent_id":1108835825,
     "wof:placetype":"locality",

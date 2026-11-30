@@ -18,6 +18,12 @@
     "lbl:longitude":13.07028,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8711515429318: \"2424502f-cb95-4283-b80a-1d711a27f3ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -143,6 +149,7 @@
     "wof:concordances":{
         "gn:id":3322861,
         "gp:id":547746,
+        "ovtr:id":"2424502f-cb95-4283-b80a-1d711a27f3ea",
         "qs_pg:id":322553,
         "wd:id":"Q634911"
     },
@@ -160,7 +167,7 @@
         }
     ],
     "wof:id":1126033341,
-    "wof:lastmodified":1690851240,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nu\u00dfdorf am Haunsberg",
     "wof:parent_id":1108837079,
     "wof:placetype":"locality",

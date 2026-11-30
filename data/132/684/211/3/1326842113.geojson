@@ -28,6 +28,12 @@
     "lbl:bbox":"14.71333,48.61333,14.75333,48.65333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8873235064470: \"c81c4232-30e2-4349-b3f8-b272f79bb147\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -65,7 +71,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2775074
+        "gn:id":2775074,
+        "ovtr:id":"c81c4232-30e2-4349-b3f8-b272f79bb147"
     },
     "wof:country":"AT",
     "wof:geomhash":"0e950986738f2504fbe2d710d67e6d17",
@@ -80,7 +87,7 @@
         }
     ],
     "wof:id":1326842113,
-    "wof:lastmodified":1566597073,
+    "wof:lastmodified":1796066469,
     "wof:name":"Joachimsthal",
     "wof:parent_id":1108836723,
     "wof:placetype":"locality",

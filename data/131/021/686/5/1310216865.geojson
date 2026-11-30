@@ -28,6 +28,12 @@
     "lbl:bbox":"15.43888,48.26359,15.47888,48.30359",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8339911419012: \"9cda2de3-5f59-449c-96e8-a75b60753eb9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2771737
+        "gn:id":2771737,
+        "ovtr:id":"9cda2de3-5f59-449c-96e8-a75b60753eb9"
     },
     "wof:country":"AT",
     "wof:geomhash":"21ba9347c361d92daec37897df1d5208",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310216865,
-    "wof:lastmodified":1566598899,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mayerhofen",
     "wof:parent_id":1108835417,
     "wof:placetype":"locality",

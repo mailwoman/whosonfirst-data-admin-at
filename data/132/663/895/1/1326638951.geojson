@@ -28,6 +28,12 @@
     "lbl:bbox":"13.83174,46.79737,13.87174,46.83737",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8282689794823: \"4492cb1e-ce8d-4ada-a617-023f164c9f3a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11592807
+        "gn:id":11592807,
+        "ovtr:id":"4492cb1e-ce8d-4ada-a617-023f164c9f3a"
     },
     "wof:country":"AT",
     "wof:geomhash":"1d7f9bdd61bb375170a57c948b686012",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326638951,
-    "wof:lastmodified":1566597098,
+    "wof:lastmodified":1796066469,
     "wof:name":"Plass",
     "wof:parent_id":1108838135,
     "wof:placetype":"locality",

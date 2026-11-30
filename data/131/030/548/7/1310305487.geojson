@@ -28,6 +28,12 @@
     "lbl:bbox":"12.98725,48.17441,13.02725,48.21441",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8423034399138: \"9fbb8d85-75f3-444d-819f-e8327d0a5f13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11610120
+        "gn:id":11610120,
+        "ovtr:id":"9fbb8d85-75f3-444d-819f-e8327d0a5f13"
     },
     "wof:country":"AT",
     "wof:geomhash":"1f88b670b87fecaf8d5dceb4edf4306e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310305487,
-    "wof:lastmodified":1566598865,
+    "wof:lastmodified":1796066469,
     "wof:name":"Passberg",
     "wof:parent_id":1108834765,
     "wof:placetype":"locality",

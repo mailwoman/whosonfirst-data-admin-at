@@ -28,6 +28,12 @@
     "lbl:bbox":"15.85944,48.51056,15.89944,48.55056",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8064715156363: \"f383a80f-1b8f-4fa8-b8a1-5491ba7e4e76\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777645
+        "gn:id":2777645,
+        "ovtr:id":"f383a80f-1b8f-4fa8-b8a1-5491ba7e4e76"
     },
     "wof:country":"AT",
     "wof:geomhash":"6ca82a53317d139913f4493240fa3f02",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310612631,
-    "wof:lastmodified":1566598910,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grossmeiseldorf",
     "wof:parent_id":1108836771,
     "wof:placetype":"locality",

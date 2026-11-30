@@ -28,6 +28,12 @@
     "lbl:bbox":"15.66333,47.09667,15.70333,47.13667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8600199567175: \"e8468074-84eb-4636-9b20-76ec8f68cd08\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2774493
+        "gn:id":2774493,
+        "ovtr:id":"e8468074-84eb-4636-9b20-76ec8f68cd08"
     },
     "wof:country":"AT",
     "wof:geomhash":"696db94572372d8da3c354b329297fbe",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226564213,
-    "wof:lastmodified":1566599830,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ketschmannsgraben",
     "wof:parent_id":1108839371,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"15.86333,47.28,15.90333,47.32",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8657432322245: \"fe34b94c-cec8-4d23-b0b2-d498a731e606\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2771137
+        "gn:id":2771137,
+        "ovtr:id":"fe34b94c-cec8-4d23-b0b2-d498a731e606"
     },
     "wof:country":"AT",
     "wof:geomhash":"0f7b1bb94762e63ca8c6cd52e2d4286e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260001703,
-    "wof:lastmodified":1566598071,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muggenthal",
     "wof:parent_id":1108839103,
     "wof:placetype":"locality",

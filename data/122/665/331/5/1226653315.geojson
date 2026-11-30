@@ -28,6 +28,12 @@
     "lbl:bbox":"15.3485,48.147,15.3885,48.187",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8349805972639: \"a96eeb6e-abcd-4b1c-844e-00f235cf0cdd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2764869
+        "gn:id":2764869,
+        "ovtr:id":"a96eeb6e-abcd-4b1c-844e-00f235cf0cdd"
     },
     "wof:country":"AT",
     "wof:geomhash":"a344a287cc7ed29cc2554b7639d01843",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226653315,
-    "wof:lastmodified":1566599889,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sooss",
     "wof:parent_id":1108835445,
     "wof:placetype":"locality",

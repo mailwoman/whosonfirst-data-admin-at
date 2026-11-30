@@ -28,6 +28,12 @@
     "lbl:bbox":"15.48686,47.57575,15.52686,47.61575",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768119253582: \"cbd8a298-1c0a-492e-904e-90f4aeb8cd13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2773991
+        "gn:id":2773991,
+        "ovtr:id":"cbd8a298-1c0a-492e-904e-90f4aeb8cd13"
     },
     "wof:country":"AT",
     "wof:geomhash":"a17f2e0fe96471a7c9e89b29ead6bcc7",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193270495,
-    "wof:lastmodified":1566598057,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kleinveitsch",
     "wof:parent_id":1108838861,
     "wof:placetype":"locality",

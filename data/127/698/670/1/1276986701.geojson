@@ -28,6 +28,12 @@
     "lbl:bbox":"13.60365,48.39103,13.64365,48.43103",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8601145218703: \"84ec8bf1-e167-4190-af65-827c7b25448c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2782506
+        "gn:id":2782506,
+        "ovtr:id":"84ec8bf1-e167-4190-af65-827c7b25448c"
     },
     "wof:country":"AT",
     "wof:geomhash":"91869c8dc2d91d16a4022898bd01667c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276986701,
-    "wof:lastmodified":1566597816,
+    "wof:lastmodified":1796066469,
     "wof:name":"Angsuess",
     "wof:parent_id":1108836031,
     "wof:placetype":"locality",

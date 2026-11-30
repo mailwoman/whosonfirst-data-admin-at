@@ -28,6 +28,12 @@
     "lbl:bbox":"13.72694,48.48917,13.76694,48.52917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8874160631803: \"0922701e-2cc5-4055-97a2-4db1e12bb2c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3319362
+        "gn:id":3319362,
+        "ovtr:id":"0922701e-2cc5-4055-97a2-4db1e12bb2c6"
     },
     "wof:country":"AT",
     "wof:geomhash":"b7c1efc6bc667f45374bc1748bea4319",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242583465,
-    "wof:lastmodified":1566599596,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grossmollsberg",
     "wof:parent_id":1108835993,
     "wof:placetype":"locality",

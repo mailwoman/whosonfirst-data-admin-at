@@ -28,6 +28,12 @@
     "lbl:bbox":"10.78,47.09667,10.82,47.13667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300599634378: \"6a82c5fc-f969-48da-bfb7-ea439712505e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2765572
+        "gn:id":2765572,
+        "ovtr:id":"6a82c5fc-f969-48da-bfb7-ea439712505e"
     },
     "wof:country":"AT",
     "wof:geomhash":"64e0090c7675a0a6ce56c87f1c775622",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293580963,
-    "wof:lastmodified":1566597584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Schusslehn",
     "wof:parent_id":1108837441,
     "wof:placetype":"locality",

@@ -48,6 +48,10 @@
             "citation":"GeoNames row 11696219: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/11696219"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8906069057723: \"e948e0c0-93cc-447d-81d2-c93b99a65e02\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11696219
+        "gn:id":11696219,
+        "ovtr:id":"e948e0c0-93cc-447d-81d2-c93b99a65e02"
     },
     "wof:country":"AT",
     "wof:geomhash":"b7e495d3b3ed369579e3cbe40d528150",
@@ -76,7 +81,7 @@
         }
     ],
     "wof:id":9895010252,
-    "wof:lastmodified":1795932336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalchofen",
     "wof:parent_id":1108836515,
     "wof:placetype":"locality",

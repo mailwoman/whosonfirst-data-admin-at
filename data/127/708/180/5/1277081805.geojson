@@ -29,6 +29,12 @@
     "lbl:bbox":"16.05128,48.26399,16.09128,48.30399",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8495074533599: \"59e5aeff-5b98-4bb1-bcc7-2396c85e9a86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2774008
+        "gn:id":2774008,
+        "ovtr:id":"59e5aeff-5b98-4bb1-bcc7-2396c85e9a86"
     },
     "wof:country":"AT",
     "wof:geomhash":"966ed40f848c010554e59a4b41babc57",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1277081805,
-    "wof:lastmodified":1566597662,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kleinstaasdorf",
     "wof:parent_id":1108836869,
     "wof:placetype":"locality",

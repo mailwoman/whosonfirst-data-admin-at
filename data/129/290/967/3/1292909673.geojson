@@ -28,6 +28,12 @@
     "lbl:bbox":"13.94667,47.96333,13.98667,48.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8139848563768: \"7c130e7e-97a0-47a4-8dd8-358ae451dcfa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2780387
+        "gn:id":2780387,
+        "ovtr:id":"7c130e7e-97a0-47a4-8dd8-358ae451dcfa"
     },
     "wof:country":"AT",
     "wof:geomhash":"ebd466c7c33373edf6ecc7cc2492dfbc",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1292909673,
-    "wof:lastmodified":1566597600,
+    "wof:lastmodified":1796066469,
     "wof:name":"Egenstein",
     "wof:parent_id":1108835267,
     "wof:placetype":"locality",

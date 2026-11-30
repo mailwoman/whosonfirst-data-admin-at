@@ -28,6 +28,12 @@
     "lbl:bbox":"15.96472,48.61389,16.00472,48.65389",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8335049077767: \"5c23bcf5-c250-4fd3-832c-a8df6b7f9528\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777635
+        "gn:id":2777635,
+        "ovtr:id":"5c23bcf5-c250-4fd3-832c-a8df6b7f9528"
     },
     "wof:country":"AT",
     "wof:geomhash":"5ad1dd290eca43ac5c983d298f72a4fd",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310316895,
-    "wof:lastmodified":1566598849,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grossnondorf",
     "wof:parent_id":1108835859,
     "wof:placetype":"locality",

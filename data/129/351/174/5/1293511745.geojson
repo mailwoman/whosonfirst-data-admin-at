@@ -28,6 +28,12 @@
     "lbl:bbox":"15.59667,46.68,15.63667,46.72",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8189510023321: \"e964b30d-5656-46ee-b683-7b2d06508a0c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2778090
+        "gn:id":2778090,
+        "ovtr:id":"e964b30d-5656-46ee-b683-7b2d06508a0c"
     },
     "wof:country":"AT",
     "wof:geomhash":"43ec791b68797c73eaa65c91da66c168",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293511745,
-    "wof:lastmodified":1566597581,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grassnitzberg",
     "wof:parent_id":1108839025,
     "wof:placetype":"locality",

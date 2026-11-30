@@ -28,6 +28,12 @@
     "lbl:bbox":"15.34667,48.13,15.38667,48.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8270779168360: \"87255b4b-5252-4c3e-be67-703975db5737\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2769720
+        "gn:id":2769720,
+        "ovtr:id":"87255b4b-5252-4c3e-be67-703975db5737"
     },
     "wof:country":"AT",
     "wof:geomhash":"36777d47bbefd4332d0aedbd8c8d05a5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276555303,
-    "wof:lastmodified":1566597792,
+    "wof:lastmodified":1796066469,
     "wof:name":"Obersiegendorf",
     "wof:parent_id":1108835445,
     "wof:placetype":"locality",

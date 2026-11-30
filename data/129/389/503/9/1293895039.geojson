@@ -28,6 +28,12 @@
     "lbl:bbox":"15.21333,48.39667,15.25333,48.43667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8941982285989: \"247e879e-a3f3-4d4d-9846-488475c02713\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2768656
+        "gn:id":2768656,
+        "ovtr:id":"247e879e-a3f3-4d4d-9846-488475c02713"
     },
     "wof:country":"AT",
     "wof:geomhash":"b8db89fd3c9ca4678ca09bdb4653ae8f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293895039,
-    "wof:lastmodified":1566597625,
+    "wof:lastmodified":1796066469,
     "wof:name":"Plessberg",
     "wof:parent_id":1108836735,
     "wof:placetype":"locality",

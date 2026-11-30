@@ -29,6 +29,12 @@
     "lbl:bbox":"13.32212,48.10858,13.36212,48.14858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8725693843997: \"8117e16e-b9c8-4e0f-8a42-0378a16e31d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2782419
+        "gn:id":2782419,
+        "ovtr:id":"8117e16e-b9c8-4e0f-8a42-0378a16e31d6"
     },
     "wof:country":"AT",
     "wof:geomhash":"042617c29b6f3a414416339dc92a7389",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243460603,
-    "wof:lastmodified":1566599607,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arnberg am Kobernausser Walde",
     "wof:parent_id":1108835657,
     "wof:placetype":"locality",

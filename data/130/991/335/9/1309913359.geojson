@@ -28,6 +28,12 @@
     "lbl:bbox":"14.96149,48.62278,15.00149,48.66278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8811299482890: \"b1f1252e-e843-4dee-a4f4-fc1469197204\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777631
+        "gn:id":2777631,
+        "ovtr:id":"b1f1252e-e843-4dee-a4f4-fc1469197204"
     },
     "wof:country":"AT",
     "wof:geomhash":"6fd35e0e356450cbc20fac7b6880b02f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309913359,
-    "wof:lastmodified":1566599178,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grossotten",
     "wof:parent_id":1108836789,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"14.73,47.08,14.77,47.12",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8583120941890: \"2df4b937-a228-4572-9e04-434d60c8cc78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777844
+        "gn:id":2777844,
+        "ovtr:id":"2df4b937-a228-4572-9e04-434d60c8cc78"
     },
     "wof:country":"AT",
     "wof:geomhash":"5aa9fd67079d5ecf9905b2651def7764",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260275899,
-    "wof:lastmodified":1566598087,
+    "wof:lastmodified":1796066469,
     "wof:name":"Groessenberg",
     "wof:parent_id":1108838937,
     "wof:placetype":"locality",

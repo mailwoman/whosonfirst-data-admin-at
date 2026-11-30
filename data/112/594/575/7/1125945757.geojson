@@ -18,6 +18,12 @@
     "lbl:longitude":12.86667,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8093512212166: \"67b4ee8e-dfd3-4701-a821-5b71d6c486db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -68,6 +74,7 @@
     "wof:concordances":{
         "gn:id":2780256,
         "gp:id":539358,
+        "ovtr:id":"67b4ee8e-dfd3-4701-a821-5b71d6c486db",
         "qs_pg:id":987452
     },
     "wof:country":"AT",
@@ -84,7 +91,7 @@
         }
     ],
     "wof:id":1125945757,
-    "wof:lastmodified":1566599233,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eichhorn",
     "wof:parent_id":1108838267,
     "wof:placetype":"locality",

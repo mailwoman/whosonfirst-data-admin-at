@@ -28,6 +28,12 @@
     "lbl:bbox":"15.91333,46.79667,15.95333,46.83667",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8733161249557: \"1d37163f-4af1-462b-8e96-3cec2a7dd250\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2778579
+        "gn:id":2778579,
+        "ovtr:id":"1d37163f-4af1-462b-8e96-3cec2a7dd250"
     },
     "wof:country":"AT",
     "wof:geomhash":"8cdc607ed8193fc1e89250dd54cd7d24",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226340017,
-    "wof:lastmodified":1566599823,
+    "wof:lastmodified":1796066469,
     "wof:name":"Giesselsdorf",
     "wof:parent_id":1108839239,
     "wof:placetype":"locality",

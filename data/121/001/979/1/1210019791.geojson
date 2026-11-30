@@ -28,6 +28,12 @@
     "lbl:bbox":"14.0988,46.82555,14.1388,46.86555",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8571781833231: \"c7febe6a-8ffa-4320-a439-bf13a77a22b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11591897
+        "gn:id":11591897,
+        "ovtr:id":"c7febe6a-8ffa-4320-a439-bf13a77a22b2"
     },
     "wof:country":"AT",
     "wof:geomhash":"13e2b38a89891fb8a5ed642e560e4d6d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1210019791,
-    "wof:lastmodified":1566598009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lessnitz",
     "wof:parent_id":1108838207,
     "wof:placetype":"locality",

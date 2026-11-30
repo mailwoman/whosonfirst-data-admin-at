@@ -28,6 +28,12 @@
     "lbl:bbox":"16.06789,47.82266,16.10789,47.86266",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8856162018368: \"d3666536-b1d5-4b15-87e6-48b82ea2f4a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2779696
+        "gn:id":2779696,
+        "ovtr:id":"d3666536-b1d5-4b15-87e6-48b82ea2f4a5"
     },
     "wof:country":"AT",
     "wof:geomhash":"c5d04637ab9821ee754ad547347f643a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259685663,
-    "wof:lastmodified":1566599743,
+    "wof:lastmodified":1796066469,
     "wof:name":"Felbering",
     "wof:parent_id":1108834891,
     "wof:placetype":"locality",

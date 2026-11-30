@@ -18,6 +18,12 @@
     "lbl:longitude":15.41667,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8798974500764: \"bd8a070d-5f75-4179-8d8a-78fdc8c8380e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,6 +64,7 @@
     "wof:concordances":{
         "gn:id":2781320,
         "gp:id":541296,
+        "ovtr:id":"bd8a070d-5f75-4179-8d8a-78fdc8c8380e",
         "qs_pg:id":1156631
     },
     "wof:country":"AT",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1125983117,
-    "wof:lastmodified":1566599463,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brunn am Walde",
     "wof:parent_id":1108835297,
     "wof:placetype":"locality",

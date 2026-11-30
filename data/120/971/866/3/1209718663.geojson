@@ -28,6 +28,12 @@
     "lbl:bbox":"13.88,46.83,13.92,46.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8891905997551: \"6360855f-1b81-43f4-ab70-157d3e7f4e1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2765574
+        "gn:id":2765574,
+        "ovtr:id":"6360855f-1b81-43f4-ab70-157d3e7f4e1e"
     },
     "wof:country":"AT",
     "wof:geomhash":"d23e4c1bc06f2006f8d2f7cf5bc28cbe",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1209718663,
-    "wof:lastmodified":1566597885,
+    "wof:lastmodified":1796066469,
     "wof:name":"Schuss",
     "wof:parent_id":1108838135,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"11.01333,46.86333,11.05333,46.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279159212503: \"8a23c532-ad88-469c-84b7-a6b43a7d9d28\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -117,7 +123,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2782513
+        "gn:id":2782513,
+        "ovtr:id":"8a23c532-ad88-469c-84b7-a6b43a7d9d28"
     },
     "wof:country":"AT",
     "wof:geomhash":"1b411118e533606d3b933b65a276c05b",
@@ -132,7 +139,7 @@
         }
     ],
     "wof:id":1243355273,
-    "wof:lastmodified":1566599614,
+    "wof:lastmodified":1796066469,
     "wof:name":"Angern",
     "wof:parent_id":1108837447,
     "wof:placetype":"locality",

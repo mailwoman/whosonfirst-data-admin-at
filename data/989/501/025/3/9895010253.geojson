@@ -48,6 +48,10 @@
             "citation":"GeoNames row 11696220: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/11696220"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8540719594583: \"072ae1ed-4f66-4032-b255-5f28cb943ffa\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11696220
+        "gn:id":11696220,
+        "ovtr:id":"072ae1ed-4f66-4032-b255-5f28cb943ffa"
     },
     "wof:country":"AT",
     "wof:geomhash":"2036301567c4358bff480a63e7ff37b9",
@@ -76,7 +81,7 @@
         }
     ],
     "wof:id":9895010253,
-    "wof:lastmodified":1795932336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Neuwartenburg",
     "wof:parent_id":1108836515,
     "wof:placetype":"locality",

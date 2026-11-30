@@ -28,6 +28,12 @@
     "lbl:bbox":"15.16333,47.11333,15.20333,47.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8008535286587: \"59823cdf-5b71-4f3d-8ba0-32289452e5e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2766464
+        "gn:id":2766464,
+        "ovtr:id":"59823cdf-5b71-4f3d-8ba0-32289452e5e1"
     },
     "wof:country":"AT",
     "wof:geomhash":"7dcbbf4f13e126887a1b71a9dfc9dce0",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209713153,
-    "wof:lastmodified":1566597886,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sankt Pankrazen",
     "wof:parent_id":1108839197,
     "wof:placetype":"locality",

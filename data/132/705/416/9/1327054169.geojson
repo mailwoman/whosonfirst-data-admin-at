@@ -28,6 +28,12 @@
     "lbl:bbox":"14.2672,48.17058,14.3072,48.21058",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8334538038931: \"0b8560e8-bae7-4a46-895a-64d4789e6472\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2778187
+        "gn:id":2778187,
+        "ovtr:id":"0b8560e8-bae7-4a46-895a-64d4789e6472"
     },
     "wof:country":"AT",
     "wof:geomhash":"6560a31207c25678be3d7d79e3da480b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327054169,
-    "wof:lastmodified":1566597039,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grabwinkl",
     "wof:parent_id":1108835519,
     "wof:placetype":"locality",

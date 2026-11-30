@@ -28,6 +28,12 @@
     "lbl:bbox":"15.06002,48.1021,15.10002,48.1421",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8067692319146: \"e9b3470e-845f-4a96-9ee1-7e0771c50989\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11591798
+        "gn:id":11591798,
+        "ovtr:id":"e9b3470e-845f-4a96-9ee1-7e0771c50989"
     },
     "wof:country":"AT",
     "wof:geomhash":"6f17d9d990e0ee9785f5d97058b23160",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209326307,
-    "wof:lastmodified":1566597922,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laimstetten",
     "wof:parent_id":85632785,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"15.96333,46.96333,16.00333,47.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8407872839982: \"9f5af638-b5ac-4fa5-8630-322616958bef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2608000
+        "gn:id":2608000,
+        "ovtr:id":"9f5af638-b5ac-4fa5-8630-322616958bef"
     },
     "wof:country":"AT",
     "wof:geomhash":"5995caf91e1f5091f877dcea4b2eff5f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293314865,
-    "wof:lastmodified":1566597498,
+    "wof:lastmodified":1796066469,
     "wof:name":"Schiessl",
     "wof:parent_id":1108839261,
     "wof:placetype":"locality",

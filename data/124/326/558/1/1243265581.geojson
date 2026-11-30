@@ -28,6 +28,12 @@
     "lbl:bbox":"15.73151,48.47624,15.77151,48.51624",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8865565072533: \"864335d5-469f-43dd-9062-d47abb2adcf9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2780115
+        "gn:id":2780115,
+        "ovtr:id":"864335d5-469f-43dd-9062-d47abb2adcf9"
     },
     "wof:country":"AT",
     "wof:geomhash":"928c9a1e3ec6a89c7cfb576bd1de0b1a",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243265581,
-    "wof:lastmodified":1566599674,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elsarn im Strassertal",
     "wof:parent_id":1108836705,
     "wof:placetype":"locality",

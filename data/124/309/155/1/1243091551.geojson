@@ -28,6 +28,12 @@
     "lbl:bbox":"13.75857,47.97957,13.79857,48.01957",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136400974720: \"f18238cb-cb33-48a3-aaf9-90e2ee09866e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11611876
+        "gn:id":11611876,
+        "ovtr:id":"f18238cb-cb33-48a3-aaf9-90e2ee09866e"
     },
     "wof:country":"AT",
     "wof:geomhash":"4d29443a2122b55acfc92066c178c4e3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243091551,
-    "wof:lastmodified":1566599540,
+    "wof:lastmodified":1796066469,
     "wof:name":"Penesdorf",
     "wof:parent_id":1108835149,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"16.83,48.38,16.87,48.42",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8317703149192: \"8972ba27-b7c5-4bd8-90de-1a09a1df3953\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2599093
+        "gn:id":2599093,
+        "ovtr:id":"8972ba27-b7c5-4bd8-90de-1a09a1df3953"
     },
     "wof:country":"AT",
     "wof:geomhash":"b7f9810f965e3ca67b583920245a2c0f",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209626927,
-    "wof:lastmodified":1566597844,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kleinstillfried",
     "wof:parent_id":85632785,
     "wof:placetype":"locality",

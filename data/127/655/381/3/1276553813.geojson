@@ -28,6 +28,12 @@
     "lbl:bbox":"14.12026,48.10508,14.16026,48.14508",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8635003031523: \"aabcc7b9-0b79-4ec9-8260-e86bd084ad0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2775401
+        "gn:id":2775401,
+        "ovtr:id":"aabcc7b9-0b79-4ec9-8260-e86bd084ad0f"
     },
     "wof:country":"AT",
     "wof:geomhash":"80690e4fa16899929bdd40aa8b47c64d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276553813,
-    "wof:lastmodified":1566597794,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hundsfussberg",
     "wof:parent_id":1108835525,
     "wof:placetype":"locality",

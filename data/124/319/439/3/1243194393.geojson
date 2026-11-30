@@ -28,6 +28,12 @@
     "lbl:bbox":"14.34667,47.08,14.38667,47.12",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8532709066223: \"7e40394f-dfe5-49a2-80e5-30e52a574a9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2766940
+        "gn:id":2766940,
+        "ovtr:id":"7e40394f-dfe5-49a2-80e5-30e52a574a9b"
     },
     "wof:country":"AT",
     "wof:geomhash":"b84d9cecd73c930f0eb0f1d158deb965",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243194393,
-    "wof:lastmodified":1566599672,
+    "wof:lastmodified":1796066469,
     "wof:name":"Russdorf",
     "wof:parent_id":1108838811,
     "wof:placetype":"locality",

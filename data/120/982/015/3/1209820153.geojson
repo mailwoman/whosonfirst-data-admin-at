@@ -28,6 +28,12 @@
     "lbl:bbox":"13.66484,47.17,13.70484,47.21",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8767935751374: \"f9214eec-b6c9-41f7-9ce2-2159c8dbb0c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2776216
+        "gn:id":2776216,
+        "ovtr:id":"f9214eec-b6c9-41f7-9ce2-2159c8dbb0c1"
     },
     "wof:country":"AT",
     "wof:geomhash":"3e714854c4bb7b0c0a19267c4690ae54",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209820153,
-    "wof:lastmodified":1566597892,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hinterweisspriach",
     "wof:parent_id":1108837075,
     "wof:placetype":"locality",

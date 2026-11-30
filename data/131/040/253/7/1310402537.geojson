@@ -28,6 +28,12 @@
     "lbl:bbox":"9.88066,47.12875,9.92066,47.16875",
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8898419812816: \"086430ae-f765-4452-8df5-24425712b0d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2782156
+        "gn:id":2782156,
+        "ovtr:id":"086430ae-f765-4452-8df5-24425712b0d2"
     },
     "wof:country":"AT",
     "wof:geomhash":"de23d6eefb8b70d6a361fcbd4f8c535f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310402537,
-    "wof:lastmodified":1566598834,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ausserbraz",
     "wof:parent_id":1108837905,
     "wof:placetype":"locality",

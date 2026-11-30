@@ -28,6 +28,12 @@
     "lbl:bbox":"15.34667,48.41333,15.38667,48.45333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8684195330792: \"5cb93bbc-7986-4c40-aec9-06f6ed5fa6f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2774107
+        "gn:id":2774107,
+        "ovtr:id":"5cb93bbc-7986-4c40-aec9-06f6ed5fa6f4"
     },
     "wof:country":"AT",
     "wof:geomhash":"ab75a6c2994cf67083c946ae7cc605c4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1225847069,
-    "wof:lastmodified":1566599914,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kleinheinrichschlag",
     "wof:parent_id":1108836791,
     "wof:placetype":"locality",

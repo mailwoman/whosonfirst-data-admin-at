@@ -28,6 +28,12 @@
     "lbl:bbox":"13.48074,48.11516,13.52074,48.15516",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8540416480688: \"46157f85-4dda-4b15-8af8-6c63f1e54673\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777626
+        "gn:id":2777626,
+        "ovtr:id":"46157f85-4dda-4b15-8af8-6c63f1e54673"
     },
     "wof:country":"AT",
     "wof:geomhash":"f1b204e3fcced443fabc1a7faf85c66e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310338505,
-    "wof:lastmodified":1566598924,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grosspiesenham",
     "wof:parent_id":1108835675,
     "wof:placetype":"locality",

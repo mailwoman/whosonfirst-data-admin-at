@@ -18,6 +18,12 @@
     "lbl:longitude":13.83333,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8459462966150: \"bb57b374-40a5-44bf-9a4c-f1746abc2f56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,6 +65,7 @@
     "wof:concordances":{
         "gn:id":2782150,
         "gp:id":548111,
+        "ovtr:id":"bb57b374-40a5-44bf-9a4c-f1746abc2f56",
         "qs_pg:id":988396
     },
     "wof:country":"AT",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1125956083,
-    "wof:lastmodified":1566599262,
+    "wof:lastmodified":1796066469,
     "wof:name":"\u00c4ussere Kainisch",
     "wof:parent_id":1108838931,
     "wof:placetype":"locality",

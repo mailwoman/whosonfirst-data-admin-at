@@ -28,6 +28,12 @@
     "lbl:bbox":"15.11333,48.33,15.15333,48.37",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8875115257533: \"b7c6ff21-ebdb-483e-908c-960c9ed37ff8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2772279
+        "gn:id":2772279,
+        "ovtr:id":"b7c6ff21-ebdb-483e-908c-960c9ed37ff8"
     },
     "wof:country":"AT",
     "wof:geomhash":"a61fd74233723d73f949b25e049d3aee",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326937795,
-    "wof:lastmodified":1566597011,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loizenreith",
     "wof:parent_id":1108836759,
     "wof:placetype":"locality",

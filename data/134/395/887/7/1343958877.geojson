@@ -28,6 +28,12 @@
     "lbl:bbox":"13.70669,48.45682,13.74669,48.49682",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8410073828924: \"5e5f8ac0-733b-4436-9dd2-3c11f6a2f2bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11611768
+        "gn:id":11611768,
+        "ovtr:id":"5e5f8ac0-733b-4436-9dd2-3c11f6a2f2bf"
     },
     "wof:country":"AT",
     "wof:geomhash":"1c8f39c956e27df947d180882e8012f9",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343958877,
-    "wof:lastmodified":1566597321,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koesslau",
     "wof:parent_id":1108836059,
     "wof:placetype":"locality",

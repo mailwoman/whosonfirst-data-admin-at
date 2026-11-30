@@ -28,6 +28,12 @@
     "lbl:bbox":"15.26344,48.70783,15.30344,48.74783",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463328120283: \"f3f9f469-b17e-4da0-8714-87263a6c534d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777682
+        "gn:id":2777682,
+        "ovtr:id":"f3f9f469-b17e-4da0-8714-87263a6c534d"
     },
     "wof:country":"AT",
     "wof:geomhash":"e31735c4aa3f8e9603c524716c2c5cc1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310306629,
-    "wof:lastmodified":1566598863,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grosshaselbach",
     "wof:parent_id":1108836313,
     "wof:placetype":"locality",

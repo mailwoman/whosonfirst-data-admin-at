@@ -28,6 +28,12 @@
     "lbl:bbox":"13.87722,46.78944,13.91722,46.82944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8352602532621: \"1d551fdc-a333-4f67-805f-76f403636f70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -74,7 +80,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2766557
+        "gn:id":2766557,
+        "ovtr:id":"1d551fdc-a333-4f67-805f-76f403636f70"
     },
     "wof:country":"AT",
     "wof:geomhash":"411ab3a19b2e33661d9fb06e69d5a64a",
@@ -89,7 +96,7 @@
         }
     ],
     "wof:id":1293296137,
-    "wof:lastmodified":1566597622,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sankt Margarethen",
     "wof:parent_id":1108838127,
     "wof:placetype":"locality",

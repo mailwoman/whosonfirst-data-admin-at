@@ -28,6 +28,12 @@
     "lbl:bbox":"15.68,47.18,15.72,47.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8830719450261: \"c104dc49-b0c2-489b-b3fe-2bf180886c86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2769036
+        "gn:id":2769036,
+        "ovtr:id":"c104dc49-b0c2-489b-b3fe-2bf180886c86"
     },
     "wof:country":"AT",
     "wof:geomhash":"cad77e21975125c562b411f6af0c9c47",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326928125,
-    "wof:lastmodified":1566597015,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pessharl",
     "wof:parent_id":1108838911,
     "wof:placetype":"locality",

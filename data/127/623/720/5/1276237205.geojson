@@ -28,6 +28,12 @@
     "lbl:bbox":"14.84096,46.58047,14.88096,46.62047",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8064760080872: \"0e711d5d-45fb-4fe8-8be2-9c8030d27cbf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,7 +68,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2761588
+        "gn:id":2761588,
+        "ovtr:id":"0e711d5d-45fb-4fe8-8be2-9c8030d27cbf"
     },
     "wof:country":"AT",
     "wof:geomhash":"1cd503003157a358563838d513a35cff",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1276237205,
-    "wof:lastmodified":1566597776,
+    "wof:lastmodified":1796066469,
     "wof:name":"Weissenstein",
     "wof:parent_id":1108838365,
     "wof:placetype":"locality",

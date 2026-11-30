@@ -28,6 +28,12 @@
     "lbl:bbox":"15.27846,48.80879,15.31846,48.84879",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8290980310872: \"8a28fc6a-084e-4d5b-864c-79be4358eac1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2762412
+        "gn:id":2762412,
+        "ovtr:id":"8a28fc6a-084e-4d5b-864c-79be4358eac1"
     },
     "wof:country":"AT",
     "wof:geomhash":"bde3c6f349e8ccab7e14f781ae9261dd",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310007693,
-    "wof:lastmodified":1566598841,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vestennotting",
     "wof:parent_id":1108835381,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"13.48554,48.25128,13.52554,48.29128",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8739023156074: \"fefe5441-24be-4263-9a87-7225a0dbbd75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11610590
+        "gn:id":11610590,
+        "ovtr:id":"fefe5441-24be-4263-9a87-7225a0dbbd75"
     },
     "wof:country":"AT",
     "wof:geomhash":"324d725831aafc2fbb18364860e43e59",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226048843,
-    "wof:lastmodified":1566599836,
+    "wof:lastmodified":1796066469,
     "wof:name":"Steingress",
     "wof:parent_id":1108835625,
     "wof:placetype":"locality",

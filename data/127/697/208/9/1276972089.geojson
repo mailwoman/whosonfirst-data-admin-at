@@ -28,6 +28,12 @@
     "lbl:bbox":"15.14667,46.89667,15.18667,46.93667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8213034540728: \"8928aaf3-2e42-4050-bc48-3a3edf0d3c69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2763695
+        "gn:id":2763695,
+        "ovtr:id":"8928aaf3-2e42-4050-bc48-3a3edf0d3c69"
     },
     "wof:country":"AT",
     "wof:geomhash":"ad6744549920d0a95f99dc569ad23316",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276972089,
-    "wof:lastmodified":1566597802,
+    "wof:lastmodified":1796066469,
     "wof:name":"Theussenbach",
     "wof:parent_id":1108839275,
     "wof:placetype":"locality",

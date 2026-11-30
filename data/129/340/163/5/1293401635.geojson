@@ -28,6 +28,12 @@
     "lbl:bbox":"15.79667,47.94667,15.83667,47.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8224667190754: \"8e256518-07cd-4e54-8571-0401a4c4f2b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2783000
+        "gn:id":2783000,
+        "ovtr:id":"8e256518-07cd-4e54-8571-0401a4c4f2b3"
     },
     "wof:country":"AT",
     "wof:geomhash":"467ddbabac4230a7a2a23640c23edaa2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293401635,
-    "wof:lastmodified":1566597543,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adamsthal",
     "wof:parent_id":1108836253,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"13.84667,47.63,13.88667,47.67",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8797342138355: \"c6d24092-c765-4b5b-b1c9-4b48728549a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2778988
+        "gn:id":2778988,
+        "ovtr:id":"c6d24092-c765-4b5b-b1c9-4b48728549a3"
     },
     "wof:country":"AT",
     "wof:geomhash":"ff641cd80f4aaffaaf6c87411c735bc4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242799919,
-    "wof:lastmodified":1566599628,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gaiswinkel",
     "wof:parent_id":1108838955,
     "wof:placetype":"locality",

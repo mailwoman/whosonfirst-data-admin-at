@@ -40,6 +40,12 @@
     "lbl:longitude":15.532775,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8510581406913: \"37a60c79-d821-4a91-93fc-75a9df5cf254\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -76,6 +82,7 @@
         "eg:gisco_id":"AT_61021",
         "eurostat:nuts_2021_id":"61021",
         "gp:id":12675217,
+        "ovtr:id":"37a60c79-d821-4a91-93fc-75a9df5cf254",
         "qs_pg:id":901854
     },
     "wof:concordances_official":"austriaod:number",
@@ -92,7 +99,7 @@
         }
     ],
     "wof:id":1108839047,
-    "wof:lastmodified":1695877075,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lebring-St. Margarethen",
     "wof:parent_id":102049699,
     "wof:placetype":"localadmin",

@@ -28,6 +28,12 @@
     "lbl:bbox":"14.18077,48.49581,14.22077,48.53581",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8144918398748: \"325407e2-06db-4bd9-a2ea-746fedba3a3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777567
+        "gn:id":2777567,
+        "ovtr:id":"325407e2-06db-4bd9-a2ea-746fedba3a3b"
     },
     "wof:country":"AT",
     "wof:geomhash":"79b46c5d0d07ede4ef7f2aa2bb1cacd7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1210040713,
-    "wof:lastmodified":1566598016,
+    "wof:lastmodified":1796066469,
     "wof:name":"Grosstraberg",
     "wof:parent_id":1108836391,
     "wof:placetype":"locality",

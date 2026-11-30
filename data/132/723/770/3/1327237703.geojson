@@ -28,6 +28,12 @@
     "lbl:bbox":"14.62692,48.41034,14.66692,48.45034",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8828050395079: \"2d0356a1-1bb1-4f1f-b2d7-2a7388adcd3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2775190
+        "gn:id":2775190,
+        "ovtr:id":"2d0356a1-1bb1-4f1f-b2d7-2a7388adcd3c"
     },
     "wof:country":"AT",
     "wof:geomhash":"27b41e82d7dc71cf6cff5cbe91e89318",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327237703,
-    "wof:lastmodified":1566597032,
+    "wof:lastmodified":1796066469,
     "wof:name":"Irrendt",
     "wof:parent_id":1108835097,
     "wof:placetype":"locality",

@@ -16,6 +16,12 @@
     "lbl:longitude":10.820704,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8269748985071: \"a15721ba-ce4b-40a2-83f4-6d6c973f255d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":20095090,
+        "ovtr:id":"a15721ba-ce4b-40a2-83f4-6d6c973f255d",
         "qs_pg:id":236525
     },
     "wof:country":"AT",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1125842745,
-    "wof:lastmodified":1566599511,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fennpass",
     "wof:parent_id":1108837801,
     "wof:placetype":"locality",

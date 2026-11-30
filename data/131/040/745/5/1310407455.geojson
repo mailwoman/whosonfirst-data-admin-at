@@ -28,6 +28,12 @@
     "lbl:bbox":"16.02725,47.66353,16.06725,47.70353",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8443254200546: \"932911fd-c7df-47a7-bd3a-d460f85ea960\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2770297
+        "gn:id":2770297,
+        "ovtr:id":"932911fd-c7df-47a7-bd3a-d460f85ea960"
     },
     "wof:country":"AT",
     "wof:geomhash":"34b803a9bafd5b58f00f389393655b49",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310407455,
-    "wof:lastmodified":1566598836,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oberdanegg",
     "wof:parent_id":1108836643,
     "wof:placetype":"locality",

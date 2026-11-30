@@ -28,6 +28,12 @@
     "lbl:bbox":"15.29667,46.79667,15.33667,46.83667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8627263949183: \"a16c48fe-6739-42a8-90fb-2fc7a0246b60\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777462
+        "gn:id":2777462,
+        "ovtr:id":"a16c48fe-6739-42a8-90fb-2fc7a0246b60"
     },
     "wof:country":"AT",
     "wof:geomhash":"4cfd9fe41adeb1fc33dd97f119e88d30",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343356723,
-    "wof:lastmodified":1566597336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gruenau an der Lassnitz",
     "wof:parent_id":1108839295,
     "wof:placetype":"locality",

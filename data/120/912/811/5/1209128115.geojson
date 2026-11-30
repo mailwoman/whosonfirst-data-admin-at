@@ -28,6 +28,12 @@
     "lbl:bbox":"15.58,46.98,15.62,47.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8052106767924: \"bf7e1a6a-34cd-40ef-a242-19c37039ead6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2607501
+        "gn:id":2607501,
+        "ovtr:id":"bf7e1a6a-34cd-40ef-a242-19c37039ead6"
     },
     "wof:country":"AT",
     "wof:geomhash":"d4982548e5b7423c724a8bbe54542d4e",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209128115,
-    "wof:lastmodified":1566597877,
+    "wof:lastmodified":1796066469,
     "wof:name":"Empersdorfberg",
     "wof:parent_id":85632785,
     "wof:placetype":"locality",

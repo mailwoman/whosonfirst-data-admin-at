@@ -28,6 +28,12 @@
     "lbl:bbox":"14.25326,47.71511,14.29326,47.75511",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8594293590086: \"426bbb2a-861e-4c30-b21b-70639db2f69e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2768834
+        "gn:id":2768834,
+        "ovtr:id":"426bbb2a-861e-4c30-b21b-70639db2f69e"
     },
     "wof:country":"AT",
     "wof:geomhash":"7ecf0e5fe414bea95b2ae97f8a5ee040",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242678197,
-    "wof:lastmodified":1566599591,
+    "wof:lastmodified":1796066469,
     "wof:name":"Piessling",
     "wof:parent_id":1108835497,
     "wof:placetype":"locality",

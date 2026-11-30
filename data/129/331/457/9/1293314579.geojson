@@ -28,6 +28,12 @@
     "lbl:bbox":"15.74667,46.91333,15.78667,46.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8796796378011: \"5dcc7b13-287a-4c3b-838b-aff0037adaec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2607606
+        "gn:id":2607606,
+        "ovtr:id":"5dcc7b13-287a-4c3b-838b-aff0037adaec"
     },
     "wof:country":"AT",
     "wof:geomhash":"3d6398818b3c65d5165594f64cc465cd",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293314579,
-    "wof:lastmodified":1566597498,
+    "wof:lastmodified":1796066469,
     "wof:name":"Naselgraben",
     "wof:parent_id":1108839243,
     "wof:placetype":"locality",

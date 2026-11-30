@@ -28,6 +28,12 @@
     "lbl:bbox":"13.94148,47.87638,13.98148,47.91638",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8340445096966: \"cbd14d39-9262-49b2-9b3a-a7e8ee3c7d5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2763576
+        "gn:id":2763576,
+        "ovtr:id":"cbd14d39-9262-49b2-9b3a-a7e8ee3c7d5a"
     },
     "wof:country":"AT",
     "wof:geomhash":"f4dbcd9f9fe935bad437ef0b236a88ea",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344162993,
-    "wof:lastmodified":1566597368,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tissenbach",
     "wof:parent_id":1108835161,
     "wof:placetype":"locality",

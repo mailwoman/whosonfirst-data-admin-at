@@ -48,6 +48,10 @@
             "citation":"GeoNames row 11669070: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/11669070"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8836622985411: \"912b5968-bc1a-4b1a-89af-86d5fa78ae81\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11669070
+        "gn:id":11669070,
+        "ovtr:id":"912b5968-bc1a-4b1a-89af-86d5fa78ae81"
     },
     "wof:country":"AT",
     "wof:geomhash":"12d8754ee1221aad7f8641ac67647055",
@@ -76,7 +81,7 @@
         }
     ],
     "wof:id":9895009157,
-    "wof:lastmodified":1795932336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fisslthal",
     "wof:parent_id":1108837183,
     "wof:placetype":"locality",

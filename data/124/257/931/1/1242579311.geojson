@@ -28,6 +28,12 @@
     "lbl:bbox":"15.35949,48.13349,15.39949,48.17349",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8770961885721: \"101fc29a-723d-4e35-b3ea-4f393931833b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2762646
+        "gn:id":2762646,
+        "ovtr:id":"101fc29a-723d-4e35-b3ea-4f393931833b"
     },
     "wof:country":"AT",
     "wof:geomhash":"34f7b9b206006ab42dd19c913248685f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242579311,
-    "wof:lastmodified":1566599577,
+    "wof:lastmodified":1796066469,
     "wof:name":"Untersiegendorf",
     "wof:parent_id":1108835445,
     "wof:placetype":"locality",

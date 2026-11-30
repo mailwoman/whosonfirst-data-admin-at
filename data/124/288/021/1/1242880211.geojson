@@ -28,6 +28,12 @@
     "lbl:bbox":"13.01721,48.13913,13.05721,48.17913",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8340961744393: \"1050bd7d-d6f9-4f5d-b85d-f2401a1f23ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11610105
+        "gn:id":11610105,
+        "ovtr:id":"1050bd7d-d6f9-4f5d-b85d-f2401a1f23ad"
     },
     "wof:country":"AT",
     "wof:geomhash":"d2fea5ebfa77f09381e0fdd816fbc295",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242880211,
-    "wof:lastmodified":1566599573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Apfenthal",
     "wof:parent_id":1108834765,
     "wof:placetype":"locality",

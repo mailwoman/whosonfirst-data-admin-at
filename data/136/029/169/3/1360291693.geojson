@@ -28,6 +28,12 @@
     "lbl:bbox":"13.84415,48.62675,13.88415,48.66675",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8412094759850: \"b496989a-4e26-47a1-a51a-977197eefcda\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2776011
+        "gn:id":2776011,
+        "ovtr:id":"b496989a-4e26-47a1-a51a-977197eefcda"
     },
     "wof:country":"AT",
     "wof:geomhash":"3e1da328fec2132f30bae57ea8de7f38",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360291693,
-    "wof:lastmodified":1566598977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hochkramml",
     "wof:parent_id":1108835957,
     "wof:placetype":"locality",

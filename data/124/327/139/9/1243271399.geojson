@@ -28,6 +28,12 @@
     "lbl:bbox":"15.91533,48.12135,15.95533,48.16135",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8895234626295: \"16a6530f-8a15-4615-b8e0-1df0bf6936b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2772059
+        "gn:id":2772059,
+        "ovtr:id":"16a6530f-8a15-4615-b8e0-1df0bf6936b2"
     },
     "wof:country":"AT",
     "wof:geomhash":"5c11672e7827672f52a37f53ebf26694",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1243271399,
-    "wof:lastmodified":1566599654,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maiss",
     "wof:parent_id":1108836931,
     "wof:placetype":"locality",

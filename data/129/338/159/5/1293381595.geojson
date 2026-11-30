@@ -28,6 +28,12 @@
     "lbl:bbox":"10.69667,47.19667,10.73667,47.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8615636062663: \"f146a7ab-0a1e-4d4d-a664-0549ed0f12fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2777378
+        "gn:id":2777378,
+        "ovtr:id":"f146a7ab-0a1e-4d4d-a664-0549ed0f12fb"
     },
     "wof:country":"AT",
     "wof:geomhash":"4b67806863a5ccf7a618414e0586cd27",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293381595,
-    "wof:lastmodified":1566597479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gschnallenhof",
     "wof:parent_id":1108837533,
     "wof:placetype":"locality",

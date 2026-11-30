@@ -28,6 +28,12 @@
     "lbl:bbox":"15.01333,48.69667,15.05333,48.73667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8969738802593: \"b552d35f-1d7c-44aa-9d53-82b2bcda50ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2774037
+        "gn:id":2774037,
+        "ovtr:id":"b552d35f-1d7c-44aa-9d53-82b2bcda50ff"
     },
     "wof:country":"AT",
     "wof:geomhash":"ddb2ec189f655ab5018c43b87c3cd1b3",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243173965,
-    "wof:lastmodified":1566599666,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kleinruprechts",
     "wof:parent_id":1108834995,
     "wof:placetype":"locality",

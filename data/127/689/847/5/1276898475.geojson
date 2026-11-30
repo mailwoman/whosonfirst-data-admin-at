@@ -28,6 +28,12 @@
     "lbl:bbox":"14.23485,48.20439,14.27485,48.24439",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8658897973954: \"6643b381-1952-49ea-99d1-bc0fc2f5534d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2766736
+        "gn:id":2766736,
+        "ovtr:id":"6643b381-1952-49ea-99d1-bc0fc2f5534d"
     },
     "wof:country":"AT",
     "wof:geomhash":"b16436e3eaa22533bdfdc4f75bc87295",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276898475,
-    "wof:lastmodified":1566597703,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sankt Dionysen",
     "wof:parent_id":1108835563,
     "wof:placetype":"locality",

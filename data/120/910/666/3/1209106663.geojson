@@ -28,6 +28,12 @@
     "lbl:bbox":"14.30146,48.53479,14.34146,48.57479",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8304050116603: \"538dfb51-d5ba-407a-82f9-8626860d52f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2767159
+        "gn:id":2767159,
+        "ovtr:id":"538dfb51-d5ba-407a-82f9-8626860d52f0"
     },
     "wof:country":"AT",
     "wof:geomhash":"cfa3c199374f3f3e66549c361e776fcb",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209106663,
-    "wof:lastmodified":1566597968,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rossberg",
     "wof:parent_id":85632785,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"14.05164,46.72033,14.09164,46.76033",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8243717718813: \"c235b989-3cd4-4c6d-98e6-168f449cba44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11594030
+        "gn:id":11594030,
+        "ovtr:id":"c235b989-3cd4-4c6d-98e6-168f449cba44"
     },
     "wof:country":"AT",
     "wof:geomhash":"1ae794a9bb6e802a43139426a54268a3",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343467553,
-    "wof:lastmodified":1566597289,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krass",
     "wof:parent_id":1108838129,
     "wof:placetype":"locality",

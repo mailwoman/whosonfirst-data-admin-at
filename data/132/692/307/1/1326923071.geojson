@@ -28,6 +28,12 @@
     "lbl:bbox":"15.93,46.81333,15.97,46.85333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8062543597536: \"0d1c33c4-cd2c-49a8-b96b-36095f537f45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2608342
+        "gn:id":2608342,
+        "ovtr:id":"0d1c33c4-cd2c-49a8-b96b-36095f537f45"
     },
     "wof:country":"AT",
     "wof:geomhash":"35e5a018239e48e86a4aa832008791a9",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326923071,
-    "wof:lastmodified":1566597013,
+    "wof:lastmodified":1796066469,
     "wof:name":"Globitsch",
     "wof:parent_id":1108839239,
     "wof:placetype":"locality",

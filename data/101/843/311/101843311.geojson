@@ -15,6 +15,12 @@
     "lbl:longitude":15.161817,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8955133363387: \"019aac73-ed7f-4e37-80e8-cb066565abce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":48.212011,
     "mps:longitude":15.161817,
     "mz:hierarchy_label":1,
@@ -138,6 +144,7 @@
     "wof:concordances":{
         "gn:id":2773323,
         "gp:id":542537,
+        "ovtr:id":"019aac73-ed7f-4e37-80e8-cb066565abce",
         "qs_pg:id":314186,
         "wd:id":"Q671938"
     },
@@ -154,7 +161,7 @@
         }
     ],
     "wof:id":101843311,
-    "wof:lastmodified":1690851000,
+    "wof:lastmodified":1796066469,
     "wof:name":"Krummnu\u00dfbaum",
     "wof:parent_id":1108834979,
     "wof:placetype":"locality",

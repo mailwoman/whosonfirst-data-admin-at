@@ -28,6 +28,12 @@
     "lbl:bbox":"14.77987,46.77924,14.81987,46.81924",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8952997481682: \"efa7c252-0242-48fd-ac16-41d52a22162d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11612237
+        "gn:id":11612237,
+        "ovtr:id":"efa7c252-0242-48fd-ac16-41d52a22162d"
     },
     "wof:country":"AT",
     "wof:geomhash":"726978d9410bc41a1a4ef564b913ef32",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327143295,
-    "wof:lastmodified":1566597024,
+    "wof:lastmodified":1796066469,
     "wof:name":"Schassbach",
     "wof:parent_id":1108838107,
     "wof:placetype":"locality",

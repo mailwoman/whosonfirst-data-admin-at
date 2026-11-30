@@ -28,6 +28,12 @@
     "lbl:bbox":"12.9494,48.07918,12.9894,48.11918",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8249445225508: \"bea38d20-4f49-46b6-824a-2e1177e10637\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11612131
+        "gn:id":11612131,
+        "ovtr:id":"bea38d20-4f49-46b6-824a-2e1177e10637"
     },
     "wof:country":"AT",
     "wof:geomhash":"02977d815206c9a249b59947e2d9f6f5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226366645,
-    "wof:lastmodified":1566599909,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maximoos",
     "wof:parent_id":1108834725,
     "wof:placetype":"locality",

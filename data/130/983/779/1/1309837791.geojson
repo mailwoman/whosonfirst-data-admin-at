@@ -28,6 +28,12 @@
     "lbl:bbox":"12.91636,47.99022,12.95636,48.03022",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8999025635739: \"de1a008c-2236-40e1-a23b-d8b1c0b5a438\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11612158
+        "gn:id":11612158,
+        "ovtr:id":"de1a008c-2236-40e1-a23b-d8b1c0b5a438"
     },
     "wof:country":"AT",
     "wof:geomhash":"24f362f0490aa9f72226631e9828572e",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1309837791,
-    "wof:lastmodified":1566599192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Seetal",
     "wof:parent_id":1108837173,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"16.03,48.44667,16.07,48.48667",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8497050442143: \"b10cb8c9-37a7-4cc3-a9d3-f49c386388af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2769761
+        "gn:id":2769761,
+        "ovtr:id":"b10cb8c9-37a7-4cc3-a9d3-f49c386388af"
     },
     "wof:country":"AT",
     "wof:geomhash":"4b764de879b44fe78bd07b7b528a352c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309713857,
-    "wof:lastmodified":1566599201,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oberrussbach",
     "wof:parent_id":1108836865,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"14.59667,48.19667,14.63667,48.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8111492000513: \"156d5d21-1616-42cd-b80c-1fda0f4fe6dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2780600
+        "gn:id":2780600,
+        "ovtr:id":"156d5d21-1616-42cd-b80c-1fda0f4fe6dc"
     },
     "wof:country":"AT",
     "wof:geomhash":"dc077026ee47575ffa7908992b925dfa",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259583787,
-    "wof:lastmodified":1566599756,
+    "wof:lastmodified":1796066469,
     "wof:name":"Duernwagram",
     "wof:parent_id":1108835597,
     "wof:placetype":"locality",
